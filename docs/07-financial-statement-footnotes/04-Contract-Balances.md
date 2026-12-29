@@ -4,6 +4,13 @@
 
 Contract balance disclosures are critical for construction companies because significant judgment is involved in recognizing revenue over time. These disclosures help users understand the relationship between billings, costs, and revenue recognition.
 
+> **Drafting notes**
+>
+> - **Net by contract.** Each contract is presented as one net contract asset *or* one net contract liability (ASC 606-10-45-1). Do not offset one contract against another. Receivables are presented separately.
+> - **Receivable vs. contract asset.** A right to payment is a receivable only when nothing but the passage of time is required (ASC 606-10-45-4). Having sent an invoice does not decide the question.
+> - **Retainage.** Retainage that still depends on further performance, completion, or acceptance belongs in the net contract asset or liability even if it has been billed. Retainage that is only waiting on time is a receivable. See the [FASB staff educational paper on retainage (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf), which explains existing GAAP and does not change it.
+> - **Nonpublic relief.** A nonpublic entity may omit most of the contract balance detail below, but must still disclose opening and closing balances of receivables, contract assets, and contract liabilities (ASC 606-10-50-11). For comparative statements that means the balance at the start of the earliest year presented too.
+
 ---
 
 ## Contract Assets and Liabilities
@@ -12,7 +19,7 @@ Contract balance disclosures are critical for construction companies because sig
 
 **Contract Assets and Liabilities**
 
-Contract assets represent the Company's right to consideration for work completed but not yet billed. Contract liabilities represent the Company's obligation to transfer goods or services to customers for which the Company has received consideration.
+Contract assets represent the Company's right to consideration for work completed when that right is conditional on something other than the passage of time, such as further performance, a billing milestone, or customer acceptance. Contract liabilities represent the Company's obligation to transfer goods or services to customers for which the Company has received consideration.
 
 The following table provides information about contract assets and contract liabilities from contracts with customers:
 
@@ -84,7 +91,7 @@ The following table shows how much of the revenue recognized in the current peri
 |--|--------|--------------|
 | Revenue recognized that was included in contract liabilities at the beginning of the period | $[AMOUNT] | $[AMOUNT] |
 
-The Company expects to recognize approximately $[AMOUNT] of its current contract liabilities as revenue over the next 12 months.
+The Company expects to recognize approximately $[AMOUNT] of its contract liabilities as revenue over the next 12 months.
 
 ---
 
@@ -99,12 +106,12 @@ Accounts receivable consist of the following:
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
 | Billed receivables | $[AMOUNT] | $[AMOUNT] |
-| Retainage receivable | [AMOUNT] | [AMOUNT] |
+| Retainage receivable (unconditional) | [AMOUNT] | [AMOUNT] |
 | **Total accounts receivable** | **$[AMOUNT]** | **$[AMOUNT]** |
-| Less: Allowance for doubtful accounts | ([AMOUNT]) | ([AMOUNT]) |
+| Less: Allowance for credit losses | ([AMOUNT]) | ([AMOUNT]) |
 | **Accounts receivable, net** | **$[AMOUNT]** | **$[AMOUNT]** |
 
-Retainage receivable represents amounts billed but withheld by customers pending completion of contracts and expiration of warranty periods. The Company expects to collect substantially all retainage within [XX] months of project completion.
+Retainage receivable represents amounts withheld by customers for which the Company's right to payment is unconditional and only the passage of time remains. Retainage that is conditional on further performance, project completion, or customer acceptance is included in contract assets and contract liabilities; the net balances include conditional retainage of $[AMOUNT] and $[AMOUNT] at [DATE] and [PRIOR YEAR DATE], respectively. The Company expects to collect substantially all retainage within [XX] months of project completion.
 
 ---
 
@@ -129,7 +136,7 @@ Accounts receivable consist of amounts due from customers for construction contr
 | **Total retainage receivable** | **$[AMOUNT]** | **$[AMOUNT]** |
 |  |  |  |
 | **Total accounts receivable** | **$[AMOUNT]** | **$[AMOUNT]** |
-| Less: Allowance for doubtful accounts | ([AMOUNT]) | ([AMOUNT]) |
+| Less: Allowance for credit losses | ([AMOUNT]) | ([AMOUNT]) |
 | **Accounts receivable, net** | **$[AMOUNT]** | **$[AMOUNT]** |
 
 ---
@@ -138,7 +145,7 @@ Accounts receivable consist of amounts due from customers for construction contr
 
 **Retainage Receivable**
 
-Retainage receivable by customer type is as follows:
+Retainage by customer type is as follows. {If any of it is conditional, title this table "Retainage" and state how much is included in receivables and how much in contract assets and contract liabilities.}
 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
@@ -151,28 +158,32 @@ Retainage on government contracts is generally released within [XX] days of fina
 
 ---
 
-## Allowance for Doubtful Accounts
+## Allowance for Credit Losses
 
-### Template 1: Standard Allowance Disclosure
+> **Drafting note:** The credit loss standard (CECL, ASC 326-20) now applies to every private company, effective for fiscal years beginning after December 15, 2022. It covers trade receivables *and* contract assets. "Allowance for doubtful accounts" based only on past experience is superseded wording. Receivables between entities under common control and operating lease receivables are outside ASC 326-20.
 
-**Allowance for Doubtful Accounts**
+### Template 1: Allowance Using the ASU 2025-05 Expedient
 
-The Company maintains an allowance for doubtful accounts based on historical collection experience, the age of receivables, and an assessment of current economic conditions. Changes in the allowance for doubtful accounts are as follows:
+*Use only if the Company elects the practical expedient. It is available for current accounts receivable and current contract assets arising from ASC 606 transactions, not for long-term retainage. The subsequent-collections election is open only to entities that are not public business entities and that also elect the expedient. [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) is effective for annual periods beginning after December 15, 2025, with early adoption permitted.*
+
+**Allowance for Credit Losses**
+
+The Company maintains an allowance for expected credit losses on accounts receivable and contract assets based on historical loss experience, the age of the balances, and current conditions. The Company has elected the practical expedient to assume that conditions at the balance sheet date do not change over the remaining life of its current accounts receivable and current contract assets. {IF ELECTED:} The Company has also elected to consider cash collected after the balance sheet date, and evaluated subsequent collections through [DATE]. Changes in the allowance for credit losses are as follows:
 
 |  | [YEAR] | [PRIOR YEAR] |
 |--|--------|--------------|
 | Balance at beginning of year | $[AMOUNT] | $[AMOUNT] |
-| Provision for bad debts | [AMOUNT] | [AMOUNT] |
+| Provision for credit losses | [AMOUNT] | [AMOUNT] |
 | Write-offs, net of recoveries | ([AMOUNT]) | ([AMOUNT]) |
 | **Balance at end of year** | **$[AMOUNT]** | **$[AMOUNT]** |
 
 ---
 
-### Template 2: CECL Model Disclosure (If Applicable)
+### Template 2: CECL Model Disclosure (No Expedient Elected)
 
 **Allowance for Credit Losses**
 
-The Company estimates its allowance for credit losses using a current expected credit loss (CECL) model, which requires consideration of historical loss experience, current conditions, and reasonable and supportable forecasts.
+The Company estimates its allowance for credit losses on accounts receivable and contract assets using a current expected credit loss (CECL) model, which requires consideration of historical loss experience, current conditions, and reasonable and supportable forecasts.
 
 The allowance for credit losses considers the following factors:
 - Historical loss rates by customer type and aging category
@@ -195,22 +206,24 @@ Changes in the allowance for credit losses are as follows:
 
 ## Unbilled Receivables (Contract Assets)
 
+> **Drafting note:** "Unbilled receivable" is accurate only where the right to payment is already unconditional and the invoice simply has not gone out. Those amounts are receivables, not contract assets. Use "contract assets" for everything else, and split the balance if both exist.
+
 ### Template: Unbilled Receivables Detail
 
 **Unbilled Receivables (Contract Assets)**
 
-Unbilled receivables (contract assets) represent revenue recognized in excess of amounts billed to customers. Unbilled receivables arise when the Company recognizes revenue based on its progress toward completing a contract (cost-to-cost method) but billing has not yet occurred due to contract terms, milestone requirements, or timing differences.
+Contract assets represent revenue recognized in excess of amounts billed to customers where payment is conditional on something other than the passage of time. They arise when the Company recognizes revenue based on its progress toward completing a contract (cost-to-cost method) but billing has not yet occurred due to contract terms, milestone requirements, or timing differences.
 
-Unbilled receivables consist of:
+Contract assets consist of:
 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
 | Revenue recognized in excess of billings on contracts in progress | $[AMOUNT] | $[AMOUNT] |
 | Unapproved change orders and claims | [AMOUNT] | [AMOUNT] |
 | Incentive fees | [AMOUNT] | [AMOUNT] |
-| **Total unbilled receivables** | **$[AMOUNT]** | **$[AMOUNT]** |
+| **Total contract assets** | **$[AMOUNT]** | **$[AMOUNT]** |
 
-The Company expects to bill and collect substantially all unbilled receivables within [12 months | the next contract billing cycle].
+The Company expects to bill and collect substantially all contract assets within [12 months | the next contract billing cycle].
 
 ---
 
@@ -280,15 +293,15 @@ As of [DATE], the Company had [XX] contracts in progress with a total remaining 
 
 **Impairment of Contract Assets**
 
-The Company assesses contract assets for impairment whenever events or changes in circumstances indicate that the carrying amount may not be recoverable. Impairment exists when the carrying amount of the contract asset exceeds the remaining amount of consideration the Company expects to receive.
+Contract assets are subject to the expected credit loss model in ASC 326-20, and credit losses are included in the allowance for credit losses. Reductions that result from a change in the measure of progress, the transaction price, or the estimate of variable consideration are recorded as adjustments to contract revenue, not as credit losses.
 
 {CHOOSE ONE:}
 
 *Option A - No Impairment:*
-During the years ended [DATE] and [PRIOR YEAR DATE], the Company did not recognize any impairment losses related to contract assets.
+During the years ended [DATE] and [PRIOR YEAR DATE], the Company did not recognize any material credit losses on contract assets.
 
 *Option B - Impairment Recognized:*
-During the year ended [DATE], the Company recognized impairment losses on contract assets of $[AMOUNT] related to [DESCRIPTION - e.g., specific contracts where expected recovery is uncertain, customer bankruptcy, contract disputes, etc.]. The impairment is included in [contract costs | cost of revenue | other expense] in the accompanying statement of income.
+During the year ended [DATE], the Company recognized credit losses on contract assets of $[AMOUNT] related to [DESCRIPTION - e.g., customer bankruptcy or other deterioration in the customer's credit]. The loss is included in [CAPTION] in the accompanying statement of income.
 
 ---
 
@@ -308,13 +321,13 @@ The Company's contract assets include amounts related to unapproved change order
 
 *Unapproved Change Orders*
 
-Unapproved change orders represent additional billings for work performed due to changes in contract specifications or scope. The Company includes unapproved change orders in the transaction price when it is probable that they will be approved and the amount can be reliably estimated. The Company's assessment considers historical experience, documentation, and negotiations with customers.
+Unapproved change orders represent additional billings for work performed due to changes in contract specifications or scope. The Company accounts for a change order as a contract modification when it creates or changes enforceable rights and obligations, even if the price has not been agreed. The amount included in the transaction price is limited to the amount for which it is probable that a significant reversal of cumulative revenue will not occur. The Company's assessment considers historical experience, documentation, and negotiations with customers.
 
 *Claims*
 
-Claims represent amounts in excess of agreed contract prices that the Company seeks to collect from customers or third parties for delays, errors in specifications, or other causes of unanticipated additional costs. Claims are included in revenue when it is probable that the claim will result in additional contract revenue, the amount can be reliably estimated, and there is a legal basis for the claim.
+Claims represent amounts in excess of agreed contract prices that the Company seeks to collect from customers or third parties for delays, errors in specifications, or other causes of unanticipated additional costs. Claims are included in the transaction price when the Company has an enforceable right to the additional consideration and only to the extent it is probable that a significant reversal of cumulative revenue will not occur when the claim is resolved.
 
-The Company currently has claims pending resolution on [XX] contracts. While the Company believes its claims are valid and collectible, the ultimate resolution of claims may result in amounts that differ from recorded amounts.
+The Company currently has claims pending resolution on [XX] contracts. The ultimate resolution of claims may result in amounts that differ from recorded amounts.
 
 ---
 
@@ -346,13 +359,12 @@ The following table summarizes significant changes in contract assets and contra
 | Description | Contract Assets | Contract Liabilities |
 |------------|-----------------|---------------------|
 | Balance at beginning of year | $[AMOUNT] | $[AMOUNT] |
-| Revenue recognized during the year | [AMOUNT] | — |
-| Cash received during the year | ([AMOUNT]) | [AMOUNT] |
-| Revenue recognized from beginning balance | — | ([AMOUNT]) |
-| Transfers from contract assets to receivables | ([AMOUNT]) | — |
-| Changes due to change orders | [AMOUNT] | [AMOUNT] |
-| New contracts entered into | [AMOUNT] | [AMOUNT] |
-| Impairment of contract assets | ([AMOUNT]) | — |
+| Revenue recognized in excess of billings | [AMOUNT] | — |
+| Transfers from contract assets to receivables (right became unconditional) | ([AMOUNT]) | — |
+| Billings or cash received in advance of revenue | — | [AMOUNT] |
+| Revenue recognized that was in the beginning balance | — | ([AMOUNT]) |
+| Cumulative catch-up adjustments (estimates and modifications) | [AMOUNT] | [AMOUNT] |
+| Credit losses on contract assets | ([AMOUNT]) | — |
 | **Balance at end of year** | **$[AMOUNT]** | **$[AMOUNT]** |
 
 Significant changes in contract balances during [YEAR] include:
@@ -367,7 +379,7 @@ Significant changes in contract balances during [YEAR] include:
 
 **Noncurrent Contract Balances**
 
-Certain contracts have performance periods extending beyond one year. The following table presents the current and noncurrent portions of contract assets and liabilities:
+Certain contracts have performance periods extending beyond one year. {If the Company classifies contract balances using an operating cycle longer than one year, say so here and in the accounting policy note, and drop the split below.} The following table presents the current and noncurrent portions of contract assets and liabilities:
 
 |  | Current | Noncurrent | Total |
 |--|---------|------------|-------|

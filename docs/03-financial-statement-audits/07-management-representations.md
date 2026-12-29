@@ -13,8 +13,13 @@ All audits require standard representations regarding:
 - Fair presentation in accordance with GAAP
 - Completeness of information provided
 - Access to all records and personnel
-- Fraud and noncompliance matters
+- Fraud, suspected fraud, and noncompliance matters
+- Uncorrected misstatements (with a summary in or attached to the letter)
+- Litigation and claims
+- Related party relationships and transactions
+- Estimates
 - Subsequent events
+- Going concern plans, when conditions raise substantial doubt
 
 ### Construction-Specific Representations
 
@@ -51,12 +56,14 @@ Change Orders:
 "All approved change orders have been included in contract prices on 
 the work-in-progress schedule. Unapproved change orders have been 
 evaluated for inclusion as variable consideration and are included 
-only when collection is highly probable."
+only to the extent it is probable that a significant reversal of 
+cumulative revenue will not occur."
 
 Claims:
 "We have disclosed all claims against owners and have recorded revenue 
-for claims only when we have a legal basis for the claim, the amount 
-can be reliably estimated, and collection is probable."
+for claims only when we have an enforceable right to the claimed 
+amount, and only to the extent it is probable that a significant 
+reversal of cumulative revenue will not occur."
 
 Pending Litigation:
 "We have disclosed all pending or threatened litigation related to 
@@ -69,8 +76,8 @@ provisions for probable losses."
 ```
 Contract Assets:
 "Contract assets (costs in excess of billings) represent work performed 
-for which billing has not yet occurred. These amounts are expected to be 
-collected and no impairment is required."
+for which our right to payment is still conditional. We have evaluated 
+them for expected credit losses and recorded any allowance required."
 
 Contract Liabilities:
 "Contract liabilities (billings in excess of costs) represent advance 
@@ -78,9 +85,10 @@ payments from customers and will be recognized as revenue as performance
 obligations are satisfied."
 
 Retainage:
-"Retainage receivables represent amounts contractually withheld by 
-customers that will be collected upon contract completion. No allowance 
-for uncollectible retainage is necessary."
+"Retainage represents amounts contractually withheld by 
+customers. Retainage that remains conditional on completion or acceptance 
+is included in net contract assets or liabilities. We have evaluated 
+retainage for expected credit losses and recorded any allowance required."
 ```
 
 #### Related Parties and Commitments
@@ -104,6 +112,8 @@ provided to bonding companies or lenders."
 
 ### Sample Construction Company Management Representation Letter
 
+Date the letter as of the date of the auditor's report. This sample focuses on construction items; compare it with the current AU-C 580 illustration before use.
+
 ```
 [Company Letterhead]
 
@@ -114,7 +124,7 @@ provided to bonding companies or lenders."
 
 This representation letter is provided in connection with your audit 
 of the financial statements of [Company Name] as of and for the year 
-ended December 31, 2024, for the purpose of expressing an opinion 
+ended December 31, 2026, for the purpose of expressing an opinion 
 as to whether the financial statements present fairly, in all 
 material respects, the financial position, results of operations, 
 and cash flows of [Company Name] in accordance with accounting 
@@ -151,14 +161,17 @@ CONSTRUCTION CONTRACTS
    have been recognized.
 
 8. All approved change orders are included in contract prices. 
-   Unapproved change orders are included only when collection is 
-   highly probable.
+   Unapproved change orders are included only to the extent it is 
+   probable that a significant reversal of cumulative revenue will 
+   not occur.
 
-9. Claims against owners have been recorded only when we have a 
-   legal basis, amounts can be reliably estimated, and collection 
-   is probable.
+9. Claims against owners have been recorded only when we have an 
+   enforceable right to the amount, and only to the extent it is 
+   probable that a significant reversal of cumulative revenue will 
+   not occur.
 
-10. Contract assets are collectible and no impairment is required.
+10. Contract assets have been evaluated for expected credit losses, 
+    and any allowance required has been recorded.
 
 RELATED PARTIES
 
@@ -183,7 +196,7 @@ COMPLIANCE
 16. We have complied with all aspects of contractual agreements that 
     could have a material effect on the financial statements.
 
-17. There have been no violations of prevailing wage requirements on 
+17. We are not aware of any violations of prevailing wage requirements on 
     applicable projects.
 
 SUBSEQUENT EVENTS
@@ -191,6 +204,34 @@ SUBSEQUENT EVENTS
 18. All events occurring subsequent to the balance sheet date and 
     through the date of this letter that require adjustment or 
     disclosure have been adjusted or disclosed.
+
+INFORMATION PROVIDED, FRAUD, AND MISSTATEMENTS
+
+19. We have provided you with access to all information relevant to 
+    the financial statements, additional information you requested, 
+    and unrestricted access to persons within the entity. All 
+    transactions have been recorded.
+
+20. We acknowledge our responsibility for the design, 
+    implementation, and maintenance of internal control to prevent 
+    and detect fraud, and have disclosed to you our assessment of 
+    the risk of material misstatement due to fraud.
+
+21. We have disclosed to you any known fraud, suspected fraud, and 
+    allegations of fraud involving management, employees with 
+    significant roles in internal control, or others.
+
+22. We have disclosed to you all known instances of noncompliance or 
+    suspected noncompliance with laws and regulations whose effects 
+    should be considered in preparing the financial statements.
+
+23. The effects of uncorrected misstatements are immaterial, 
+    individually and in the aggregate, to the financial statements 
+    as a whole. A summary of them is attached.
+
+[Add going concern, use of a specialist, and other representations 
+required by the circumstances.]
+
 
 ________________________          ________________________
 [Name]                            [Name]
@@ -228,9 +269,9 @@ If representations are inconsistent with audit evidence:
 ### Impact on Audit
 
 If management refuses to provide required representations:
-- Scope limitation exists
-- Qualified opinion or disclaimer required
-- Consider withdrawal from engagement
+- Discuss the matter with management and reevaluate management's integrity and the reliability of other evidence
+- If management will not confirm its responsibility for the financial statements, or that it provided all relevant information and recorded all transactions, **disclaim an opinion or withdraw** from the engagement
+- For other representations, determine the effect on the opinion, which may be a qualification or a disclaimer
 
 ### Documentation
 

@@ -9,13 +9,13 @@ Revenue testing is the most critical area in construction audits. This chapter p
 ### ASC 606 Application to Construction
 
 **Recognition Over Time Criteria:**
-Most construction contracts meet criteria for over-time recognition:
+Most construction contracts qualify for over-time recognition. Only **one** of the three criteria in ASC 606-10-25-27 has to be met:
 
 | Criterion | Construction Application |
 |-----------|-------------------------|
-| Customer receives benefit as performed | Less common for construction |
-| Creates asset with no alternative use | Building on customer's land |
-| Right to payment for performance to date | Enforceable billing rights |
+| (a) Customer simultaneously receives and consumes the benefits | Less common for construction; maintenance services |
+| (b) Performance creates or enhances an asset the customer controls as it is created | Most common: building on the customer's land |
+| (c) No alternative use to the contractor **and** an enforceable right to payment for performance to date | Custom fabrication off site; both parts are required |
 
 ### Methods of Measuring Progress
 
@@ -66,16 +66,17 @@ Reasonableness Checks:
 CONTRACT SELECTION
 
 Selection Criteria:
-1. All contracts > $1,000,000 (9 contracts)
-2. Contracts with GP% > 20% (3 additional)
-3. Contracts with estimate revisions > 10% (2 additional)
-4. Random sample of remaining (5 contracts)
-Total Selected: 19 contracts
+1. All contracts > $1,000,000
+2. Contracts with GP% > 20%
+3. Contracts with estimate revisions > 10%
+4. Sample of remaining contracts
+
+Result: all 5 open contracts exceed $1,000,000, so all are tested.
 
 Coverage:
-Total WIP Revenue: $18,266,875
-Selected Revenue: $15,425,000
-Coverage: 84.4%
+Total WIP Revenue: $18,267,554
+Selected Revenue: $18,267,554
+Coverage: 100%
 ```
 
 ### Step 3: Test Contract Terms
@@ -83,7 +84,7 @@ Coverage: 84.4%
 ```
 CONTRACT TERMS VERIFICATION
 
-Contract: 2024-001 ABC Office Building
+Contract: 2026-001 ABC Office Building
 
 1. Contract Documents
    □ Signed contract obtained
@@ -96,7 +97,7 @@ Contract: 2024-001 ABC Office Building
    - Payment terms: Progress billing monthly
    - Retainage: 10% until substantial completion
    - Warranty: 1 year
-   - Liquidated damages: $2,000/day after 3/1/25
+   - Liquidated damages: $2,000/day after 3/1/27
 
 3. Change Orders
    - CO#1: Additional HVAC ($85,000) - Approved
@@ -114,7 +115,7 @@ Contract: 2024-001 ABC Office Building
 ```
 COSTS TO DATE TESTING
 
-Contract: 2024-001
+Contract: 2026-001
 Costs to Date per WIP: $4,125,000
 
 Testing Approach:
@@ -149,7 +150,7 @@ Conclusion: Costs to date properly supported and coded
 ```
 ESTIMATE TO COMPLETE EVALUATION
 
-Contract: 2024-001
+Contract: 2026-001
 Estimated Cost to Complete: $475,000
 
 Components of Estimate:
@@ -162,15 +163,19 @@ Other Direct          $25,000    $25,000   100%
 Total               $475,000   $550,000    86%
 
 Analysis:
-- Estimates appear conservative vs. budget
+- Remaining estimate is BELOW remaining budget. A low estimate
+  raises % complete and profit, so this is a risk to
+  challenge, not evidence of conservatism. Obtained support
+  for each category (executed subcontracts, quotes, buyout)
 - Project 90% complete, limited remaining work
 - No significant risks identified by PM
 - Consistent with physical progress
 - No unusual estimate changes from prior period
 
 Subsequent Events Review:
-- Reviewed costs incurred through 1/31/25
-- $85,000 additional costs (reasonable pace)
+- Reviewed costs incurred through 1/31/27
+- $285,000 additional costs (reasonable pace for a February
+  2027 completion)
 - No significant overruns or issues identified
 
 Conclusion: Estimate to complete appears reasonable
@@ -181,21 +186,22 @@ Conclusion: Estimate to complete appears reasonable
 ```
 REVENUE RECALCULATION
 
-Contract: 2024-001
+Contract: 2026-001
 
 Per Client:
 Costs to Date:              $4,125,000
 Total Estimated Costs:      $4,600,000
 Percent Complete:           89.67%
 Contract Price:             $5,350,000
-Earned Revenue:             $4,796,875
+Earned Revenue:             $4,797,554
 
 Per Audit:
 Costs to Date:              $4,125,000 ✓
 Total Estimated Costs:      $4,600,000 ✓
 Percent Complete:           $4,125,000 / $4,600,000 = 89.67% ✓
 Contract Price:             $5,350,000 ✓
-Earned Revenue:             89.67% × $5,350,000 = $4,796,875 ✓
+Earned Revenue:             ($4,125,000 / $4,600,000) × $5,350,000
+                            = $4,797,554 ✓ (unrounded %)
 
 Difference: $0
 
@@ -207,7 +213,7 @@ Conclusion: Revenue calculation correct
 ```
 BILLINGS TESTING
 
-Contract: 2024-001
+Contract: 2026-001
 Billings to Date per WIP: $4,650,000
 
 Test Procedure:
@@ -219,11 +225,11 @@ Test Procedure:
 Results:
 App#    Period     Gross Bill   Retainage   Net Bill    Approved
 ────────────────────────────────────────────────────────────────────
-1       Mar 2024   $450,000     $45,000     $405,000    Yes
-2       Apr 2024   $525,000     $52,500     $472,500    Yes
-3       May 2024   $600,000     $60,000     $540,000    Yes
+1       Mar 2026   $450,000     $45,000     $405,000    Yes
+2       Apr 2026   $525,000     $52,500     $472,500    Yes
+3       May 2026   $600,000     $60,000     $540,000    Yes
 [...]
-12      Feb 2025   $400,000     $40,000     $360,000    Yes
+10      Dec 2026   $400,000     $40,000     $360,000    Yes
 
 Total Billed:                  $4,650,000 ✓
 Total Retainage:                 $465,000
@@ -237,13 +243,16 @@ Conclusion: Billings properly supported
 ```
 OVER/UNDERBILLING CALCULATION
 
-Contract: 2024-001
+Contract: 2026-001
 
-Earned Revenue:           $4,796,875
+Earned Revenue:           $4,797,554
 Less: Billings to Date:  ($4,650,000)
-Underbilling:              $146,875
+Underbilling:              $147,554
 
 Classification: Contract Asset (Costs in Excess of Billings)
+Note: $465,000 of retainage has been billed but not paid. If it is
+still conditional on completion or acceptance, it is also part of
+the net contract asset, not a receivable.
 
 Collectibility Assessment:
 - Customer is creditworthy
@@ -261,7 +270,7 @@ Conclusion: Underbilling properly recorded as contract asset
 ```
 CHANGE ORDER TESTING
 
-Contract: 2024-001
+Contract: 2026-001
 
 Change Order Log:
 CO#    Description              Amount    Status     Included?
@@ -289,7 +298,7 @@ Conclusion: Change orders properly accounted for
 ```
 PENDING CHANGE ORDER ANALYSIS
 
-Contract: 2024-003 Highway Bridge
+Contract: 2026-003 Highway Bridge
 
 Pending Change Orders:
 Item         Description           Amount    Status    Included?
@@ -313,9 +322,15 @@ Historical resolution pattern       75% approval
 Constraint factors                  Moderate uncertainty
 
 Conclusion:
-- Do not include in transaction price due to constraint
-- Disclose in notes as contingent asset
-- Reassess in future periods
+- Excluded in this example because management could not support
+  that it is probable a significant revenue reversal will not
+  occur while the owner's review is open
+- This is a judgment, not a default. If some amount passes the
+  constraint (it is probable that amount will not reverse), that
+  amount must be included. There is no codified percentage
+- Extra costs already incurred stay in costs to date and in total
+  estimated cost
+- Consider disclosure; reassess every period
 ```
 
 ## Testing Loss Contracts
@@ -329,14 +344,16 @@ Review of WIP Schedule for Loss Indicators:
 
 Contract     Contract    Est Cost    Est Profit    GP%
 ─────────────────────────────────────────────────────────
-2024-001     $5,350,000  $4,600,000    $750,000   14.0%
-2024-002     $3,200,000  $2,750,000    $450,000   14.1%
-2024-003     $8,500,000  $7,400,000  $1,100,000   12.9%
-2024-004     $2,100,000  $1,850,000    $250,000   11.9%
-2024-005    $12,000,000 $10,200,000  $1,800,000   15.0%
-2024-006     $1,800,000  $1,900,000   ($100,000)  -5.6% **
+2026-001     $5,350,000  $4,600,000    $750,000   14.0%
+2026-002     $3,200,000  $2,750,000    $450,000   14.1%
+2026-003     $8,500,000  $7,400,000  $1,100,000   12.9%
+2026-004     $2,100,000  $1,850,000    $250,000   11.9%
+2026-005    $12,000,000 $10,200,000  $1,800,000   15.0%
+2026-006     $1,800,000  $1,900,000   ($100,000)  -5.6% **
 
 ** Loss contract identified - requires testing
+   (2026-006 is a separate illustration; it is not among the 5
+   contracts in the $18,267,554 WIP total)
 ```
 
 ### Loss Contract Testing
@@ -344,7 +361,7 @@ Contract     Contract    Est Cost    Est Profit    GP%
 ```
 LOSS CONTRACT TESTING
 
-Contract: 2024-006 Retail Store Renovation
+Contract: 2026-006 Retail Store Renovation
 
 Contract Price:              $1,800,000
 Costs to Date:              $1,520,000
@@ -353,14 +370,20 @@ Total Estimated Costs:       $1,900,000
 Estimated Loss:              ($100,000)
 
 Loss Recognition Test:
-- Per ASC 606, recognize loss immediately
+- Per ASC 605-35-25-45 to 25-47 (the part of 605-35 that still
+  applies alongside ASC 606), recognize the entire loss immediately
 - Loss = Total estimated costs - contract price
 - Loss = $1,900,000 - $1,800,000 = $100,000
 
 Revenue Recognition:
 - % Complete = $1,520,000 / $1,900,000 = 80%
-- Revenue = $1,520,000 (limited to costs on loss contract)
-- Current period loss accrual = $100,000 (remaining loss)
+- Revenue = 80% × $1,800,000 = $1,440,000
+- Loss already in gross profit = $1,440,000 - $1,520,000 = ($80,000)
+- Provision needed = $100,000 × (1 - 80%) = $20,000
+- Total loss recognized = $80,000 + $20,000 = $100,000 ✓
+
+Accruing the full $100,000 on top of the $80,000 already recognized
+would double count the loss.
 
 Verify Loss Estimate:
 1. Reviewed estimate with PM
@@ -391,15 +414,15 @@ Procedures:
 December Billings:
 Contract     Billing Date   Period Work   Amount    Proper?
 ───────────────────────────────────────────────────────────────
-2024-001     12/28/24      Dec 2024      $400,000  Yes
-2024-002     12/30/24      Dec 2024      $250,000  Yes
-2024-003     12/31/24      Dec 2024      $550,000  Yes
+2026-001     12/28/26      Dec 2026      $400,000  Yes
+2026-002     12/30/26      Dec 2026      $250,000  Yes
+2026-003     12/31/26      Dec 2026      $550,000  Yes
 
 January Billings:
 Contract     Billing Date   Period Work   Amount    Proper?
 ───────────────────────────────────────────────────────────────
-2024-001     01/28/25      Jan 2025      $360,000  Yes
-2024-004     01/15/25      Jan 2025      $125,000  Yes
+2026-001     01/28/27      Jan 2027      $360,000  Yes
+2026-004     01/15/27      Jan 2027      $125,000  Yes
 
 Costs Review:
 - Reviewed costs charged in final week of year
@@ -413,9 +436,9 @@ Conclusion: Revenue and cost cutoff appropriate
 ```
 REVENUE TESTING SUMMARY
 
-Total Contracts Tested: 19
-Total Revenue Tested: $15,425,000
-Coverage: 84.4% of WIP revenue
+Total Contracts Tested: 5
+Total Revenue Tested: $18,267,554
+Coverage: 100% of WIP revenue
 
 Results:
 - All contract prices agreed to documentation
@@ -430,8 +453,8 @@ Results:
 Adjustments Proposed: None
 
 Conclusion:
-Revenue recognition under ASC 606 percentage-of-completion
-method is appropriate. All contracts tested are properly
+Over-time revenue recognition under ASC 606 using the
+cost-to-cost input method is appropriate. All contracts tested are properly
 stated and in accordance with GAAP.
 ```
 

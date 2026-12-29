@@ -12,12 +12,14 @@ The review report communicates limited assurance that the accountant is not awar
 |---------|-------------|
 | Title | "Independent Accountant's Review Report" |
 | Addressee | Management, board, owners |
-| Introductory Paragraph | Identifies financial statements |
+| Introductory Paragraph | Identifies financial statements; states what a review primarily includes, that it is substantially less in scope than an audit, and that no opinion is expressed |
 | Management's Responsibility | Financial statement preparation |
-| Accountant's Responsibility | Conduct review per SSARS |
+| Accountant's Responsibility | Conduct review per SSARS; includes the statement that the accountant is required to be independent and meet other ethical responsibilities |
 | Accountant's Conclusion | Limited assurance statement |
-| Signature | Firm name |
-| Date | Date procedures completed |
+| Going Concern Section | Separate headed section, required if substantial doubt remains |
+| Signature | Firm or accountant |
+| Location | City and state |
+| Date | No earlier than the date sufficient appropriate review evidence was obtained |
 
 ### Sample Standard Review Report
 
@@ -30,7 +32,7 @@ Anytown, USA
 
 We have reviewed the accompanying financial statements of XYZ 
 Construction Company, which comprise the balance sheet as of 
-December 31, 2024, and the related statements of income, changes 
+December 31, 2026, and the related statements of income, changes 
 in stockholders' equity, and cash flows for the year then ended, 
 and the related notes to the financial statements. A review 
 includes primarily applying analytical procedures to management's 
@@ -81,6 +83,8 @@ generally accepted in the United States of America.
 
 ## Modified Review Reports
 
+Use a **qualified** conclusion for a material GAAP departure that is not pervasive and an **adverse** conclusion when it is material and pervasive. Do not use either one for a scope limitation: if sufficient review evidence cannot be obtained, withdraw and issue no review report.
+
 ### Departures from GAAP
 
 When financial statements contain a GAAP departure:
@@ -115,25 +119,27 @@ of America.
 
 ### Going Concern
 
-When substantial doubt about going concern exists:
+If substantial doubt **remains** after considering management's plans, AR-C 90 requires a separate section with the heading below. It is not an optional emphasis-of-matter paragraph, and it may not use conditional language. If the note disclosure is inadequate, express a qualified or adverse conclusion.
 
 ```
 REVIEW REPORT - GOING CONCERN
 
 [Standard paragraphs through Accountant's Conclusion]
 
-Emphasis-of-Matter Regarding Going Concern
+Substantial Doubt About the Entity's Ability to Continue as a 
+Going Concern
 
 The accompanying financial statements have been prepared assuming 
 that the Company will continue as a going concern. As discussed 
-in Note X to the financial statements, the Company has experienced 
+in Note X to the financial statements, the Company has suffered 
 recurring losses from operations, has a working capital deficiency, 
-and has experienced a reduction in bonding capacity. These conditions 
-raise substantial doubt about the Company's ability to continue as 
-a going concern. Management's plans regarding these matters are 
-described in Note X. The financial statements do not include any 
-adjustments that might result from the outcome of this uncertainty. 
-Our conclusion is not modified with respect to this matter.
+has experienced a reduction in bonding capacity, and has stated 
+that substantial doubt exists about its ability to continue as a 
+going concern. Management's evaluation of the events and conditions 
+and management's plans regarding these matters are also described 
+in Note X. The financial statements do not include any adjustments 
+that might result from the outcome of this uncertainty. Our 
+conclusion is not modified with respect to this matter.
 
 [Signature, City, Date]
 ```
@@ -177,13 +183,16 @@ generally accepted in the United States of America.
 Supplementary Information
 
 The accompanying schedule of work in progress as of December 31, 
-2024 is presented for purposes of additional analysis and is not 
-a required part of the basic financial statements. The information 
-is the representation of management. The information was subject 
-to our review engagement; however, we have not audited such 
-information and do not express an opinion on it. We are not 
-aware of any material modifications that should be made to 
-the information.
+2026 is presented for purposes of additional analysis and is not 
+a required part of the basic financial statements. Such information 
+is the responsibility of management and was derived from, and 
+relates directly to, the underlying accounting and other records 
+used to prepare the financial statements. The supplementary 
+information has been subjected to the review procedures applied in 
+our review of the basic financial statements. We are not aware of 
+any material modifications that should be made to the supplementary 
+information. We have not audited the supplementary information and 
+do not express an opinion on it.
 
 [Signature, City, Date]
 ```
@@ -201,7 +210,7 @@ INDEPENDENT ACCOUNTANT'S REVIEW REPORT
 
 We have reviewed the accompanying financial statements of XYZ 
 Construction Company, which comprise the statement of assets, 
-liabilities, and equity - tax basis as of December 31, 2024, 
+liabilities, and equity - tax basis as of December 31, 2026, 
 and the related statement of revenues and expenses - tax basis 
 for the year then ended, and the related notes to the financial 
 statements.
@@ -255,7 +264,7 @@ described in Note X.
 The review report date should be:
 - No earlier than completion of review procedures
 - Date accountant obtained sufficient evidence
-- Date management provided representations
+- The same date as management's representation letter, which must be in hand before release
 
 ### Subsequent Events
 
@@ -270,12 +279,12 @@ If event occurs after procedures completed but before report release:
 
 | Issue | Report Consideration |
 |-------|---------------------|
-| Revenue method departure | Qualified conclusion |
+| Revenue method departure | Qualified conclusion (adverse if pervasive, which is common for a contractor's revenue method) |
 | Significant estimates | Emphasis paragraph |
 | Pending claims | Emphasis paragraph |
-| Going concern doubt | Going concern paragraph |
+| Going concern doubt | Required separate section, "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" |
 | Related party transactions | Consider emphasis |
-| Loss contracts not recorded | Qualified conclusion |
+| Loss contracts not recorded | Qualified or adverse conclusion |
 
 ---
 

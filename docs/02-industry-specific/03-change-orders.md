@@ -20,7 +20,7 @@ A change order is a modification to the original contract that changes:
 |------|-------------|-------------------|
 | Approved | Written, priced, signed by owner | Include in contract price |
 | Pending | Submitted, awaiting approval | Variable consideration analysis |
-| Unpriced | Scope approved, price TBD | Estimate if probable and measurable |
+| Unpriced | Scope approved, price TBD | Estimate the price as variable consideration, subject to the constraint |
 | Constructive | Owner directive without formal CO | Variable consideration analysis |
 
 ### Change Order Lifecycle
@@ -56,10 +56,10 @@ Percent Complete (before CO): 60%
 Revenue Recognized (before CO): $3,000,000
 
 New Percent Complete: Costs to Date / $4,370,000
-(Assuming same costs to date: $2,550,000 / $4,370,000 = 58.4%)
+(Assuming same costs to date: $2,550,000 / $4,370,000 = 58.35%)
 
-Revenue Recognized: 58.4% × $5,150,000 = $3,006,600
-Cumulative Catch-up: $3,006,600 - $3,000,000 = $6,600
+Revenue Recognized: ($2,550,000 / $4,370,000) × $5,150,000 = $3,005,149
+Cumulative Catch-up: $3,005,149 - $3,000,000 = $5,149
 ```
 
 ### Accounting for Pending Change Orders
@@ -67,8 +67,10 @@ Cumulative Catch-up: $3,006,600 - $3,000,000 = $6,600
 **ASC 606 Variable Consideration Analysis:**
 
 Include in transaction price if:
-1. Amount can be reasonably estimated
-2. Significant revenue reversal is not probable
+1. The modification creates enforceable rights (approved in writing, orally, or by customary practice; for an unapproved change or a claim, an enforceable right under the contract or law)
+2. The amount is estimated using the expected value or most likely amount method, and only to the extent it is **probable** that a significant reversal of cumulative revenue will **not** occur (ASC 606-10-32-11)
+
+"Probable" means likely to occur; US GAAP sets no percentage. The test is about reversal of revenue, not about whether the customer can pay.
 
 **Factors indicating inclusion:**
 - Owner has approved scope
@@ -109,7 +111,7 @@ A claim is a request for payment beyond the contract price for:
 
 | Claim Type | Basis | Common Causes |
 |------------|-------|---------------|
-| Delay | Time extension costs | Owner delays, weather |
+| Delay | Time extension costs | Owner delays (weather usually earns time only, not money; check the contract) |
 | Disruption | Loss of productivity | Out-of-sequence work |
 | Acceleration | Premium time costs | Schedule compression |
 | Differing Conditions | Changed conditions | Unforeseen subsurface |
@@ -118,12 +120,11 @@ A claim is a request for payment beyond the contract price for:
 ### Claim Recognition Criteria
 
 Under ASC 606, recognize claims when:
-1. Contract or law supports contractor's right
-2. Amount can be reliably estimated
-3. Collection is probable
-4. Not subject to significant reversal
+1. The contract or law gives the contractor an enforceable right to the additional amount (often supported by a legal opinion)
+2. The amount is estimated using the expected value or most likely amount method
+3. It is probable that recognizing it will not lead to a significant reversal of cumulative revenue
 
-**Conservative approach:** Often wait until resolved or nearly resolved.
+Many claims are disputed and depend on third parties, so the constraint often limits the recognized amount, sometimes to zero, until the claim is resolved or nearly resolved. That is a conclusion to document for each claim, not an automatic policy: if a portion clears the constraint, include that portion.
 
 ### Claim Calculation Components
 
@@ -149,7 +150,9 @@ Escalation:
 Total Escalation                                $73,000
 
 Home Office Overhead (Eichleay Formula):
-  Contract Billings / Total Billings × HO Overhead × Days
+  (Contract Billings / Total Billings) × HO Overhead for the
+  contract period / Days of performance × Days of delay
+  (example assumes a 365-day contract period)
   $5,000,000 / $25,000,000 × $1,200,000 × 60/365 = $39,452
 ─────────────────────────────────────────────────────────
 Total Home Office Overhead                      $39,452
@@ -189,12 +192,14 @@ Claim:
 
 ### Claims Accounting Entries
 
-**When claim is probable and estimable (conservative):**
+**When part of the claim clears the constraint:**
 ```
 Claim amount: $200,000
-Recognition: 50% (due to uncertainty)
+Amount included after applying the constraint: $100,000
+(supported by analysis of the claim, not a fixed percentage;
+example assumes the contract work is 100% complete)
 
-Dr. Claim Receivable                    $100,000
+Dr. Contract Asset - Claim              $100,000
     Cr. Contract Revenue                        $100,000
 ```
 
@@ -204,7 +209,7 @@ Settlement amount: $175,000
 Previously recognized: $100,000
 
 Dr. Cash/Accounts Receivable             $175,000
-    Cr. Claim Receivable                        $100,000
+    Cr. Contract Asset - Claim                  $100,000
     Cr. Contract Revenue                         $75,000
 ```
 
@@ -225,8 +230,10 @@ Backcharges are costs charged to another party (usually subcontractor) for:
 Correction work performed: $15,000
 
 Dr. Accounts Receivable - Subcontractor    $15,000
-    Cr. Work in Process (or Other Income)         $15,000
+    Cr. Work in Process - Cost of Correction      $15,000
 ```
+
+Credit the job that bore the cost. A backcharge is a cost recovery, not revenue or other income, and should be recorded only when recovery is supported.
 
 **Deducting from subcontractor payment:**
 ```
@@ -256,11 +263,14 @@ Predetermined amounts due to owner for late completion, established in contract.
 
 ### Accounting Treatment
 
-**Accrual when probable:**
+**Reduce the transaction price when damages are expected:**
 ```
 10 days late × $5,000/day = $50,000
+(Example assumes the contract work is 100% complete. On an open
+contract, reduce the transaction price and let the % complete
+calculation carry the effect.)
 
-Dr. Contract Revenue (or Loss)             $50,000
+Dr. Contract Revenue                       $50,000
     Cr. Accrued Liquidated Damages                $50,000
 ```
 
@@ -275,7 +285,8 @@ Dr. Accrued Liquidated Damages             $50,000
 ### Impact on Revenue Recognition
 
 Liquidated damages are negative variable consideration:
-- Reduce transaction price when probable
+- Estimate expected damages and reduce the transaction price. Keep the full price only to the extent it is probable that doing so will not cause a significant revenue reversal
+- Do not wait for the owner to assess them
 - Update estimate each reporting period
 
 ## Financial Statement Presentation
@@ -286,9 +297,9 @@ Liquidated damages are negative variable consideration:
 |------|----------------|-------|
 | Approved Change Orders | Part of contract assets/liabilities | Included in WIP |
 | Pending Change Orders | May be contract asset or disclosed | Depends on recognition |
-| Claims Receivable | Separate line item or disclosed | May be long-term |
+| Claims | Contract asset, net with the rest of the contract | Becomes a receivable only when the right to payment is unconditional; may be long-term |
 | Backcharges Receivable | Accounts receivable | May need allowance |
-| Liquidated Damages | Contract liability or accrued expense | Offset to A/R |
+| Liquidated Damages | Reduces the contract asset or increases the contract liability | Reduction of transaction price, not an expense |
 
 ### Disclosure Requirements
 
@@ -296,14 +307,16 @@ Liquidated damages are negative variable consideration:
 NOTE X - CONSTRUCTION CONTRACT RECEIVABLES AND CLAIMS
 
 The Company has claims against owners totaling $450,000 related to owner-caused
-delays and changes in project scope. These claims are included in contract
-assets to the extent the Company believes collection is probable and the
-amounts can be reasonably estimated. The ultimate resolution of these claims
+delays and changes in project scope. These claims are included in the
+transaction price, and in contract assets, only to the extent it is
+probable that a significant reversal of cumulative revenue will not
+occur. The ultimate resolution of these claims
 could result in amounts materially different from recorded amounts.
 
 Unapproved change orders included in contract revenue totaled $280,000 at
-December 31, 2024. Management believes these amounts will be collected based
-on documentation supporting the changes and the Company's historical
+December 31, 2026. Management concluded that it is probable
+that a significant reversal of these amounts will not occur, based on
+documentation supporting the changes and the Company's historical
 experience with similar change orders.
 ```
 
@@ -316,7 +329,7 @@ experience with similar change orders.
 | Review pending CO log | Identify unapproved amounts |
 | Test approval documentation | Verify revenue recognition |
 | Analyze historical patterns | Assess variable consideration |
-| Evaluate collectibility | Assess constraint |
+| Evaluate likelihood of revenue reversal | Assess constraint |
 | Review subsequent approvals | Confirm estimates |
 
 ### Claims Testing

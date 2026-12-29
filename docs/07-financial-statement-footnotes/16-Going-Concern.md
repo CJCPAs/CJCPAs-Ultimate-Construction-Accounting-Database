@@ -2,7 +2,14 @@
 
 ## Overview
 
-ASC 205-40, Going Concern, requires management to evaluate whether there are conditions or events that raise substantial doubt about an entity's ability to continue as a going concern within one year after the financial statements are issued. These disclosures are particularly important for construction companies facing financial difficulties.
+ASC 205-40, Going Concern, requires management to evaluate whether there are conditions or events that raise substantial doubt about an entity's ability to continue as a going concern within one year after the financial statements are issued (or, for entities that are not SEC filers, available to be issued). These disclosures are particularly important for construction companies facing financial difficulties.
+
+> **Drafting notes**
+>
+> - **The test.** Substantial doubt exists when it is *probable* that the entity will be unable to meet its obligations as they become due within one year after the issuance date. The year runs from the date the statements are issued or available to be issued, **not** from the balance sheet date.
+> - **Two steps.** First decide whether conditions raise substantial doubt, ignoring management's plans that are not yet fully implemented. Then decide whether those plans alleviate it.
+> - **Plans count only if they are real.** It must be probable that the plan will be effectively implemented (generally, approved before the issuance date) *and* probable that it will fix the problem in time. "Seeking" capital, an unsigned refinancing, or assets merely listed for sale usually do not qualify, because the outcome is outside management's control.
+> - Sources: [KPMG handbook, Going concern (2026)](https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/handbook-going-concern.pdf); [BDO, Going Concern Assessments](https://arch.bdo.com/going-concern-assessments).
 
 ---
 
@@ -14,6 +21,12 @@ Management is required to evaluate:
 1. Whether conditions or events raise substantial doubt about the entity's ability to continue as a going concern
 2. Whether management's plans alleviate the substantial doubt
 3. The nature of required disclosures based on the assessment
+
+| Conclusion | Required disclosure |
+|---|---|
+| No substantial doubt raised | None specific to going concern |
+| Raised, but alleviated by management's plans | The conditions, management's evaluation of their significance, and the plans that alleviated the doubt |
+| Raised and not alleviated | The above for management's plans, **plus an explicit statement that there is substantial doubt** about the entity's ability to continue as a going concern |
 
 ### Substantial Doubt Indicators
 
@@ -34,9 +47,11 @@ Common indicators in construction companies:
 
 ### Template 1: Clean Going Concern
 
+*Optional. GAAP does not require a note when no substantial doubt is raised.*
+
 **Going Concern**
 
-Management evaluates at each reporting period whether there are conditions or events that raise substantial doubt about the Company's ability to continue as a going concern within one year after the financial statements are issued.
+Management evaluates at each reporting period whether there are conditions or events that raise substantial doubt about the Company's ability to continue as a going concern within one year after the financial statements are issued [or available to be issued].
 
 Based on its evaluation, management has concluded that no conditions or events exist that raise substantial doubt about the Company's ability to continue as a going concern.
 
@@ -52,11 +67,13 @@ The Company has experienced [operating losses | negative cash flows | decreased 
 - [POSITIVE FACTOR 2 - e.g., Strong backlog of $X]
 - [POSITIVE FACTOR 3 - e.g., Committed cost reduction measures]
 
-Based on this evaluation, management has concluded that these conditions do not raise substantial doubt about the Company's ability to continue as a going concern within one year after the financial statements are issued.
+Based on this evaluation, management has concluded that these conditions do not raise substantial doubt about the Company's ability to continue as a going concern within one year after the financial statements are issued [or available to be issued].
 
 ---
 
 ## Substantial Doubt - Alleviated by Management's Plans
+
+*Use these templates only when both tests in the drafting notes above are met on the evidence. Keep the approval dates, signed agreements, and cash flow forecast in the file. If they are not met, use the "Not Alleviated" templates.*
 
 ### Template 1: Financial Restructuring
 
@@ -68,17 +85,17 @@ As of [DATE], the Company had [negative working capital of $[AMOUNT] | an accumu
 
 *Management's Plans*
 
-Management has implemented the following plans to address these conditions:
+Management has implemented, or approved before the date the financial statements were [issued | available to be issued] and is implementing, the following plans to address these conditions:
 
 1. **Debt Restructuring**: On [DATE], the Company entered into an amendment to its credit agreement that [extended maturity | reduced principal payments | modified covenants | provided additional borrowing capacity].
 
 2. **Cost Reduction**: The Company has implemented cost reduction measures expected to generate annual savings of approximately $[AMOUNT], including [workforce reductions | facility consolidations | overhead reductions | renegotiated vendor contracts].
 
-3. **Capital Infusion**: [Shareholders | Members | Partners] have committed to contribute additional capital of $[AMOUNT] as needed to support operations.
+3. **Capital Infusion**: [Shareholders | Members | Partners] have committed in writing to contribute additional capital of $[AMOUNT] through [DATE at least one year after the issuance date] to support operations.
 
-4. **Asset Sales**: The Company has identified [equipment | real estate | other assets] with expected proceeds of approximately $[AMOUNT] for sale to generate cash.
+4. **Asset Sales**: The Company [has sold | has signed contracts to sell] [equipment | real estate | other assets] for proceeds of approximately $[AMOUNT].
 
-Based on these plans and management's evaluation, the Company believes it will have sufficient cash flows from operations and available financing to meet its obligations as they become due for at least one year from the date of these financial statements. Accordingly, management believes substantial doubt about the Company's ability to continue as a going concern has been alleviated.
+Based on these plans and management's evaluation, the Company believes it will have sufficient cash flows from operations and available financing to meet its obligations as they become due for at least one year after the date these financial statements are issued [or available to be issued]. Accordingly, management believes substantial doubt about the Company's ability to continue as a going concern has been alleviated.
 
 ---
 
@@ -93,7 +110,7 @@ Subsequent to [DATE], the Company [obtained new financing | refinanced existing 
 - [DESCRIPTION OF FINANCING/REFINANCING]
 - [DESCRIPTION OF ADDITIONAL MEASURES]
 
-As a result of these actions, management believes the Company will have sufficient resources to meet its obligations for at least one year from the financial statement issuance date, and substantial doubt about the Company's ability to continue as a going concern has been alleviated.
+As a result of these actions, management believes the Company will have sufficient resources to meet its obligations for at least one year after the date the financial statements are issued [or available to be issued], and substantial doubt about the Company's ability to continue as a going concern has been alleviated.
 
 ---
 
@@ -113,7 +130,7 @@ Management has taken the following actions to improve operations and liquidity:
 
 4. **Bonding Capacity**: The Company has restored its bonding capacity to $[AMOUNT], enabling it to pursue additional work.
 
-Based on these improvements and management's projections, management believes the Company will generate sufficient cash flows to meet its obligations as they become due for at least one year after the financial statement issuance date. Accordingly, substantial doubt has been alleviated.
+Based on these improvements and management's projections, management believes the Company will generate sufficient cash flows to meet its obligations as they become due for at least one year after the date the financial statements are issued [or available to be issued]. Accordingly, substantial doubt has been alleviated.
 
 ---
 
@@ -128,7 +145,9 @@ The principal [shareholders | members | partners] have provided written commitme
 - Subordinate or defer repayment of notes payable to [shareholders | members | partners] totaling $[AMOUNT]
 - Personally guarantee the Company's bank debt
 
-Based on these commitments and management's operating projections, management believes the Company will have sufficient resources to meet its obligations for at least one year from the financial statement issuance date, and substantial doubt has been alleviated.
+{Evaluate the owners' *ability* to perform, not just the commitment. A personal guarantee supports the lender; by itself it does not give the Company cash.}
+
+Based on these commitments and management's operating projections, management believes the Company will have sufficient resources to meet its obligations for at least one year after the date the financial statements are issued [or available to be issued], and substantial doubt has been alleviated.
 
 ---
 
@@ -138,7 +157,7 @@ Based on these commitments and management's operating projections, management be
 
 **Going Concern**
 
-The accompanying financial statements have been prepared assuming the Company will continue as a going concern. As discussed below, certain conditions exist that raise substantial doubt about the Company's ability to continue as a going concern.
+The accompanying financial statements have been prepared assuming the Company will continue as a going concern. As discussed below, certain conditions exist that raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the financial statements are issued [or available to be issued], and management's plans do not alleviate that doubt.
 
 *Conditions*
 
@@ -174,7 +193,7 @@ The accompanying financial statements have been prepared on a going concern basi
 | Working capital deficiency | $[AMOUNT] |
 | Debt in default | $[AMOUNT] |
 
-These conditions raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the financial statements are issued.
+These conditions raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the financial statements are issued [or available to be issued].
 
 *Management's Plans*
 
@@ -257,7 +276,7 @@ The Company is vigorously defending this matter and believes it has meritorious 
 
 **Going Concern**
 
-The COVID-19 pandemic [or other crisis] has had a significant adverse effect on the Company's operations, including:
+[DESCRIPTION OF PANDEMIC OR OTHER CRISIS] has had a significant adverse effect on the Company's operations, including:
 
 - Temporary suspension of [XX] projects representing $[AMOUNT] in revenue
 - Supply chain disruptions affecting project completion
@@ -306,9 +325,12 @@ As a result of these subsequent events, management believes substantial doubt ab
 Effective [DATE], the Company changed its basis of accounting from the going concern basis to the liquidation basis of accounting. This change was made because [management decided to liquidate the Company | creditors forced the Company into liquidation | other reason].
 
 Under the liquidation basis:
-- Assets are measured at the amount of cash expected to be received in liquidation
-- Liabilities include all expected costs of liquidation
-- The Company no longer recognizes revenue or expenses from operations
+- Assets are measured at the amount of cash or other consideration expected to be collected in liquidation, including items not previously recognized
+- Liabilities continue to be measured under the GAAP that otherwise applies; they are not written down in anticipation of being released
+- Estimated costs to dispose of assets, and expected income and costs through the end of liquidation, are accrued
+- The Company presents a statement of net assets in liquidation and a statement of changes in net assets in liquidation
+
+*Liquidation basis applies when liquidation is imminent (ASC 205-30). Do not switch simply because substantial doubt exists.*
 
 ---
 
@@ -316,10 +338,10 @@ Under the liquidation basis:
 
 ### Template: Reference to Auditor's Report
 
-**NOTE: This is for financial statement users' information. The actual auditor's report contains the formal going concern paragraph.**
+**NOTE: Do not put this text in the notes to the financial statements. The notes are management's; they should not describe or quote the auditor's report. It is shown for readers' information, for use outside the financial statements (such as a cover letter).** When substantial doubt remains after considering management's plans, an audit report includes a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" (AU-C 570). A review report has a section with the same heading (AR-C 90). See [Audit Report](../03-financial-statement-audits/08-audit-report.md) and [Review Report](../04-financial-statement-reviews/04-review-report.md).
 
 **Independent Auditor's Report**
 
-The independent auditor's report on these financial statements includes an explanatory paragraph describing conditions that raise substantial doubt about the Company's ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty.
+The independent auditor's report on these financial statements includes a separate section describing conditions that raise substantial doubt about the Company's ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty.
 
 ---

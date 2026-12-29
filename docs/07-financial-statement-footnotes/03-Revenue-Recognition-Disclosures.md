@@ -14,7 +14,21 @@ ASC 606, Revenue from Contracts with Customers, requires extensive disclosures a
 | Contract balances | Contract assets, liabilities, receivables | ASC 606-10-50-8 |
 | Performance obligations | Remaining performance obligations | ASC 606-10-50-13 |
 | Significant judgments | Methods, inputs, assumptions used | ASC 606-10-50-17 |
-| Costs to obtain/fulfill | Capitalized contract costs | ASC 606-10-50-20 |
+| Costs to obtain/fulfill | Capitalized contract costs | ASC 340-40-50 |
+
+### Relief for Nonpublic Entities
+
+A nonpublic entity may elect to skip much of this. If it does, remove the related templates below.
+
+| Reference | What a nonpublic entity may omit | What it must still give |
+|-----------|----------------------------------|-------------------------|
+| ASC 606-10-50-7 | Quantitative disaggregation | Revenue by timing of transfer (point in time vs. over time) and how economic factors affect revenue |
+| ASC 606-10-50-11 | Most contract balance detail | Opening and closing balances of receivables, contract assets, and contract liabilities |
+| ASC 606-10-50-16 | Remaining performance obligations (backlog) entirely | None |
+| ASC 606-10-50-21 | Some judgments and inputs | Methods used to recognize over-time revenue and to assess whether variable consideration is constrained |
+| ASC 340-40-50-4 | Contract cost disclosures | None |
+
+Source: [Deloitte Revenue Roadmap, disclosure elections](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-16-nonpublic-entity-elections/16-2-disclosure-elections).
 
 ---
 
@@ -51,7 +65,7 @@ The transaction price is the amount of consideration to which the Company expect
 - Variable consideration (incentive fees, penalties, claims, unpriced change orders)
 - Consideration payable to the customer (if any)
 
-Variable consideration is included in the transaction price when it is probable that a significant reversal of cumulative revenue recognized will not occur. The Company estimates variable consideration using the expected value method or the most likely amount method, depending on which method better predicts the amount of consideration.
+Variable consideration is included in the transaction price only to the extent it is probable that a significant reversal of cumulative revenue recognized will not occur. The Company estimates variable consideration using the expected value method or the most likely amount method, depending on which method better predicts the amount of consideration.
 
 **Revenue Recognition Over Time**
 
@@ -80,9 +94,11 @@ Costs included in the cost-to-cost calculation consist of:
 - Small tools and consumables
 
 *Costs Excluded from Progress Calculation:*
-- Uninstalled materials (unless specifically produced or fabricated for the project)
-- General and administrative expenses
-- Costs that are not reflective of the Company's progress
+- Significant materials procured from third parties that the customer controls well before installation and whose cost is not proportionate to progress; revenue on these is recognized equal to cost, with no margin (ASC 606-10-55-21(b), only when all of its conditions are met)
+- Significant wasted materials, labor, or other inefficiencies not reflected in the contract price
+- General and administrative expenses not chargeable to the customer under the contract
+
+Materials the customer does not yet control are inventory, not contract costs.
 
 **Changes in Estimates**
 
@@ -201,11 +217,11 @@ Unapproved change orders are modifications for which work has been performed but
 - Negotiations with the customer
 
 *Claims*
-Claims are amounts in excess of agreed contract prices that the Company seeks to collect from customers for delays, errors in specifications, or other causes of unanticipated additional costs. Revenue from claims is recognized when:
+Claims are amounts in excess of agreed contract prices that the Company seeks to collect from customers for delays, errors in specifications, or other causes of unanticipated additional costs. Claims are included in the transaction price when:
 
-- It is probable that the claim will result in additional revenue
-- The amount can be reliably estimated
-- The claim has a legal basis
+- The contract or law gives the Company an enforceable right to the additional consideration
+- The amount is estimated using the expected value or most likely amount method
+- It is probable that a significant reversal of cumulative revenue will not occur (only the amount that passes this test is included)
 
 As of [DATE], the Company had $[AMOUNT] of revenue recognized from unapproved change orders and claims included in contract assets.
 
@@ -254,15 +270,17 @@ The Company estimates variable consideration using the method (expected value or
 
 *Estimates of Expected Credit Losses*
 
-The Company evaluates the collectibility of its contract receivables considering:
-- Historical collection experience
+The Company estimates expected credit losses on its receivables and contract assets under ASC 326 considering:
+- Historical loss experience
 - Customer creditworthiness
 - Current economic conditions
-- Industry trends
+- Reasonable and supportable forecasts {IF ELECTED: under the ASU 2025-05 practical expedient, the Company assumes balance sheet date conditions do not change for current balances}
 
 ---
 
 ## Remaining Performance Obligations (Backlog)
+
+*Drafting note: Nonpublic entities may omit this disclosure entirely (ASC 606-10-50-16). If backlog is presented voluntarily and includes amounts that are not remaining performance obligations, such as unsigned awards, label it as backlog and explain the difference.*
 
 ### Template 1: Standard Backlog Disclosure
 
@@ -315,7 +333,7 @@ The Company has elected the practical expedient in ASC 606-10-50-14 and does not
 
 **Costs to Obtain Contracts**
 
-The Company incurs costs to obtain contracts, including bid and proposal costs and sales commissions. Bid and proposal costs are expensed as incurred unless the costs are directly associated with a specific anticipated contract and are recoverable if the contract is obtained. Capitalizable contract acquisition costs are amortized as revenue is recognized over the contract term.
+The Company incurs costs to obtain contracts, including bid and proposal costs and sales commissions. Only incremental costs, meaning costs that would not have been incurred if the contract had not been obtained (such as a commission paid on award), are capitalized, if recovery is expected. Bid and proposal costs, and legal fees to negotiate a contract, are incurred whether or not the contract is won and are expensed as incurred unless they are explicitly chargeable to the customer regardless of the outcome. Capitalized costs are amortized consistent with the transfer of the related goods or services. {IF ELECTED: The Company expenses incremental costs of obtaining a contract when the amortization period would be one year or less.}
 
 As of [DATE] and [PRIOR YEAR DATE], the Company had capitalized contract acquisition costs of $[AMOUNT] and $[AMOUNT], respectively. Amortization of contract acquisition costs was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
@@ -323,10 +341,10 @@ As of [DATE] and [PRIOR YEAR DATE], the Company had capitalized contract acquisi
 
 The Company capitalizes certain costs incurred prior to the commencement of contract activities (pre-contract costs) when:
 - The costs relate directly to a specific contract or anticipated contract
-- The costs generate or enhance resources that will be used to satisfy performance obligations
+- The costs generate or enhance resources that will be used to satisfy performance obligations in the future
 - The costs are expected to be recovered
 
-Pre-contract costs include mobilization costs, pre-production engineering, and setup costs that are not included in the contract price. These costs are amortized over the life of the related contract as revenue is recognized.
+These costs may include mobilization, pre-production engineering, and setup costs that do not themselves transfer a good or service to the customer. They are amortized as revenue is recognized on the related contract. Ordinary labor, material, equipment, and subcontract costs of work performed are expensed as cost of revenue as incurred.
 
 As of [DATE] and [PRIOR YEAR DATE], the Company had capitalized costs to fulfill contracts of $[AMOUNT] and $[AMOUNT], respectively. Amortization of these costs was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
@@ -360,15 +378,20 @@ Changes in warranty liabilities for the years ended [DATE] are as follows:
 
 **Retainage**
 
-Retainage represents amounts billed to customers that are withheld pending satisfaction of specified conditions, typically final project completion and acceptance. Retainage is generally collected within [XX] days after final project acceptance.
+*Drafting note: Classify retainage by what still has to happen before it is due. If payment is conditional on further performance, completion, or acceptance, the retainage is part of the **net contract asset or contract liability** for that contract, even though it has been billed. If only the passage of time remains, it is a **receivable**. See the [FASB staff educational paper on retainage](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf) (April 2025), which illustrates existing GAAP. The gross disclosures below are voluntary.*
 
-Retainage receivable consists of:
+Retainage represents amounts billed to customers that are withheld pending satisfaction of specified conditions, typically final project completion and acceptance. Retainage that remains conditional is included in contract assets or contract liabilities, net by contract. Retainage for which the right to payment is unconditional is included in accounts receivable. Retainage is generally collected within [XX] days after final project acceptance.
+
+Retainage withheld by customers is reported as follows:
 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
-| Retainage due within one year | $[AMOUNT] | $[AMOUNT] |
-| Retainage due after one year | [AMOUNT] | [AMOUNT] |
-| **Total retainage receivable** | **$[AMOUNT]** | **$[AMOUNT]** |
+| Conditional retainage included in contract assets | $[AMOUNT] | $[AMOUNT] |
+| Conditional retainage netted in contract liabilities | [AMOUNT] | [AMOUNT] |
+| Unconditional retainage included in accounts receivable | [AMOUNT] | [AMOUNT] |
+| **Total retainage** | **$[AMOUNT]** | **$[AMOUNT]** |
+
+{OPTIONAL: Of the total, $[AMOUNT] is expected to be collected after one year.}
 
 Retainage payable to subcontractors and suppliers that the Company withholds pending completion of contract requirements totaled $[AMOUNT] and $[AMOUNT] as of [DATE] and [PRIOR YEAR DATE], respectively.
 
@@ -380,7 +403,7 @@ Retainage payable to subcontractors and suppliers that the Company withholds pen
 
 **Provision for Contract Losses**
 
-When estimates indicate that a loss will be incurred on a contract upon completion, the entire estimated loss is recognized in the period in which the loss becomes evident. Provisions for losses on contracts are included in contract liabilities on the balance sheet.
+When estimates indicate that a loss will be incurred on a contract upon completion, the entire estimated loss is recognized in the period in which the loss becomes evident. The provision equals the total expected loss less any loss already recognized through the measure of progress. Provisions for losses are recorded as additional contract cost and reported as accrued contract losses in current liabilities.
 
 {IF APPLICABLE: During the year ended [DATE], the Company recognized provisions for estimated losses on contracts of $[AMOUNT], primarily related to [DESCRIPTION OF PROJECTS OR CIRCUMSTANCES CAUSING LOSSES]. As of [DATE], accrued contract losses totaled $[AMOUNT].}
 
@@ -415,7 +438,7 @@ These amounts primarily relate to [changes in estimated costs to complete | reso
 {CHOOSE ONE:}
 
 *Option A - No Significant Financing Component:*
-The Company's contracts generally do not include a significant financing component. Payment terms are typically based on project milestones or monthly progress, and the timing difference between the transfer of services and customer payment is generally less than one year.
+The Company's contracts generally do not include a significant financing component. Payment terms are typically based on project milestones or monthly progress, and the period between the transfer of services and customer payment is generally one year or less, in which case the Company applies the practical expedient not to adjust for a financing component. Amounts retained by customers are intended to protect the customer against nonperformance rather than to provide financing.
 
 *Option B - Significant Financing Component Exists:*
 Certain of the Company's contracts contain a significant financing component because the timing of customer payments differs significantly from the timing of the Company's performance. When contracts have a significant financing component, the Company adjusts the transaction price to reflect the time value of money.
@@ -450,11 +473,11 @@ The Company's balance sheet reflects the following contract-related items:
 
 *Current Assets:*
 - Accounts receivable, trade - amounts billed and currently due
-- Accounts receivable, retainage - amounts billed but withheld pending contract completion
-- Contract assets (costs and estimated earnings in excess of billings) - revenue recognized in excess of amounts billed
+- Accounts receivable, retainage - retainage for which only the passage of time remains before payment is due
+- Contract assets (costs and estimated earnings in excess of billings) - revenue recognized in excess of amounts billed, plus conditional retainage, net by contract
 
 *Noncurrent Assets:*
-- Retainage receivable, noncurrent - retainage expected to be collected after one year
+- Retainage, noncurrent - amounts expected to be collected after one year, if the Company does not use an operating cycle longer than one year to classify contract balances
 
 *Current Liabilities:*
 - Billings in excess of costs and estimated earnings (contract liabilities) - amounts billed in excess of revenue recognized

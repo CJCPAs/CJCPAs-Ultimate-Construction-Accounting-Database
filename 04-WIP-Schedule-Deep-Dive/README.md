@@ -6,7 +6,7 @@
 
 ## The Work-in-Progress Schedule: What Every Construction Accountant Must Know
 
-*"In construction accounting, the WIP schedule is not just a schedule—it's the financial heartbeat of the company."*
+The WIP schedule is the report that drives revenue, profit, and the largest contract balances on a contractor's financial statements.
 
 ---
 
@@ -72,7 +72,7 @@ The Work-in-Progress (WIP) Schedule is a comprehensive report showing the status
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
 │                                    WORK IN PROGRESS SCHEDULE                                             │
-│                                      As of December 31, 2024                                             │
+│                                      As of December 31, 2026                                             │
 ├────────┬───────────┬──────────┬───────────┬───────────┬──────────┬──────────┬───────────┬──────────────┤
 │        │ Contract  │ Costs    │ Est. Cost │ Total     │ Percent  │ Revenue  │ Billings  │ Over/(Under) │
 │ Job    │ Amount    │ to Date  │ to Compl. │ Est. Cost │ Complete │ Earned   │ to Date   │ Billing      │
@@ -88,7 +88,7 @@ Net Position:
   Costs in Excess of Billings (Underbillings)........... $ 128,333  (Jobs 101 + 103)
   Billings in Excess of Costs (Overbillings)............ $(171,429) (Job 102)
                                                          ─────────
-  Net Over/(Under) Billing.............................. $ (43,096)
+  Net Under/(Over) Billing.............................. $ (43,096)
 ```
 
 ---
@@ -98,8 +98,8 @@ Net Position:
 | Column | Definition | Source |
 |--------|------------|--------|
 | **Job Number** | Unique identifier | Job setup |
-| **Contract Amount** | Total contract price incl. approved COs | Contract docs |
-| **Costs to Date** | Cumulative costs incurred | Job cost system |
+| **Contract Amount** | Transaction price: contract price incl. approved COs, plus unapproved COs, claims, and bonuses only to the extent they pass the ASC 606 constraint, less expected penalties | Contract docs |
+| **Costs to Date** | Cumulative costs incurred, excluding inventory still in your control and significant wasted costs (see [uninstalled materials](../01-Construction-GAAP-Fundamentals/README.md#the-uninstalled-materials-problem)) | Job cost system |
 | **Est. Cost to Complete** | Remaining costs to finish | PM estimate |
 | **Total Estimated Cost** | Costs to Date + Est. to Complete | Calculation |
 | **Percent Complete** | Costs to Date ÷ Total Est. Cost | Calculation |
@@ -223,8 +223,8 @@ Compare original budget GP% to current projected GP%.
 | Job | Original GP% | Current GP% | Fade |
 |-----|--------------|-------------|------|
 | 101 | 30% | 25% | (5%) |
-| 102 | 22% | 19% | (3%) |
-| 103 | 28% | 25% | (3%) |
+| 102 | 22% | 16% | (6%) |
+| 103 | 28% | 20% | (8%) |
 
 Negative fade = declining profitability
 
@@ -232,7 +232,7 @@ Negative fade = declining profitability
 
 ## 5. WIP Schedule Formats
 
-### Format 1: Standard 8-Column
+### Format 1: Standard 9-Column
 
 ```
 Job | Contract | Costs TD | ETC | Total Est | % Comp | Rev Earned | Billed | O/(U)
@@ -313,11 +313,11 @@ Billing Status:
 
 ```
 WORK IN PROGRESS SCHEDULE SUMMARY
-December 31, 2024
+December 31, 2026
 ═══════════════════════════════════════════════════════════════════════════════
 
-                                           Costs      Estimated    Billings
-Job          Contract      to Date        Earnings    to Date     Over/(Under)
+                                           Costs       Revenue     Billings
+Job          Contract      to Date         Earned     to Date     Over/(Under)
 ─────────────────────────────────────────────────────────────────────────────
 Underbilled Jobs:
   101       $1,000,000    $  400,000    $  533,333   $  450,000   $ (83,333)
@@ -341,6 +341,8 @@ BALANCE SHEET PRESENTATION:
 ---
 
 ## 6. Common Problems and Red Flags
+
+Percentages in this section are rules of thumb for deciding what to look at, not standards.
 
 ### Problem 1: Stale Estimates
 
@@ -424,7 +426,7 @@ May      18%      -4%  ← Accelerating fade!
 
 ### Problem 7: 95%+ Complete with Significant ETC
 
-**Symptom:** Job shows 95% complete but 20% of costs remaining
+**Symptom:** Project manager reports 95% complete but 20% of costs remain on the schedule
 
 **Risk:** Punch list items, warranty work, disputes
 
@@ -460,7 +462,7 @@ May      18%      -4%  ← Accelerating fade!
 - Note retention held
 
 #### Step 6: Calculate Over/Under
-- Revenue earned - Billings
+- Billings - Revenue earned (positive = overbilled, negative = underbilled)
 - Separate into asset/liability
 
 #### Step 7: Review and Analyze
@@ -488,9 +490,9 @@ Day 12-15: Finalize and prepare reports
 
 | Job | Revenue | GP Earned | GP% | Status |
 |-----|---------|-----------|-----|--------|
-| 101 | $533,333 | $133,333 | 25.0% | On track |
-| 102 | $1,428,571 | $228,571 | 16.0% | Below bid |
-| 103 | $625,000 | $125,000 | 20.0% | On track |
+| 101 | $533,333 | $133,333 | 25.0% | Below bid (30%) |
+| 102 | $1,428,571 | $228,571 | 16.0% | Below bid (22%) |
+| 103 | $625,000 | $125,000 | 20.0% | Below bid (28%) - investigate |
 
 ---
 
@@ -517,6 +519,7 @@ Less: Revenue Earned           (2,586,904)
                                ──────────
 Remaining Backlog:             $1,663,096
 ```
+Add the full value of signed contracts that have not started to get total backlog.
 
 ---
 
@@ -537,7 +540,7 @@ Q4       $2.6M    $390K   15.0%  ← Declining!
 
 ### Example A: Simple Three-Job WIP
 
-**ABC Construction Company - WIP Schedule as of December 31, 2024**
+**ABC Construction Company - WIP Schedule as of December 31, 2026**
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
@@ -586,13 +589,27 @@ Net Under/(Over) Billing Position                 $  27,397
 **This is a LOSS CONTRACT!**
 
 **Required Treatment:**
-Recognize entire $50,000 loss immediately, regardless of percent complete.
+Recognize the entire $50,000 loss immediately (ASC 605-35-25-45). Part of it is already in the income statement through percent complete, so the provision is only the rest:
+
+**Provision = total expected loss × (1 - % complete)**
+
+Suppose costs to date are $220,000:
+
+| Step | Calculation | Amount |
+|------|-------------|--------|
+| % complete | $220,000 ÷ $550,000 | 40% |
+| Revenue earned | 40% × $500,000 | $200,000 |
+| Loss already recognized | $200,000 - $220,000 | ($20,000) |
+| Provision needed | $50,000 × (1 - 40%) | $30,000 |
+| Total loss recognized | $20,000 + $30,000 | $50,000 |
 
 **Journal Entry:**
 ```
-Dr. Loss on Construction Contracts       50,000
-    Cr. Provision for Loss on Contracts         50,000
+Dr. Cost of Revenue - Provision for Loss 30,000
+    Cr. Provision for Loss on Contracts         30,000
 ```
+
+Booking a $50,000 provision here would overstate the loss by $20,000. The full $50,000 is right only if no work has been done yet.
 
 ---
 
@@ -609,10 +626,11 @@ Dr. Loss on Construction Contracts       50,000
 | Total Billings | $1,200,000 |
 | Over/Under | $0 |
 
-**Completed Job Entry:**
+**Completed Job Entry** (only if you use the balance sheet Construction in Progress and Billings accounts):
 ```
 Dr. Billings on Construction Contracts  1,200,000
-    Cr. Costs and Estimated Earnings             1,200,000
+    Cr. Construction in Progress                 1,200,000
+                  (costs $980,000 + profit $220,000)
 ```
 
 Job is removed from WIP schedule, no over/under billing remains.
@@ -621,12 +639,12 @@ Job is removed from WIP schedule, no over/under billing remains.
 
 ## The WIP Schedule Note Disclosure
 
-**Required Financial Statement Disclosure:**
+**Traditional Construction Disclosure** (widely used, and usually expected by sureties and lenders). ASC 606 does not prescribe this table. It does require every entity, public or private, to disclose opening and closing balances of receivables, contract assets, and contract liabilities (606-10-50-8 and 50-11). See [Contract Balances](../docs/07-financial-statement-footnotes/04-Contract-Balances.md).
 
 ```
 NOTE X - CONTRACTS IN PROGRESS
 
-The following is a summary of contracts in progress at December 31, 2024:
+The following is a summary of contracts in progress at December 31, 2026:
 
   Costs incurred on uncompleted contracts               $2,270,000
   Estimated earnings                                       487,397

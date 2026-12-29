@@ -2,7 +2,7 @@
 
 ## Overview
 
-ASC 842, Leases, requires lessees to recognize most leases on the balance sheet and to provide extensive disclosures about leasing activities. Construction companies often have significant leases for equipment, vehicles, office space, and job site facilities.
+ASC 842, Leases, requires lessees to recognize most leases on the balance sheet and to provide extensive disclosures about leasing activities. Construction companies often have significant leases for equipment, vehicles, office space, and job site facilities. ASC 842 has applied to private companies since fiscal years beginning after December 15, 2021.
 
 ---
 
@@ -18,12 +18,16 @@ ROU assets represent the Company's right to use an underlying asset for the leas
 
 The Company uses its incremental borrowing rate to determine the present value of lease payments when the rate implicit in the lease is not readily determinable. The incremental borrowing rate is the rate the Company would pay to borrow, on a collateralized basis, an amount equal to the lease payments over a similar term.
 
-The ROU asset also includes any lease payments made at or before commencement and excludes lease incentives received. Lease terms may include options to extend or terminate the lease when it is reasonably certain the Company will exercise that option.
+{ALTERNATIVE FOR ENTITIES THAT ARE NOT PUBLIC BUSINESS ENTITIES:} When the rate implicit in the lease is not readily determinable, the Company has elected to use a risk-free rate for a period comparable to the lease term for the following classes of underlying assets: [CLASSES]. For all other classes, the Company uses its incremental borrowing rate.
+
+> **Drafting note:** The risk-free rate election is made by class of underlying asset, and the election and the classes must be disclosed (ASC 842-20-30-3 and 842-20-50-10, as amended by [ASU 2021-09](https://viewpoint.pwc.com/dt/us/en/fasb_financial_accou/asus_fulltext/2021/asu2021-09/ASU-2021-09/asu2021-09.html)). A risk-free rate is usually lower than the borrowing rate, so it produces larger lease liabilities. Check the effect on covenants and surety ratios first. The implicit rate must still be used whenever it is readily determinable.
+
+The ROU asset also includes initial direct costs and any lease payments made at or before commencement, and is reduced by lease incentives received. The lease term includes periods covered by an option to extend when the Company is reasonably certain to exercise it, and by an option to terminate when the Company is reasonably certain not to exercise it.
 
 **Practical Expedients**
 
 The Company has elected the following practical expedients:
-- **Short-term lease exemption**: Leases with terms of 12 months or less are not recorded on the balance sheet. Lease expense for short-term leases is recognized on a straight-line basis over the lease term.
+- **Short-term lease exemption**: Leases with terms of 12 months or less that do not include a purchase option the Company is reasonably certain to exercise are not recorded on the balance sheet. Lease expense for short-term leases is recognized on a straight-line basis over the lease term.
 - **Non-separation of lease and non-lease components**: For all classes of underlying assets, the Company has elected to not separate lease components from non-lease components (such as maintenance services).
 
 **Variable Lease Payments**
@@ -38,7 +42,7 @@ Variable lease payments that depend on an index or rate are included in the meas
 
 The Company leases construction equipment, vehicles, and other assets to supplement its owned fleet and meet project-specific requirements. Leases are classified as either operating or finance leases based on criteria specified in ASC 842.
 
-The Company often enters into short-term equipment rentals for specific projects. These arrangements, typically month-to-month or for terms of less than 12 months, are not recorded on the balance sheet under the short-term lease practical expedient. Short-term rental expense is recognized as incurred and charged to the applicable projects.
+The Company often enters into short-term equipment rentals for specific projects. These arrangements, typically month-to-month or for terms of 12 months or less, are not recorded on the balance sheet under the short-term lease practical expedient. {Do not assume that a month-to-month rental is short term. If renewal through the end of a project is reasonably certain and the project runs longer than 12 months, the expedient may not apply.} Short-term rental expense is recognized on a straight-line basis over the lease term, with variable amounts recognized as incurred, and is charged to the applicable projects.
 
 ---
 
@@ -94,21 +98,20 @@ Changes in operating lease right-of-use assets during the year ended [DATE] are 
 
 **Lease Costs**
 
-The components of lease cost for the years ended [DATE] are as follows:
+The components of lease cost for the years ended [DATE] and [PRIOR YEAR DATE] are as follows:
 
 |  | [YEAR] | [PRIOR YEAR] |
 |--|--------|--------------|
-| **Operating lease cost:** |  |  |
-| Fixed lease cost | $[AMOUNT] | $[AMOUNT] |
-| Variable lease cost | [AMOUNT] | [AMOUNT] |
-| Short-term lease cost | [AMOUNT] | [AMOUNT] |
-| **Total operating lease cost** | **$[AMOUNT]** | **$[AMOUNT]** |
+| **Operating lease cost** | **$[AMOUNT]** | **$[AMOUNT]** |
 |  |  |  |
 | **Finance lease cost:** |  |  |
 | Amortization of ROU assets | $[AMOUNT] | $[AMOUNT] |
 | Interest on lease liabilities | [AMOUNT] | [AMOUNT] |
 | **Total finance lease cost** | **$[AMOUNT]** | **$[AMOUNT]** |
 |  |  |  |
+| Short-term lease cost | $[AMOUNT] | $[AMOUNT] |
+| Variable lease cost | [AMOUNT] | [AMOUNT] |
+| Less: Sublease income | ([AMOUNT]) | ([AMOUNT]) |
 | **Total lease cost** | **$[AMOUNT]** | **$[AMOUNT]** |
 
 Lease costs are included in [cost of revenue and general and administrative expenses] in the accompanying statements of income based on the use of the underlying assets.
@@ -129,7 +132,7 @@ The Company rents equipment on a short-term basis to supplement its owned fleet.
 
 **Maturities of Operating Lease Liabilities**
 
-Future minimum lease payments under non-cancelable operating leases as of [DATE] are as follows:
+Undiscounted future lease payments under non-cancelable operating leases as of [DATE] are as follows:
 
 | Year Ending [DATE] | Amount |
 |--------------------|--------|
@@ -139,7 +142,7 @@ Future minimum lease payments under non-cancelable operating leases as of [DATE]
 | [YEAR 4] | [AMOUNT] |
 | [YEAR 5] | [AMOUNT] |
 | Thereafter | [AMOUNT] |
-| **Total future minimum lease payments** | **$[AMOUNT]** |
+| **Total undiscounted lease payments** | **$[AMOUNT]** |
 | Less: Imputed interest | ([AMOUNT]) |
 | **Present value of lease liabilities** | **$[AMOUNT]** |
 
@@ -149,7 +152,7 @@ Future minimum lease payments under non-cancelable operating leases as of [DATE]
 
 **Maturities of Finance Lease Liabilities**
 
-Future minimum lease payments under finance leases as of [DATE] are as follows:
+Undiscounted future lease payments under finance leases as of [DATE] are as follows:
 
 | Year Ending [DATE] | Amount |
 |--------------------|--------|
@@ -159,7 +162,7 @@ Future minimum lease payments under finance leases as of [DATE] are as follows:
 | [YEAR 4] | [AMOUNT] |
 | [YEAR 5] | [AMOUNT] |
 | Thereafter | [AMOUNT] |
-| **Total future minimum lease payments** | **$[AMOUNT]** |
+| **Total undiscounted lease payments** | **$[AMOUNT]** |
 | Less: Imputed interest | ([AMOUNT]) |
 | **Present value of lease liabilities** | **$[AMOUNT]** |
 
@@ -169,7 +172,7 @@ Future minimum lease payments under finance leases as of [DATE] are as follows:
 
 **Maturities of Lease Liabilities**
 
-Future minimum lease payments under non-cancelable leases as of [DATE] are as follows:
+Undiscounted future lease payments under non-cancelable leases as of [DATE] are as follows:
 
 | Year Ending [DATE] | Operating Leases | Finance Leases | Total |
 |--------------------|-----------------|----------------|-------|
@@ -253,7 +256,7 @@ The Company leases construction equipment under both operating and finance lease
 | Excavators | Finance/Operating | 3-5 years |
 | Trucks and trailers | Finance | 3-5 years |
 | Light vehicles | Operating | 3-4 years |
-| Small tools and equipment | Short-term | <12 months |
+| Small tools and equipment | Short-term | 12 months or less |
 
 Equipment leases often include purchase options at the end of the lease term, which the Company evaluates based on the equipment's condition, market value, and future needs.
 
@@ -288,7 +291,7 @@ Certain of the Company's leases contain options to extend or terminate the lease
 
 As of [DATE], the Company has [included | excluded] renewal options for [XX] leases with potential additional lease payments of $[AMOUNT] over [XX] additional years.
 
-Termination options are generally not considered when measuring lease liabilities unless the Company has a specific expectation to terminate the lease early.
+Periods covered by an option to terminate are included in the lease term when the Company is reasonably certain not to exercise that option.
 
 ---
 
@@ -331,10 +334,10 @@ During the year ended [DATE], the Company entered into a sale-leaseback transact
 The transaction [qualified | did not qualify] as a sale under ASC 842. {CHOOSE ONE:}
 
 *If Qualified as Sale:*
-The Company recognized a gain of $[AMOUNT] on the sale, representing the excess of the sale price over the carrying value of the assets. The gain is included in [other income | gain on sale of assets] in the accompanying statement of income.
+The Company recognized a gain of $[AMOUNT] on the sale, representing the excess of the sale price over the carrying value of the assets, adjusted for any off-market terms. The gain is included in [income from operations | gain on sale of assets, within income from operations] in the accompanying statement of income.
 
 *If Did Not Qualify as Sale:*
-The transaction was accounted for as a financing arrangement. The assets remain on the Company's balance sheet and are depreciated over their useful lives. The proceeds received are recorded as a financing obligation and will be reduced by lease payments over the lease term.
+The transaction was accounted for as a financing arrangement. The assets remain on the Company's balance sheet and are depreciated over their useful lives. The proceeds received are recorded as a financing obligation and will be reduced by the principal portion of payments over the lease term; the remainder is recognized as interest expense.
 
 ---
 
@@ -342,7 +345,7 @@ The transaction was accounted for as a financing arrangement. The assets remain 
 
 **Financing Obligations (Sale-Leaseback)**
 
-The Company has entered into sale-leaseback transactions that do not qualify as sales under ASC 842 because the leasebacks are classified as finance leases. These transactions are accounted for as financing arrangements.
+The Company has entered into sale-leaseback transactions that do not qualify as sales under ASC 842 because [the leasebacks are classified as finance leases | the Company holds a repurchase option that prevents the buyer from obtaining control]. These transactions are accounted for as financing arrangements.
 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
@@ -371,7 +374,7 @@ During the year ended [DATE], the Company modified certain lease agreements resu
 | Payment changes | [XX] | $[AMOUNT] | $[AMOUNT] |
 | Other modifications | [XX] | $[AMOUNT] | $[AMOUNT] |
 
-{IF APPLICABLE: Lease modifications included negotiated rent concessions of $[AMOUNT] in response to [COVID-19 | economic conditions | other factors].}
+{IF APPLICABLE: Lease modifications included negotiated rent concessions of $[AMOUNT] in response to [REASON].}
 
 ---
 
@@ -381,7 +384,7 @@ During the year ended [DATE], the Company modified certain lease agreements resu
 
 **Impairment of Right-of-Use Assets**
 
-The Company evaluates ROU assets for impairment when indicators of impairment exist. Impairment is recognized when the carrying amount of the ROU asset exceeds its fair value.
+The Company evaluates ROU assets for impairment when indicators of impairment exist. If the carrying amount of the asset group that includes the ROU asset is not recoverable from its undiscounted future cash flows, an impairment loss is recognized for the excess of the carrying amount over fair value.
 
 {CHOOSE ONE:}
 
@@ -415,6 +418,10 @@ Equipment held for rental to others had a net book value of $[AMOUNT] and $[AMOU
 
 The Company leases [office facilities | equipment yards | equipment | OTHER] from entities owned by [shareholders | members | partners | officers] of the Company. See Note [X] - Related Party Transactions for additional information.
 
+{IF ELECTED (private companies, written arrangements only):} For leases with entities under common control, the Company uses the written terms and conditions of the arrangement to determine whether a lease exists and how it is classified and accounted for.
+
+> **Drafting note:** The written-terms expedient comes from ASU 2023-01 and is applied arrangement by arrangement. It is unavailable for an oral arrangement, so put a yard or office lease with an owner's entity in writing. Without the election, the lease is evaluated on its legally enforceable terms.
+
 Related party lease expense was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
 Related party lease assets and liabilities included in the accompanying balance sheet:
@@ -434,7 +441,7 @@ Related party lease assets and liabilities included in the accompanying balance 
 
 The Company subleases a portion of its [office space | facility | OTHER] to [SUBLESSEE]. Sublease income was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
-Future minimum sublease income to be received under non-cancelable subleases as of [DATE]:
+Undiscounted sublease income to be received under non-cancelable subleases as of [DATE]:
 
 | Year Ending [DATE] | Amount |
 |--------------------|--------|

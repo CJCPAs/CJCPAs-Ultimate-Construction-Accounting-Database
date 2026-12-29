@@ -57,9 +57,10 @@ Unlike insurance, the surety expects no loss. If a claim occurs, the surety has 
 
 ### Miller Act Requirements
 
-Federal projects over $150,000 require:
-- Performance bond: 100% of contract value
-- Payment bond: 100% of contract value (up to $5M), scaled above
+Federal construction contracts over $150,000 generally require (the statute says $100,000; the [FAR threshold](https://www.acquisition.gov/far/28.102-1) is $150,000):
+- Performance bond: 100% of original contract price, unless the contracting officer determines a lesser amount is adequate
+- Payment bond: 100% of original contract price, unless the contracting officer finds in writing that amount impractical; never less than the performance bond ([FAR 28.102-2](https://www.acquisition.gov/far/28.102-2))
+- Contracts over $35,000 up to $150,000: alternative payment protection
 
 ### Little Miller Acts
 
@@ -89,10 +90,13 @@ Key Ratios:
 - Current Ratio = Current Assets / Current Liabilities
 - Quick Ratio = (Cash + Receivables) / Current Liabilities
 
-Bonding Rule of Thumb:
-- Single job limit: 10-15× working capital
-- Aggregate limit: 20-30× working capital
+Bonding Rules of Thumb (vary by surety; not a standard):
+- Single job limit: about 10× adjusted working capital (range 10-15×)
+- Aggregate limit: 10-20× adjusted working capital
+- Also tested against net worth (about 10×); the LESSER result governs
 ```
+
+Sureties start from **adjusted** working capital, not the balance sheet number. They commonly discount or exclude old receivables, related-party notes, inventory, prepaid expenses, and underbillings that are not supported by approved change orders and a sound estimate to complete. See, for example, [UHY's guide to bonding capacity](https://uhy-us.com/insights/news/2026/august/a-contractor-s-guide-to-increasing-bonding-capacity).
 
 ### Sample Bonding Capacity Calculation
 
@@ -116,8 +120,16 @@ Current Liabilities:
 Working Capital                  $2,020,000
 Current Ratio                    1.98
 
-Estimated Single Job Capacity: $2,020,000 × 12 = $24,240,000
-Estimated Aggregate Capacity: $2,020,000 × 25 = $50,500,000
+Surety Adjustments (illustrative):
+  Inventory excluded (100%)        (175,000)
+  Underbillings discounted (50%)   (325,000)
+Adjusted Working Capital         $1,520,000
+
+Estimated Single Job Capacity: $1,520,000 × 10 = $15,200,000
+Estimated Aggregate Capacity:  $1,520,000 × 15 = $22,800,000
+
+(Using unadjusted working capital would overstate both limits by
+about a third.)
 ```
 
 ## Bond Accounting
@@ -135,6 +147,8 @@ Dr. Prepaid Bond Premium              $75,000
 **Amortization (over contract period):**
 ```
 12-month contract, monthly amortization: $6,250
+(Or amortize in line with progress on the contract. Do not let an
+up-front premium inflate percent complete in the first month.)
 
 Dr. Contract Costs - Bond Expense      $6,250
     Cr. Prepaid Bond Premium                   $6,250
@@ -299,13 +313,13 @@ Surety Bonds
 The Company has outstanding surety bonds totaling approximately $45 million,
 consisting primarily of performance and payment bonds required for construction
 contracts. The Company has agreed to indemnify the surety against losses. At
-December 31, 2024, there were no known claims under these bonds.
+December 31, 2026, there were no known claims under these bonds.
 
 Insurance
 The Company maintains comprehensive insurance coverage including commercial
 general liability, workers' compensation, and commercial auto. The Company is
 self-insured for health benefits with stop-loss coverage for claims exceeding
-$75,000 per individual. The self-insurance liability at December 31, 2024
+$75,000 per individual. The self-insurance liability at December 31, 2026
 was $185,000.
 ```
 
@@ -333,5 +347,5 @@ was $185,000.
 
 ---
 
-*Previous: [Joint Ventures](../01-construction-accounting-fundamentals/07-joint-ventures.md)*  
+*Previous: [Year-End Close](../01-construction-accounting-fundamentals/08-year-end-close.md)*  
 *Next: [Contract Types](02-contract-types.md)*

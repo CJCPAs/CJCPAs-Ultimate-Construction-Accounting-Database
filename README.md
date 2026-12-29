@@ -8,7 +8,7 @@
 
 ## 🌐 Open Source & Community-Driven
 
-**A comprehensive, community-driven resource for construction accounting** — covering GAAP accounting, audit procedures, review and compilation engagements, and financial statement disclosures for the construction industry.
+**A community-driven resource for construction accounting** — covering GAAP accounting, audit procedures, review and compilation engagements, and financial statement disclosures for the construction industry.
 
 We believe accurate construction accounting information should be accessible to practitioners everywhere. This is an **open source project** and we welcome contributions, corrections, and improvements from the community. If you find an error or have expertise to share, please contribute! Together, we can make this resource better for everyone.
 
@@ -26,6 +26,7 @@ We believe accurate construction accounting information should be accessible to 
 - [05-Billing-Methods](docs/01-construction-accounting-fundamentals/05-billing-methods.md) - Progress billing and retainage
 - [06-Equipment-Accounting](docs/01-construction-accounting-fundamentals/06-equipment-accounting.md) - Fixed assets in construction
 - [07-Joint-Ventures](docs/01-construction-accounting-fundamentals/07-joint-ventures.md) - Partnership and JV accounting
+- [08-Year-End-Close](docs/01-construction-accounting-fundamentals/08-year-end-close.md) - Closing checklist and a four-job example, from WIP to balance sheet
 
 ### Industry-Specific Topics
 - [01-Bonding-Insurance](docs/02-industry-specific/01-bonding-insurance.md) - Surety bonds and insurance requirements
@@ -61,7 +62,7 @@ We believe accurate construction accounting information should be accessible to 
 - [04-Estimate-Manipulation](docs/06-common-issues/04-estimate-manipulation.md) - Detecting estimate manipulation
 
 ### Financial Statement Footnote Disclosures
-A comprehensive library of disclosure templates for construction company financial statements:
+A library of disclosure templates for construction company financial statements:
 - [01-Disclosure-Overview](docs/07-financial-statement-footnotes/01-Disclosure-Overview.md) - Framework and guidance
 - [02-Significant-Accounting-Policies](docs/07-financial-statement-footnotes/02-Significant-Accounting-Policies.md) - Policy disclosures
 - [03-Revenue-Recognition-Disclosures](docs/07-financial-statement-footnotes/03-Revenue-Recognition-Disclosures.md) - ASC 606 disclosures
@@ -83,6 +84,23 @@ A comprehensive library of disclosure templates for construction company financi
 - [19-Insurance-Bonding](docs/07-financial-statement-footnotes/19-Insurance-Bonding.md) - Insurance and surety disclosures
 - [20-Construction-Specific](docs/07-financial-statement-footnotes/20-Construction-Specific.md) - Industry-specific disclosures
 
+### In-Depth Sections
+Longer walkthroughs of the same subjects, with worked examples and journal entries:
+- [Construction GAAP Fundamentals](01-Construction-GAAP-Fundamentals/README.md) - ASC 606 applied to contractors
+- [Balance Sheet Line Items](02-Balance-Sheet-Line-Items/README.md) - Assets, liabilities, and equity
+- [Income Statement Line Items](03-Income-Statement-Line-Items/README.md) - Revenue, cost of revenue, and expenses
+- [WIP Schedule Deep Dive](04-WIP-Schedule-Deep-Dive/README.md) - Building and reading the WIP schedule
+- [Assurance Overview](05-Assurance-Overview/README.md) - Audit, review, and compilation compared
+- [Financial Statement Audits](06-Financial-Statement-Audits/README.md) - Audit approach
+  - [Risk Assessment](06-Financial-Statement-Audits/B-Risk-Assessment/README.md) - Risks by assertion and an estimate sensitivity test
+  - [Balance Sheet Audit](06-Financial-Statement-Audits/C-Balance-Sheet-Audit/README.md) - Procedures by account
+  - [Income Statement Audit](06-Financial-Statement-Audits/D-Income-Statement-Audit/README.md) - WIP tie-out, payroll, overhead, and interest
+  - [Sampling and Testing](06-Financial-Statement-Audits/E-Sampling-Testing/README.md) - Sample sizes and evaluating errors
+- [WIP Audit](07-WIP-Audit-Comprehensive/README.md) - Auditing the WIP schedule
+
+### Templates
+- [WIP schedule template (Excel)](templates/wip-schedule-template.xlsx) - Percent complete, over/under billing, conditional retainage, and loss provision, with example jobs
+
 ---
 
 ## 🎯 Purpose
@@ -98,10 +116,11 @@ This database is designed as a reference resource for:
 ## 📚 How to Use This Database
 
 1. **New to construction accounting?** Start with [Construction Accounting Overview](docs/01-construction-accounting-fundamentals/01-overview.md)
-2. **Planning an engagement?** Review the relevant assurance section (Audits, Reviews, or Compilations)
-3. **Need specific guidance?** Use the table of contents to navigate to your topic
-4. **Looking for red flags?** Check the [Common Issues](docs/06-common-issues/) section
-5. **Drafting disclosures?** See the [Financial Statement Footnote Disclosures](#financial-statement-footnote-disclosures) section
+2. **Closing the books?** Follow the [Year-End Close](docs/01-construction-accounting-fundamentals/08-year-end-close.md) checklist and use the [WIP template](templates/wip-schedule-template.xlsx)
+3. **Planning an engagement?** Start with [Assurance Overview](05-Assurance-Overview/README.md), then [Audit Planning](docs/03-financial-statement-audits/01-audit-planning.md), [Review Overview](docs/04-financial-statement-reviews/01-review-overview.md), or [Compilation Overview](docs/05-financial-statement-compilations/01-compilation-overview.md)
+4. **Need specific guidance?** Use the table of contents to navigate to your topic
+5. **Looking for red flags?** Check the [Common Issues](docs/06-common-issues/) section
+6. **Drafting disclosures?** See the [Financial Statement Footnote Disclosures](#financial-statement-footnote-disclosures) section
 
 ---
 
@@ -117,9 +136,21 @@ This database references guidance from the following authoritative sources:
   - [ASC 450](https://asc.fasb.org/450) - Contingencies
   - [ASC 855](https://asc.fasb.org/855) - Subsequent Events
 
+**Recent changes to check when closing a December 31, 2026 year-end (private companies):**
+
+| Standard | What it does | Effective |
+|---|---|---|
+| [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) | Optional relief for estimating credit losses on current receivables and contract assets | Annual periods beginning after December 15, 2025 |
+| [ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf) | Income taxes paid by jurisdiction; narrative rate reconciliation for private companies | Annual periods beginning after December 15, 2025 |
+| [FASB staff paper on retainage](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf) | Explains when retainage is a receivable and when it is part of the contract asset or liability | April 2025; explains existing GAAP |
+| [SSARS No. 27](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-27) | Preparation standard (AR-C 70) does not have to be applied when statements are prepared as part of certain consulting engagements | Statements for periods ending on or after December 15, 2026 |
+| [SAS No. 149](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-auditing-standards-no-149) | Revised group audit requirements; relevant to contractors with joint ventures and subsidiaries | Group audits for periods ending on or after December 15, 2026 |
+
+*This list is not complete. See the [FASB effective dates table](https://www.fasb.org/standards/accounting-standard-updated-effective-date).*
+
 ### Auditing Standards
-- **AICPA Statements on Auditing Standards (SAS)** - [aicpa.org](https://www.aicpa.org/research/standards/auditattest/sas.html)
-- **AICPA Statements on Standards for Accounting and Review Services (SSARS)** - [aicpa.org](https://www.aicpa.org/research/standards/auditattest/ssars.html)
+- **AICPA Statements on Auditing Standards (SAS)** - [aicpa-cima.com](https://www.aicpa-cima.com/resources/download/aicpa-statements-on-auditing-standards-currently-effective)
+- **AICPA Statements on Standards for Accounting and Review Services (SSARS)** - [aicpa-cima.com](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)
 
 ### Industry Resources
 - **AICPA Audit and Accounting Guide: Construction Contractors** - Industry-specific guidance
@@ -137,7 +168,7 @@ This database is periodically updated to reflect:
 - Industry best practices
 - Community contributions and corrections
 
-**Last Updated:** December 2024
+**Last Updated:** December 2026
 
 ---
 

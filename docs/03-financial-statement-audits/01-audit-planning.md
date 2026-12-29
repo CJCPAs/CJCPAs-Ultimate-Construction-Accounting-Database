@@ -37,6 +37,8 @@ ENTITY UNDERSTANDING CHECKLIST
 
 ## Risk Assessment
 
+**Standards in force.** SAS No. 145 (AU-C 315) governs risk assessment; SAS No. 143 (AU-C 540) governs auditing estimates; SAS No. 146 (AU-C 220) applies to engagement quality for periods beginning on or after December 15, 2025; and SAS No. 149 (AU-C 600) applies to group audits, including many contractors with joint ventures, for periods ending on or after December 15, 2026. SAS No. 150 (external confirmations) and SAS No. 151 (fraud) are effective for periods ending on or after December 15, 2028, with early implementation permitted. Sources: [SAS 146](https://assets.ctfassets.net/rb9cdnjh59cm/2cwUmdFAd71IJFBO2edDw5/eb859c6aa309eb7151d198fe0b26f10c/sas-146.pdf), [SAS 149 at a glance](https://assets.ctfassets.net/rb9cdnjh59cm/5FVz9QmM7a6U26QfmRo7Xo/5cd1bc628db9efa25162e3a87d373bb3/92317096_sas-149-sqms-3-at-a-glance.pdf), [SAS 151](https://assets.ctfassets.net/rb9cdnjh59cm/6ezNDY91VxUxCMvhr7x8jl/de4a57b29229e79790a9c0b002bfdbf2/sas-151.pdf).
+
 ### Inherent Risk Factors
 
 | Risk Factor | High Risk Indicators |
@@ -58,7 +60,11 @@ ENTITY UNDERSTANDING CHECKLIST
 6. **Payroll Fraud:** Ghost employees, time padding
 7. **Estimate Manipulation:** Overstating profit margins
 
+Presume a fraud risk in revenue recognition unless you document why the presumption is rebutted, and always treat management override of controls as a significant risk.
+
 ### Risk Assessment Matrix
+
+Ratings below are illustrative. Under SAS No. 145, assess inherent risk at the assertion level on a spectrum (risks near the top are significant risks), and assess control risk separately. If you do not plan to test operating effectiveness, control risk is at maximum and the risk of material misstatement equals inherent risk.
 
 | Account/Assertion | Inherent Risk | Control Risk | Risk of Material Misstatement |
 |-------------------|---------------|--------------|------------------------------|
@@ -74,13 +80,14 @@ ENTITY UNDERSTANDING CHECKLIST
 
 ### Materiality Considerations
 
-**Common Bases:**
+**Common Bases** (practice conventions; auditing standards do not prescribe percentages):
+
 | Base | Typical Range | When to Use |
 |------|---------------|-------------|
 | Total Revenue | 0.5% - 2% | Established contractors |
 | Gross Profit | 2% - 5% | When GP is key metric |
 | Total Assets | 0.5% - 2% | Asset-intensive operations |
-| Net Income | 3% - 5% | Profitable operations |
+| Pre-Tax Income | 3% - 10% | Profitable operations with stable earnings |
 | Equity | 2% - 5% | When equity covenant exists |
 
 **Construction-Specific Factors:**
@@ -106,7 +113,7 @@ Posting Threshold: 5% of Overall
 Amount: $12,500
 
 Qualitative Factors Considered:
-- Surety requires unqualified opinion
+- Surety requires unmodified opinion
 - Bank covenant requires 1.25 current ratio
 - First year audit - increased risk
 ```
@@ -120,6 +127,8 @@ Qualitative Factors Considered:
 | Primarily Substantive | Small company, weak controls |
 | Combined | Larger company, good controls |
 | Control Reliance | Sophisticated systems, strong controls |
+
+Even a primarily substantive approach requires the auditor to evaluate the design and implementation of identified controls, including controls over significant risks such as contract revenue and estimates.
 
 ### Key Audit Areas by Cycle
 
@@ -153,7 +162,8 @@ Financing Cycle:
 
 ### Analytical Procedures
 
-**Industry Metrics Analysis:**
+**Industry Metrics Analysis** (ranges are illustrative starting points, not published benchmarks; they vary widely by trade and size, so set expectations from the client's own history and current industry survey data):
+
 | Metric | Calculation | Expected Range |
 |--------|-------------|----------------|
 | Gross Profit % | GP / Revenue | 12-25% |

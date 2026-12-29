@@ -1,6 +1,6 @@
 # D. Long-Term Liabilities
 
-## Complete Guide to Construction Company Long-Term Liabilities
+## Guide to Construction Company Long-Term Liabilities
 
 ---
 
@@ -10,7 +10,7 @@
 2. [Equipment Loans](#2-equipment-loans)
 3. [Mortgages Payable](#3-mortgages-payable)
 4. [Shareholder/Related Party Loans](#4-shareholderrelated-party-loans)
-5. [Capital Lease Obligations](#5-capital-lease-obligations)
+5. [Finance Lease Obligations](#5-finance-lease-obligations)
 6. [Deferred Income Taxes](#6-deferred-income-taxes)
 7. [Other Long-Term Liabilities](#7-other-long-term-liabilities)
 
@@ -212,8 +212,10 @@ Many commercial mortgages have shorter terms than amortization:
 
 **Classification Issue:**
 If balloon payment due within 12 months, the ENTIRE remaining balance becomes current UNLESS:
-- Refinancing is committed
-- Company has ability and intent to refinance
+- The company intends to refinance on a long-term basis, **and**
+- It has shown it can: before the financial statements are issued, it either completed the refinancing or signed a financing agreement that meets the tests in ASC 470-10-45-14
+
+A lender's informal assurance does not meet this test.
 
 ---
 
@@ -289,7 +291,7 @@ Loans from owners, shareholders, or related entities:
 **Subordination:**
 - Often subordinated to bank debt
 - May be required by primary lender
-- Impacts classification
+- Does not by itself make the loan long-term. A loan payable **on demand** is current unless the owner has agreed in writing not to demand payment for more than a year
 
 ---
 
@@ -300,7 +302,7 @@ Loans from owners, shareholders, or related entities:
 | **Subordinated** | Repayment after other creditors | Often treated like equity |
 | **Unsubordinated** | Standard creditor rights | Treated as debt |
 
-**Surety companies often want shareholder loans subordinated** and may treat subordinated debt as equity for bonding purposes.
+**Surety companies often want shareholder loans subordinated** and may treat subordinated debt as equity for bonding purposes. For GAAP it is still a **liability**, and the terms must be disclosed as a related party transaction (ASC 850).
 
 ---
 
@@ -351,12 +353,16 @@ LONG-TERM LIABILITIES:
 
 ---
 
-## 5. Capital Lease Obligations
+## 5. Finance Lease Obligations
 
 ### Definition
-Under ASC 842, leases meeting certain criteria are recorded as finance leases (formerly capital leases):
+Under ASC 842, leases meeting certain criteria are **finance leases** (called capital leases under the old ASC 840). All others are **operating leases**.
+
+**Both types go on the balance sheet** if the term is over 12 months:
 - Right-of-use asset recorded
 - Lease liability recorded
+
+The difference is mainly in the income statement: a finance lease shows amortization and interest separately, while an operating lease shows a single straight-line lease cost. Show finance and operating lease balances separately (or disclose which lines they are in).
 
 ---
 
@@ -364,9 +370,9 @@ Under ASC 842, leases meeting certain criteria are recorded as finance leases (f
 
 **Any ONE of these criteria:**
 1. Ownership transfers at end of lease
-2. Bargain purchase option exists
-3. Lease term is 75%+ of useful life
-4. Present value of payments is 90%+ of fair value
+2. Lessee is reasonably certain to exercise a purchase option
+3. Lease term is for the major part of the asset's remaining economic life (ASC 842 accepts 75% or more as one reasonable approach)
+4. Present value of payments and any lessee residual guarantee is substantially all of fair value (90% or more is one reasonable approach)
 5. Asset is specialized with no alternative use to lessor
 
 ---
@@ -377,8 +383,9 @@ Under ASC 842, leases meeting certain criteria are recorded as finance leases (f
 |-----------|-------------------|
 | Heavy equipment | $1 buyout leases |
 | Trucks | Lease-to-own programs |
-| Office equipment | High-residual leases |
-| Real property | Sale-leaseback arrangements |
+| Office equipment | $1 buyout or full-payout leases (fair-market-value leases are usually operating) |
+
+**Sale-leasebacks:** if the leaseback would be a finance lease, the deal is not a sale under ASC 842-40. Keep the asset and record the cash as a loan.
 
 ---
 
@@ -426,7 +433,9 @@ LONG-TERM LIABILITIES:
 ## 6. Deferred Income Taxes
 
 ### Definition
-Temporary differences between book and tax accounting that will result in future tax payments.
+Tax effects of temporary differences between book and tax accounting that will result in future tax payments (liabilities) or future tax savings (assets).
+
+**Who records them:** mainly **C corporations**. S corporations, partnerships, and most LLCs pass income to their owners and generally record no federal deferred taxes. They may still have entity-level state taxes.
 
 ---
 
@@ -444,7 +453,15 @@ Temporary differences between book and tax accounting that will result in future
 ### Construction-Specific Issues
 
 **Completed Contract Method (Tax):**
-Small contractors (< $25M average revenue) may use completed contract for tax.
+Small contractors may use completed contract for tax on contracts they expect to finish within two years (three years for residential construction contracts under the 2025 tax law; confirm the effective date for your year). The test is average annual gross receipts for the **three prior tax years** at or below the IRC 448(c) limit:
+
+| Tax year beginning in | Limit |
+|---|---|
+| 2025 | $31 million |
+| 2026 | $32 million |
+| 2027 | $33 million |
+
+Sources: [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026); [summary of 2027 amounts](https://www.currentfederaltaxdevelopments.com/blog/2026/11/5/2027-inflation-adjusted-tax-provisions-technical-analysis-and-legal-index-for-tax-practitioners). Completed contract is a **tax** method. It is not a GAAP method under ASC 606.
 
 **Result:**
 - Book income recognized over time (% complete)
@@ -471,14 +488,15 @@ Dr. Income Tax Expense                 125,000
 **When Project Completes (reversal):**
 ```
 Dr. Deferred Tax Liability             125,000
-    Cr. Income Tax Expense (or Payable)        125,000
+    Cr. Income Tax Expense - Deferred          125,000
 ```
+The tax actually due on the completed job is recorded separately (Dr. Income Tax Expense - Current / Cr. Income Taxes Payable).
 
 ---
 
 ### Balance Sheet Presentation
 
-**Net Presentation (required):**
+**Net Presentation (required within each tax jurisdiction; always non-current):**
 ```
 LONG-TERM LIABILITIES:
   Deferred Income Taxes                     $185,000
@@ -539,12 +557,14 @@ LONG-TERM LIABILITIES:
 
 | Debt | Original | Balance | Current | Long-Term | Rate | Maturity |
 |------|----------|---------|---------|-----------|------|----------|
-| Bank Term Loan | $500,000 | $350,000 | $55,000 | $295,000 | 6.5% | 2028 |
-| Equipment Loan 1 | $150,000 | $85,000 | $25,000 | $60,000 | 5.9% | 2026 |
-| Equipment Loan 2 | $200,000 | $145,000 | $35,000 | $110,000 | 6.2% | 2027 |
-| Mortgage | $800,000 | $725,000 | $30,000 | $695,000 | 5.5% | 2029 |
-| Shareholder Loan | $100,000 | $100,000 | $0 | $100,000 | 4.0% | Demand |
+| Bank Term Loan | $500,000 | $350,000 | $55,000 | $295,000 | 6.5% | 2031 |
+| Equipment Loan 1 | $150,000 | $85,000 | $25,000 | $60,000 | 5.9% | 2029 |
+| Equipment Loan 2 | $200,000 | $145,000 | $35,000 | $110,000 | 6.2% | 2030 |
+| Mortgage | $800,000 | $725,000 | $30,000 | $695,000 | 5.5% | 2032 |
+| Shareholder Loan | $100,000 | $100,000 | $0 | $100,000 | 4.0% | 2032 |
 | **Total** | | **$1,405,000** | **$145,000** | **$1,260,000** | | |
+
+Sample as of December 31, 2026. If the shareholder loan were payable on demand, its $100,000 would be current.
 
 ---
 
@@ -556,11 +576,11 @@ LONG-TERM LIABILITIES:
 Future maturities of long-term debt are as follows:
 
 Year Ending December 31:
-  2024                                  $  145,000
-  2025                                     155,000
-  2026                                     165,000
-  2027                                     140,000
-  2028                                     120,000
+  2027                                  $  145,000
+  2028                                     155,000
+  2029                                     165,000
+  2030                                     140,000
+  2031                                     120,000
   Thereafter                               680,000
                                         ───────────
   Total                                 $1,405,000

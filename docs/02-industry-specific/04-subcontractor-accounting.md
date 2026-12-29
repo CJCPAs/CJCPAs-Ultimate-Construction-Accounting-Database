@@ -46,7 +46,7 @@ Subcontract Award: $500,000
 No journal entry - tracked in commitment system
 
 Commitment Report:
-Job 2024-001
+Job 2026-001
 Subcontractor: ABC Electric
 Original Contract: $500,000
 Change Orders: $0
@@ -125,6 +125,8 @@ Dr. Work in Process - Subcontract (Job)     $35,000
 | Conditional - Final | With final payment | Effective when payment clears |
 | Unconditional - Final | After final payment | Releases all rights |
 
+**Caution:** An unconditional waiver can be enforceable even if the check never clears, so a subcontractor should not sign one before it has the money, and a GC should not demand one early. Several states prescribe the waiver form by statute, and a nonconforming form may be void. Confirm the required form for the project's state.
+
 ### Lien Waiver Workflow
 
 ```
@@ -162,6 +164,8 @@ Dr. Work in Process - Subcontract (Job)     $35,000
 - Fringe benefits properly paid
 - Apprenticeship ratios maintained
 
+The federal Davis-Bacon rules apply to covered federal and federally assisted construction contracts over $2,000 and flow down to subcontractors; state prevailing wage laws vary. Weekly payroll information is mandatory, while the [WH-347 form](https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/wh347.pdf) (Rev. January 2025) is optional.
+
 **Compliance tracking:**
 ```
 CERTIFIED PAYROLL COMPLIANCE LOG
@@ -171,11 +175,20 @@ Project: City Hall Renovation (Prevailing Wage)
 
 Week Ending    Submitted    Compliant    Notes
 ─────────────────────────────────────────────────
-01/07/2024     01/14/2024   Yes          -
-01/14/2024     01/21/2024   Yes          -
-01/21/2024     01/28/2024   No           Missing fringe
-01/28/2024     02/04/2024   Yes          Corrected
+01/04/2026     01/11/2026   Yes          -
+01/11/2026     01/18/2026   Yes          -
+01/18/2026     01/25/2026   No           Missing fringe
+01/25/2026     02/01/2026   Yes          Corrected
 ```
+
+### W-9 and Form 1099-NEC
+
+- Collect a signed Form W-9 before the first payment. Without a valid taxpayer ID, backup withholding may apply.
+- For payments made in **2026**, the federal Form 1099-NEC threshold is **$2,000** per payee (it was $600 through 2025). It is **$2,100** for payments made in 2027. Some states keep a lower threshold.
+- For tax year 2026 the due date is Monday, **February 1, 2027**, because January 31 is a Sunday.
+- Payments to most corporations are exempt; payments made by credit card are reported by the card processor instead.
+
+Sources: [IRS Publication 15](https://www.irs.gov/publications/p15), [2026 Instructions for Forms 1099-MISC and 1099-NEC](https://www.irs.gov/pub/irs-prior/i1099mec--2026.pdf), [IRS Publication 1099](https://www.irs.gov/publications/p1099).
 
 ### Insurance Compliance
 
@@ -185,9 +198,9 @@ SUBCONTRACTOR INSURANCE LOG
 
 Subcontractor     GL          Auto        WC          Expires
 ─────────────────────────────────────────────────────────────────
-ABC Electric      $2M/$4M     $1M         Yes         06/30/2024
-XYZ Plumbing      $1M/$2M     $1M         Yes         12/31/2024
-DEF Concrete      $2M/$4M     $1M         Yes         03/15/2024 *
+ABC Electric      $2M/$4M     $1M         Yes         06/30/2026
+XYZ Plumbing      $1M/$2M     $1M         Yes         12/31/2026
+DEF Concrete      $2M/$4M     $1M         Yes         03/15/2026 *
 
 * Expiring within 30 days - request renewal
 ```
@@ -233,8 +246,8 @@ Materials: $1,200
 Total: $4,700
 
 Dr. Accounts Receivable - Subcontractor     $4,700
-    Cr. Work in Process (labor savings)             $3,500
-    Cr. Inventory (materials)                       $1,200
+    Cr. Work in Process (labor already charged)     $3,500
+    Cr. Inventory (materials, if not yet on job)    $1,200
 ```
 
 **Offsetting against payment:**
@@ -286,9 +299,10 @@ Accounting:
 Dr. Work in Process - Sub (new)            $185,000
     Cr. Accounts Payable (new sub)                 $185,000
 
-If bond claim:
+If bond claim (record only when recovery is probable; a disputed
+claim usually does not qualify):
 Dr. Receivable from Surety                  $35,000
-    Cr. Extra Cost Recovery                         $35,000
+    Cr. Work in Process - Sub (cost recovery)       $35,000
 ```
 
 ## Joint Check Agreements
@@ -330,7 +344,7 @@ Note: Ensure both payees endorse joint check
 ```
 SUBCONTRACTOR STATUS REPORT
 Project: ABC Office Building
-As of: December 31, 2024
+As of: December 31, 2026
 
                           Original   Change    Current    Billed    Retain    Balance
 Subcontractor             Contract   Orders    Contract   to Date   Held      to Bill
@@ -349,7 +363,7 @@ Total                  $1,455,000   $58,500 $1,513,500 $1,272,150 $127,215   $24
 SUBCONTRACTOR COST VARIANCE ANALYSIS
 
                     Budget      Committed    Variance    Status
-Trade               (Est)       (Actual)     Over/(Under)
+Trade               (Est)       (Actual)     Fav/(Unfav)
 ──────────────────────────────────────────────────────────────
 Electrical          $520,000    $535,000     ($15,000)   Review
 Plumbing            $310,000    $335,000     ($25,000)   Issue

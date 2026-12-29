@@ -48,7 +48,7 @@ WIP SCHEDULE INITIAL PROCEDURES
 ```
 WIP CONTRACT TESTING WORKPAPER
 
-Contract: 2024-001 ABC Office Building
+Contract: 2026-001 ABC Office Building
 
 A. CONTRACT PRICE VERIFICATION
                                     Per WIP       Verified
@@ -75,22 +75,23 @@ $4,125,000 / $4,600,000 = 89.67% ✓
 
 D. REVENUE CALCULATION
 % Complete × Contract Price:
-89.67% × $5,350,000 = $4,796,875 ✓
+($4,125,000 / $4,600,000) × $5,350,000 = $4,797,554 ✓
+(unrounded percentage)
 
 E. OVER/UNDERBILLING CALCULATION
-Earned Revenue:                     $4,796,875
+Earned Revenue:                     $4,797,554
 Less: Billings to Date:            ($4,650,000) [5]
-Underbilling (Contract Asset):       $146,875 ✓
+Underbilling (Contract Asset):       $147,554 ✓
 
 [5] Agreed to billing records, tested sample billings
 
 F. GROSS PROFIT CALCULATION
-Earned Revenue:                     $4,796,875
+Earned Revenue:                     $4,797,554
 Less: Costs to Date:               ($4,125,000)
-Gross Profit to Date:                $671,875
+Gross Profit to Date:                $672,554
 
 Gross Profit %:
-$671,875 / $4,796,875 = 14.0%
+$672,554 / $4,797,554 = 14.0%
 
 G. TESTING CONCLUSION
 All elements verified without exception.
@@ -104,19 +105,18 @@ WIP TESTING SUMMARY
 
                                         Contracts    Revenue      Coverage
 ────────────────────────────────────────────────────────────────────────────
-Total on WIP Schedule:                      25      $18,266,875     100.0%
-Contracts Tested in Detail:                 19      $15,425,000      84.4%
-Remaining (analytical only):                 6       $2,841,875      15.6%
+Total on WIP Schedule:                       5      $18,267,554     100.0%
+Contracts Tested in Detail:                  5      $18,267,554     100.0%
+Remaining (analytical only):                 0               $0       0.0%
 
 Detailed Testing Results:
 Contract     Contract $   Est Cost    Earned Rev   GP%     Result
 ─────────────────────────────────────────────────────────────────────
-2024-001     $5,350,000   $4,600,000  $4,796,875  14.0%   No exception
-2024-002     $3,200,000   $2,750,000  $2,240,000  14.1%   No exception
-2024-003     $8,500,000   $7,400,000  $5,950,000  12.9%   No exception
-2024-004     $2,100,000   $1,850,000  $1,680,000  11.9%   No exception
-2024-005    $12,000,000  $10,200,000  $3,600,000  15.0%   No exception
-[Additional contracts...]
+2026-001     $5,350,000   $4,600,000  $4,797,554  14.0%   No exception
+2026-002     $3,200,000   $2,750,000  $2,240,000  14.1%   No exception
+2026-003     $8,500,000   $7,400,000  $5,950,000  12.9%   No exception
+2026-004     $2,100,000   $1,850,000  $1,680,000  11.9%   No exception
+2026-005    $12,000,000  $10,200,000  $3,600,000  15.0%   No exception
 
 EXCEPTIONS: None
 ```
@@ -131,9 +131,9 @@ OVER/UNDERBILLING CLASSIFICATION
 Per WIP Schedule:
                               Amount       Contracts
 ─────────────────────────────────────────────────────
-Underbillings (Assets):      $746,875         15
-Overbillings (Liabilities):  $370,000          8
-Net Underbillings:           $376,875
+Underbillings (Assets):      $747,554          3
+Overbillings (Liabilities):  $370,000          2
+Net Underbillings:           $377,554
 
 Proper Classification Test:
 - Each contract evaluated individually
@@ -142,13 +142,15 @@ Proper Classification Test:
 
 Balance Sheet Presentation:
 Current Assets:
-  Costs in Excess of Billings:      $746,875
+  Costs in Excess of Billings:      $747,554
 
 Current Liabilities:
   Billings in Excess of Costs:      $370,000
 
 Conclusion: Over/underbillings properly classified
 ```
+
+**Retainage affects this presentation.** ASC 606 presents each contract as one net contract asset or contract liability. Retainage that is still conditional on completion or acceptance is part of that net amount even though it has been billed; only retainage waiting on the passage of time alone is a receivable. See the April 2025 [FASB staff educational paper on retainage](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf).
 
 ### Underbilling Collectibility
 
@@ -159,9 +161,9 @@ Significant Underbillings Review:
 
 Contract     Underbilling   Customer          Assessment
 ────────────────────────────────────────────────────────────────────────
-2024-003     $200,000       State DOT         Government - collectible
-2024-005     $400,000       Med Group LLC     Private - strong history
-2024-001     $146,875       ABC Development   Private - current payer
+2026-003     $200,000       State DOT         Government - collectible
+2026-005     $400,000       Med Group LLC     Private - strong history
+2026-001     $147,554       ABC Development   Private - current payer
 
 Overall Assessment:
 - No impairment indicators identified
@@ -172,6 +174,8 @@ Overall Assessment:
 Conclusion: Underbillings are collectible
 ```
 
+Collectibility is only half the question. An underbilling can also be a sign that costs are overrunning, that unapproved change orders are in the contract price, or that the estimate to complete is too low. Ask why each large underbilling has not been billed, and look at billings after year-end. Contract assets are also within the scope of the credit loss standard (ASC 326-20).
+
 ### Overbilling Analysis
 
 ```
@@ -181,8 +185,8 @@ Significant Overbillings:
 
 Contract     Overbilling    Reason              Concern?
 ────────────────────────────────────────────────────────────────────────
-2024-002     $160,000       Front-loaded SOV    Review GP at completion
-2024-004     $210,000       Mobilization heavy  Review final profit
+2026-002     $160,000       Front-loaded SOV    Review GP at completion
+2026-004     $210,000       Mobilization heavy  Review final profit
 
 Assessment:
 - Overbillings represent deferred revenue
@@ -190,7 +194,7 @@ Assessment:
 - Evaluate for potential profit "borrowing"
 
 Calculation of Overbilled Profit:
-Contract 2024-002:
+Contract 2026-002:
   Earned Revenue:        $2,240,000
   Billings:             $2,400,000
   Overbilling:           $160,000
@@ -216,31 +220,33 @@ BACKLOG RECONCILIATION
 
 Backlog = Contract Price - Earned Revenue
 
-Beginning Backlog (12/31/23):                    $22,500,000
+Beginning Backlog (12/31/25):                    $12,500,000
 
 Add: New Contracts Awarded:
-  Q1 2024                          $8,500,000
-  Q2 2024                          $5,200,000
-  Q3 2024                          $4,800,000
-  Q4 2024                          $7,350,000
+  Q1 2026                          $8,500,000
+  Q2 2026                          $5,200,000
+  Q3 2026                          $4,800,000
+  Q4 2026                          $7,350,000
   Total New Contracts:                          $25,850,000
                                                ─────────────
-                                                $48,350,000
+                                                $38,350,000
 
-Less: Revenue Earned in 2024:
-  Per Income Statement:                        ($25,466,875)
+Less: Revenue Earned in 2026:
+  Per Income Statement:                        ($25,467,554)
                                                ─────────────
-Calculated Ending Backlog:                      $22,883,125
+Calculated Ending Backlog:                      $12,882,446
 
 Per WIP Schedule:
   Total Contract Price:          $31,150,000
-  Less: Earned Revenue:         ($18,266,875)
-  Backlog per WIP:               $12,883,125
+  Less: Earned Revenue:         ($18,267,554)
+  Backlog per WIP:               $12,882,446
 
-Reconciling Items:
-  Contracts completed in 2024:   $10,000,000
+Unreconciled Difference:                  $0 ✓
 
-Reconciled Backlog:              $22,883,125 ✓
+Note: completed contracts have no remaining backlog, so they are
+not a reconciling item. A difference here usually means a contract
+is missing from the WIP schedule, or an unrecorded change order
+or cancellation.
 
 Conclusion: Backlog properly reconciled
 ```
@@ -254,17 +260,17 @@ Backlog by Contract Status:
                               Amount       %
 ───────────────────────────────────────────────
 Active - Work in Progress     $8,500,000   66%
-Active - Not Yet Started      $3,000,000   23%
+Active - Phases Not Begun     $3,000,000   23%
 On Hold                       $1,000,000    8%
-Disputed                        $383,125    3%
+Disputed                        $382,446    3%
 ───────────────────────────────────────────────
-Total Backlog                $12,883,125  100%
+Total Backlog                $12,882,446  100%
 
 Concerns Identified:
 - On hold contract ($1,000,000): Owner financing issues
   Status: Monitor for cancellation
   
-- Disputed contract ($383,125): Scope disagreement
+- Disputed contract ($382,446): Scope disagreement
   Status: Legal review in progress
 
 Conclusion: Backlog quality acceptable with noted risks
@@ -278,19 +284,20 @@ Conclusion: Backlog quality acceptable with noted risks
 WIP TREND ANALYSIS
 
 Key Metrics (Quarterly):
-                    Q1 2024   Q2 2024   Q3 2024   Q4 2024   Trend
+                    Q1 2026   Q2 2026   Q3 2026   Q4 2026   Trend
 ────────────────────────────────────────────────────────────────────
-Active Contracts       22        24        26        25       →
+Active Contracts        6         7         7         5       ↓
 Total Revenue      $5.8M     $6.2M     $6.5M     $7.0M      ↑
 Avg GP%            12.8%     13.2%     13.5%     13.7%      ↑
-Net Underbillings  $250K     $320K     $290K     $377K      ↑
-Backlog            $18M      $20M      $22M      $13M       ↓
+Net Underbillings  $250K     $320K     $290K     $378K      ↑
+Backlog            $15.2M    $14.2M    $12.5M    $12.9M     ↓
 
 Analysis:
 - Revenue increasing steadily - favorable
 - GP% improving - favorable
 - Underbillings increasing - monitor cash flow
-- Backlog decreased significantly - Q4 large completions
+- Backlog down from its Q1 peak; Q4 awards ($7.35M) only slightly
+  exceeded Q4 revenue ($7.0M)
 
 Items Requiring Follow-up:
 - Review backlog pipeline for new awards
@@ -306,22 +313,25 @@ Compare original estimates to current estimates:
 
 Contract     Orig GP%   Curr GP%   Fade        Status
 ─────────────────────────────────────────────────────────────
-2024-001     13.5%      14.0%      0.5% Fav    Good
-2024-002     15.0%      14.1%     (0.9%) Unf   Monitor
-2024-003     14.0%      12.9%     (1.1%) Unf   Monitor
-2024-004     13.0%      11.9%     (1.1%) Unf   Review
-2024-005     16.0%      15.0%     (1.0%) Unf   Monitor
+2026-001     13.5%      14.0%      0.5% Fav    Good
+2026-002     15.0%      14.1%     (0.9%) Unf   Monitor
+2026-003     14.0%      12.9%     (1.1%) Unf   Monitor
+2026-004     13.0%      11.9%     (1.1%) Unf   Review
+2026-005     16.0%      15.0%     (1.0%) Unf   Monitor
 
 Jobs with Significant Fade (>1%):
-2024-003: Weather delays increased costs
-2024-004: Material price increases
+2026-003: Weather delays increased costs
+2026-004: Material price increases
 
 Management Response:
 - Delays are completed, no further impact expected
 - Material contracts now locked in
 - Estimates reflect current conditions
 
-Conclusion: Fade appears reasonable given circumstances
+Conclusion: Do not rely on management's explanation alone. Four of
+five contracts faded, which suggests original estimates run
+optimistic. Corroborate the explanations, consider whether current
+estimates carry the same bias (AU-C 540), and test subsequent costs
 ```
 
 ## WIP Adjustments
@@ -381,7 +391,8 @@ f) There are no side agreements or oral modifications to
 g) Revenue recognition policies are consistently applied 
    and in accordance with ASC 606.
 
-h) Contract assets are collectible and no impairment is required.
+h) Contract assets have been evaluated for expected credit losses
+   under ASC 326, and any allowance required has been recorded.
 ```
 
 ## WIP Audit Conclusion
@@ -393,7 +404,7 @@ Summary of Procedures Performed:
 ✓ Obtained and reviewed complete WIP schedule
 ✓ Performed analytical procedures
 ✓ Tested mathematical accuracy
-✓ Tested sample of contracts in detail (84% coverage)
+✓ Tested sample of contracts in detail (100% coverage)
 ✓ Verified contract prices to source documents
 ✓ Tested costs to date to job cost records
 ✓ Evaluated estimates to complete with PMs

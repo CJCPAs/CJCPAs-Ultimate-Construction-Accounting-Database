@@ -35,7 +35,7 @@ Management believes that the ultimate resolution of these matters will not have 
 The Company has accrued $[AMOUNT] for litigation matters where the likelihood of loss is probable and the amount can be reasonably estimated. Management believes the ultimate resolution of remaining unaccrued matters will not have a material adverse effect on the Company's financial position.
 
 *Option C - Material Litigation Exists (Not Accrued):*
-The Company is party to certain litigation matters for which the outcome is uncertain. While management is unable to estimate the potential loss, if any, an unfavorable outcome could have a material adverse effect on the Company's financial position. No amounts have been accrued for these matters as the likelihood of loss is not probable or cannot be reasonably estimated.
+The Company is party to certain litigation matters for which the outcome is uncertain. While management is unable to estimate the potential loss, if any, an unfavorable outcome could have a material adverse effect on the Company's financial position. No amounts have been accrued for these matters because a loss is [not probable | probable but cannot be reasonably estimated].
 
 ---
 
@@ -55,8 +55,10 @@ The Company has accrued $[AMOUNT] for this matter, representing management's est
 *If Reasonably Possible Loss:*
 The Company believes it has meritorious defenses and intends to vigorously defend this action. While the outcome is uncertain, management estimates that a reasonably possible loss, in excess of any amounts accrued, could range from $[AMOUNT] to $[AMOUNT].
 
-*If Remote or Cannot Estimate:*
-The Company believes the claims are without merit and intends to vigorously defend this action. Due to the inherent uncertainties of litigation, management is unable to estimate the potential loss, if any.
+*If Reasonably Possible but Not Estimable:*
+The Company believes it has meritorious defenses and intends to vigorously defend this action. Due to the inherent uncertainties of litigation, management is unable to estimate the possible loss or range of loss, if any.
+
+> **Drafting note:** If a loss is reasonably possible, ASC 450-20-50 requires either an estimate of the loss or range, or a statement that no estimate can be made. If the chance of loss is remote, disclosure is generally not required (guarantees are an exception). Do not use "cannot estimate" for a matter counsel has already valued. The wording should agree with the attorney letters.
 
 ---
 
@@ -90,7 +92,9 @@ The Company is subject to various employment-related claims and proceedings, inc
 
 The Company is subject to claims from project owners, general contractors, and subcontractors arising from construction projects. These claims typically involve allegations of defective work, schedule delays, cost overruns, or failure to perform according to contract specifications.
 
-At [DATE], the Company is aware of claims against it totaling approximately $[AMOUNT]. The Company has accrued $[AMOUNT] for claims where the likelihood of payment is probable and the amount can be reasonably estimated. Management believes the remaining claims are without merit or covered by insurance.
+At [DATE], the Company is aware of claims against it totaling approximately $[AMOUNT]. The Company has accrued $[AMOUNT] for claims where the likelihood of payment is probable and the amount can be reasonably estimated. {SUPPORT WITH FACTS OR DELETE:} Management believes the remaining claims are without merit or covered by insurance. {IF A LOSS IS REASONABLY POSSIBLE:} The reasonably possible loss in excess of amounts accrued [ranges from $[AMOUNT] to $[AMOUNT] | cannot be estimated].
+
+> **Drafting note:** Insurance does not reduce the accrual. Record the gross liability, and record the insurance recovery as a separate asset only when recovery is probable and no more than the loss recognized.
 
 ---
 
@@ -100,23 +104,25 @@ At [DATE], the Company is aware of claims against it totaling approximately $[AM
 
 The Company has filed claims against project owners and other parties for additional costs incurred due to [owner-caused delays | changed conditions | disputed change orders | acceleration | OTHER]. At [DATE], total claims filed by the Company approximate $[AMOUNT].
 
-Revenue of $[AMOUNT] has been recognized from claims included in contract assets where recovery is probable and amounts can be reliably estimated. Additional potential claims of $[AMOUNT] have not been recognized as revenue because the amounts cannot be reliably estimated or recovery is uncertain.
+Revenue of $[AMOUNT] has been recognized from claims included in contract assets. Claims are included in the transaction price when the Company has an enforceable right to the additional consideration and only to the extent it is probable that a significant reversal of cumulative revenue will not occur. Additional claims of $[AMOUNT] have not been recognized as revenue because these conditions are not met.
 
 ---
 
 ### Template 3: Liquidated Damages Exposure
 
+> **Drafting note:** Under ASC 606, liquidated damages owed to the customer are normally variable consideration. Expected damages reduce the transaction price (and therefore revenue and the percentage-of-completion margin); they are not accrued as a separate expense when they become probable.
+
 **Liquidated Damages**
 
-Certain of the Company's construction contracts contain liquidated damages provisions that impose penalties for failure to complete projects by specified completion dates. At [DATE], the Company has potential exposure to liquidated damages of approximately $[AMOUNT] on [XX] projects where the current schedule indicates possible late completion.
+Certain of the Company's construction contracts contain liquidated damages provisions that reduce the amount the Company is paid for failure to complete projects by specified completion dates. At [DATE], the Company has potential exposure to liquidated damages of approximately $[AMOUNT] on [XX] projects where the current schedule indicates possible late completion.
 
 {CHOOSE ONE:}
 
 *Option A:*
-The Company has accrued $[AMOUNT] for probable liquidated damages on projects where completion delays are expected. Management believes the remaining exposure is unlikely to result in actual damages or is recoverable through claims for excusable delays.
+The Company has reduced the transaction price of the affected contracts by $[AMOUNT] for liquidated damages it expects to incur. Management does not expect the remaining exposure to result in actual damages because [REASON - e.g., time extensions granted in writing, documented excusable delay].
 
 *Option B:*
-Management believes schedule extensions will be granted or the projects will be completed on time, and accordingly, no amounts have been accrued for liquidated damages.
+Management expects [the projects to be completed on time | time extensions to be granted because REASON], and accordingly has not reduced the transaction price for liquidated damages.
 
 ---
 
@@ -142,15 +148,17 @@ Changes in the warranty liability are as follows:
 
 ### Template 2: Extended Warranty
 
+> **Drafting note:** The accrual model above fits assurance-type warranties. A warranty the customer can buy separately, or that provides a service beyond assuring the work meets specifications, is a separate performance obligation (ASC 606-10-55-30 through 55-35). Defer part of the contract price for it and recognize that revenue over the coverage period.
+
 **Extended Warranty Obligations**
 
 In addition to standard warranties, the Company has provided extended warranties on certain projects as follows:
 
-| Project | Warranty Period | Expiration | Estimated Liability |
+| Project | Warranty Period | Expiration | [Accrued Liability / Deferred Revenue] |
 |---------|----------------|------------|-------------------|
 | [PROJECT 1] | [XX] years | [DATE] | $[AMOUNT] |
 | [PROJECT 2] | [XX] years | [DATE] | [AMOUNT] |
-| **Total extended warranty liability** |  |  | **$[AMOUNT]** |
+| **Total** |  |  | **$[AMOUNT]** |
 
 ---
 
@@ -182,7 +190,9 @@ The Company obtains surety bonds to guarantee performance on construction contra
 
 The bonds are issued by [SURETY COMPANY] under a general indemnity agreement. The [shareholders | members | partners] of the Company have provided personal indemnities to the surety. In the event the surety is required to pay claims under the bonds, the Company and the indemnitors are obligated to reimburse the surety.
 
-The Company has not been required to perform under any bond agreement and does not expect to incur losses related to these bonds.
+{ONLY IF TRUE:} No claims have been made against these bonds, and the Company does not expect to incur losses related to them.
+
+> **Drafting note:** The penal sum is not the amount at risk. It does not shrink as work is completed, and performance and payment bonds on one job usually carry the same penal sum, so the total double counts. Consider also giving the estimated cost to complete the bonded work.
 
 ---
 
@@ -210,7 +220,9 @@ Letters of credit reduce availability under the Company's revolving credit facil
 
 The Company has guaranteed the performance of [SUBSIDIARY/AFFILIATE NAME] on construction contracts with an aggregate contract value of $[AMOUNT]. In the event [SUBSIDIARY/AFFILIATE] fails to perform, the Company would be obligated to complete the work or pay damages.
 
-Management does not expect to be required to perform under these guarantees.
+The maximum potential amount of future payments under these guarantees is [$[AMOUNT] | not estimable because REASON]. The liability recorded for these guarantees is $[AMOUNT]. Management does not expect to be required to perform under these guarantees.
+
+> **Drafting note:** ASC 460 requires disclosure of a guarantee even when the chance of having to perform is remote. Certain parent-subsidiary and common control guarantees are exempt from recording the initial fair value liability, but not from disclosure.
 
 ---
 
@@ -253,14 +265,16 @@ The Company has entered into subcontracts for work on construction projects. At 
 
 ## Operating Lease Commitments (If Not Under ASC 842)
 
+*ASC 842 now applies to all entities, so operating leases belong on the balance sheet and in the [lease note](06-Leases.md). This template covers only items that ASC 842 keeps out of the lease liability.*
+
 ### Template: Short-Term and Variable Lease Commitments
 
 **Lease Commitments**
 
-In addition to leases recorded on the balance sheet under ASC 842, the Company has the following lease commitments:
+In addition to lease liabilities recorded on the balance sheet, the Company has the following lease commitments:
 
 *Short-Term Leases*
-The Company has commitments under short-term equipment rentals and month-to-month facility leases of approximately $[AMOUNT] per month. These leases are not recorded on the balance sheet as they are for terms of 12 months or less.
+The Company has commitments under short-term equipment and facility leases of approximately $[AMOUNT] per month. These leases are not recorded on the balance sheet because the Company has elected the short-term lease exemption.
 
 *Variable Lease Payments*
 The Company has lease agreements with variable payment provisions based on usage. These future payments are not included in lease liabilities and are estimated to be approximately $[AMOUNT] annually based on historical usage.
@@ -291,7 +305,7 @@ The Company has employment agreements with certain key executives that provide f
 
 The Company's operations are subject to various federal, state, and local environmental laws and regulations. The Company believes it is in material compliance with applicable environmental requirements.
 
-Management is not aware of any environmental conditions that would require material expenditures or that would have a material adverse effect on the Company's financial position or results of operations.
+{CONFIRM WITH MANAGEMENT AND COUNSEL:} Management is not aware of any environmental conditions that would require material expenditures or that would have a material adverse effect on the Company's financial position or results of operations.
 
 ---
 
@@ -303,7 +317,7 @@ The Company is involved in [XX] environmental matters relating to [contamination
 
 {IF ACCRUED:} The Company has accrued $[AMOUNT] for environmental remediation costs. The accrued amount represents management's best estimate of probable costs; however, actual costs could differ materially from this estimate.
 
-{IF NOT ACCRUED:} The Company is currently assessing the extent of any required remediation. Due to the uncertainties inherent in environmental matters, the ultimate cost of remediation cannot be reasonably estimated at this time.
+{IF NOT ACCRUED:} The Company is currently assessing the extent of any required remediation. Due to the uncertainties inherent in environmental matters, the ultimate cost of remediation cannot be reasonably estimated at this time. {If a range can be estimated, accrue the best estimate, or the minimum of the range if no amount is better, and disclose the additional reasonably possible loss.}
 
 ---
 
@@ -383,6 +397,8 @@ Information regarding the Company's participation in significant multiemployer p
 
 {IF APPLICABLE:} At [DATE], the Company's estimated withdrawal liability from multiemployer pension plans, if triggered, would be approximately $[AMOUNT].
 
+See [Employee Benefits](15-Employee-Benefits.md#multiemployer-pension-plans) for the full disclosure and the construction industry withdrawal rule.
+
 ---
 
 ## Regulatory Matters
@@ -395,7 +411,7 @@ The Company is subject to various federal, state, and local regulations, includi
 - Occupational safety and health (OSHA)
 - Environmental protection
 - Wage and hour compliance
-- Minority and disadvantaged business participation
+- Small, minority, and disadvantaged business participation, where contracts require it
 - Licensing and bonding requirements
 
 {IF APPLICABLE:} The Company is currently subject to [investigation | audit | enforcement action] by [REGULATORY AGENCY] regarding [DESCRIPTION]. Management is cooperating with the [investigation | audit] and [has accrued $[AMOUNT] for potential penalties | does not expect material penalties to result].
@@ -431,7 +447,7 @@ In the normal course of business, the Company enters into contracts that contain
 
 The Company generally limits its indemnification obligations where possible. The Company maintains insurance that may cover certain indemnification obligations.
 
-The Company has not incurred material costs related to indemnification obligations and does not expect to incur material costs in the future.
+{ONLY IF TRUE:} The Company has not incurred material costs related to indemnification obligations and has recorded no liability for them.
 
 ---
 

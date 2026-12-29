@@ -92,6 +92,8 @@ Total Price: $3,780,000
 As costs increase, fee increases proportionally
 ```
 
+Because the contractor earns more by spending more, this type is prohibited in federal government contracting ([FAR 16.102(c)](https://www.acquisition.gov/far/16.102)), including cost-plus-a-percentage subcontracts under federal prime contracts other than firm-fixed-price.
+
 #### Cost Plus with Guaranteed Maximum Price (GMP)
 
 ```
@@ -190,6 +192,8 @@ Revenue equals the right to invoice when:
 
 ### Common Unit Price Items
 
+The ranges below are illustrative placeholders, not market data. Use current bid tabulations for your area.
+
 | Item | Unit | Typical Range |
 |------|------|---------------|
 | Excavation | Cubic Yard | $8-25 |
@@ -211,9 +215,9 @@ No.                          Quantity   Quantity  Price     Amount
 003   Concrete (CY)            2,500      2,450  $550.00 $1,347,500.00
 004   Rebar (LB)             125,000    128,000    $0.65    $83,200.00
 ───────────────────────────────────────────────────────────────────────
-Total Contract Value (estimated)               $2,287,500.00
+Total Contract Value (estimated quantities)   $2,326,250.00
 Total Billed to Date                          $2,304,300.00
-Variance                                          $16,800.00
+Variance                                        ($21,950.00)
 ```
 
 ### Revenue Recognition
@@ -249,17 +253,17 @@ If design and construction highly interrelated:
 
 **Multiple Performance Obligations:**
 If design is distinct:
-- Allocate price to each obligation
+- Allocate price to each obligation based on relative standalone selling prices
 - Recognize design revenue separately
 
 ## Contract Combinations and Modifications
 
 ### Combining Contracts
 
-Combine contracts if negotiated as package with:
-- Single commercial objective
-- Interrelated pricing
-- Single performance obligation
+Combine contracts entered into at or near the same time with the same customer (or its related parties) if **any one** of these is met:
+- Negotiated as a package with a single commercial objective
+- Consideration in one contract depends on the price or performance of the other
+- Goods or services in the contracts are a single performance obligation
 
 ### Modifications
 
@@ -286,7 +290,7 @@ Combine contracts if negotiated as package with:
 ### Key Policy Decisions
 
 1. **Input vs. Output Method:** How to measure progress
-2. **Treatment of Uninstalled Materials:** Include or exclude from percentage
+2. **Treatment of Uninstalled Materials:** Not a free choice. The zero-margin adjustment applies only when the conditions in ASC 606-10-55-21(b) are met
 3. **Variable Consideration:** When to include in transaction price
 4. **Combining vs. Segmenting:** Contract analysis methodology
 5. **Change Order Recognition:** Timing of inclusion
@@ -310,8 +314,12 @@ earned fee. The Company uses the practical expedient to recognize revenue
 equal to the amount it has the right to invoice when the invoiced amount
 corresponds directly to the value delivered.
 
-Uninstalled materials are excluded from the measure of progress unless
-specifically fabricated for the project.
+When a significant material is procured from a third party, the customer
+obtains control of it significantly before it is installed, and its cost
+is not proportionate to the Company's progress, the Company excludes the
+cost from the measure of progress and recognizes revenue equal to that
+cost, with no margin. Materials the customer does not yet control are
+carried as inventory.
 ```
 
 ---

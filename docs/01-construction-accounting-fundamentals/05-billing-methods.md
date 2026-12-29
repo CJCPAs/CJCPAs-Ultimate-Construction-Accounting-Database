@@ -23,7 +23,7 @@ The American Institute of Architects (AIA) documents are industry-standard forms
 | Net Change by Change Orders | Approved changes |
 | Contract Sum to Date | Current total contract |
 | Total Completed and Stored | Work in place + materials |
-| Retainage | Amount withheld (typically 10%) |
+| Retainage | Amount withheld (often 5-10%, subject to state caps) |
 | Total Earned Less Retainage | Net billing amount |
 | Less Previous Certificates | Prior billings |
 | Current Payment Due | Amount due this period |
@@ -45,9 +45,9 @@ Schedule of values showing:
 ```
 APPLICATION AND CERTIFICATE FOR PAYMENT (AIA G702)
 
-TO OWNER:      ABC Development Corp           APPLICATION NO:    5
-PROJECT:       Office Building                PERIOD TO:         January 31, 2024
-FROM CONTRACTOR: XYZ Construction            CONTRACT DATE:     March 1, 2023
+TO OWNER:      ABC Development Corp           APPLICATION NO:   10
+PROJECT:       Office Building                PERIOD TO:         December 31, 2026
+FROM CONTRACTOR: XYZ Construction            CONTRACT DATE:     March 1, 2026
 
 CONTRACTOR'S APPLICATION FOR PAYMENT
 
@@ -65,8 +65,8 @@ CONTRACTOR'S APPLICATION FOR PAYMENT
 7. LESS PREVIOUS CERTIFICATES FOR PAYMENT              $3,825,000.00
    (Line 6 from prior Certificate)
 8. CURRENT PAYMENT DUE                                   $360,000.00
-9. BALANCE TO FINISH, INCLUDING RETAINAGE                $700,000.00
-   (Line 3 less Line 4)
+9. BALANCE TO FINISH, INCLUDING RETAINAGE              $1,165,000.00
+   (Line 3 less Line 6)
 ```
 
 ## Retainage
@@ -84,6 +84,8 @@ Retainage is a portion of the contract price withheld until substantial or final
 | 0% | Some negotiated contracts | N/A |
 | Graduated | Complex projects | Rate decreases as project progresses |
 
+**Check the law first.** Many states cap retainage or set release deadlines, and the rules change. For example, California limits most private retainage to 5% for contracts from January 1, 2026 ([summary](https://constructioncoverage.com/glossary/retainage)), and TxDOT withholds none from the prime contractor on standard highway contracts ([2024 Item 9](https://ftp.txdot.gov/pub/txdot-info/cmd/cserve/specs/2024/standard/s009.pdf)).
+
 ### Retainage Accounting
 
 **Billing with Retainage:**
@@ -98,7 +100,9 @@ Dr. Accounts Receivable - Retainage     $45,000
     Cr. Progress Billings                       $450,000
 ```
 
-**Retainage Release:**
+**Financial statement presentation:** retainage that still depends on completion or acceptance is part of that contract's net contract asset or liability under ASC 606, even though it was billed. It is a receivable only when nothing but time remains.
+
+**Retainage Release** (half of an assumed $450,000 balance)**:**
 ```
 Upon Substantial Completion:
 Dr. Accounts Receivable - Trade        $225,000
@@ -136,13 +140,15 @@ A schedule of values:
 
 | Factor | Consideration |
 |--------|---------------|
-| Front-Loading | Avoid excessive early billing that reduces leverage |
+| Front-Loading | Avoid it. Early items priced above their real cost can bring rejection, payment disputes, or false-claim exposure on public work |
 | Accuracy | Values should reflect actual cost distribution |
 | Detail Level | Balance detail with administrative burden |
 | Mobilization | Typically limited to 3-5% of contract |
 | General Conditions | Monthly allocation is common |
 
 ### Sample Schedule of Values
+
+Separate illustration; amounts do not tie to the pay application above.
 
 ```
 SCHEDULE OF VALUES
@@ -210,12 +216,12 @@ Costs incurred plus proportionate fee recognition.
 **Billing Method:**
 ```
 Labor: Hours × Billing Rate
-Materials: Actual Cost × Markup
+Materials: Actual Cost × (1 + Markup %)
 Equipment: Hours × Equipment Rate
 
 Example:
 Carpenter - 80 hrs @ $75/hr    = $6,000
-Materials (at 15% markup)       = $2,300
+Materials ($2,000 + 15% markup) = $2,300
 Equipment rental               = $  800
 Total Invoice                  = $9,100
 ```
@@ -254,7 +260,7 @@ Rebar (Ton)      $2,500.00      25        26      $65,000
 2. **Daily Reports:** Support for work performed
 3. **Delivery Tickets:** Proof of materials
 4. **Certified Payroll:** For prevailing wage jobs
-5. **Lien Waivers:** Required for payment
+5. **Lien Waivers:** Often required for payment. Send a **conditional** waiver with the pay application. Give an **unconditional** waiver only after the money has cleared, because it can end your lien rights even if you are never paid. Some states, including Texas and California, require specific forms
 
 ### Collection Acceleration
 
@@ -279,11 +285,11 @@ Rebar (Ton)      $2,500.00      25        26      $65,000
 
 ```
 Example Reconciliation:
-                            Job 2024-001
+                            Job 2026-001
 Beginning Underbillings      $100,000
-+ Revenue Recognized          $296,875
++ Revenue Recognized          $297,554
 - Billings This Period       ($250,000)
-= Ending Underbillings        $146,875
+= Ending Underbillings        $147,554
 ```
 
 ### Entries
@@ -297,9 +303,9 @@ Dr. Accounts Receivable                $250,000
 
 **When revenue recognition exceeds billing:**
 ```
-Dr. Costs in Excess of Billings        $XXX
-Dr. Accounts Receivable                $XXX
-    Cr. Contract Revenue                    $296,875
+Dr. Costs in Excess of Billings        $ 47,554
+Dr. Accounts Receivable                $250,000
+    Cr. Contract Revenue                    $297,554
 ```
 
 ## Electronic Billing and Payment
@@ -308,10 +314,10 @@ Dr. Accounts Receivable                $XXX
 
 | Platform | Features |
 |----------|----------|
-| Textura | AIA billing, compliance, payment |
+| Oracle Textura | AIA billing, compliance, payment |
 | GCPay | Progress billing, lien waiver tracking |
 | Procore | Integrated project management and billing |
-| Autodesk BIM 360 | Document-linked billing |
+| Autodesk Build (successor to BIM 360) | Document-linked billing |
 
 ### Benefits of Electronic Billing
 

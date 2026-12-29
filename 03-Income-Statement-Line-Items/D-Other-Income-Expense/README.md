@@ -1,6 +1,6 @@
 # D. Other Income and Expense
 
-## Complete Guide to Non-Operating Items
+## Guide to Non-Operating Items
 
 ---
 
@@ -33,15 +33,17 @@ Also called:
 
 ```
 Operating Income (Income from Operations)
-  + Other Income
-  - Other Expense
-  = Net Interest Income (Expense)
+  + Interest Income and Other Income
+  - Interest Expense and Other Expense
+  = Total Other Income (Expense)
 ─────────────────────────────────────────
 Net Income Before Income Taxes
   - Income Tax Expense
 ─────────────────────────────────────────
 Net Income
 ```
+
+**What must stay above the line:** if the income statement shows a subtotal such as "Income from Operations," GAAP puts gains and losses on sales of equipment and other long-lived assets (ASC 360-10-45-5), and impairment losses on them (ASC 360-10-45-4), **inside** that subtotal. Goodwill impairment is also an operating item (ASC 350-20-45). They are covered in this section because contractors often keep them in "other" ledger accounts; move them when preparing GAAP statements.
 
 ---
 
@@ -115,7 +117,7 @@ Cost of borrowed funds.
 | Type | Description |
 |------|-------------|
 | **Fixed** | Same rate throughout term |
-| **Variable** | Adjusts with prime/LIBOR/SOFR |
+| **Variable** | Adjusts with prime or SOFR (LIBOR ended in 2023) |
 | **Prime +** | Prime rate plus spread |
 
 ---
@@ -129,14 +131,15 @@ IRS may impute interest at AFR (Applicable Federal Rate).
 **Example:**
 - Shareholder loan: $100,000
 - Stated rate: 0%
-- AFR: 4%
+- AFR: 4% (illustrative; the IRS publishes new rates each month)
 - Imputed interest: $4,000/year
 
-**Journal Entry:**
+**Journal Entry (if recorded in the books):**
 ```
 Dr. Interest Expense                     4,000
-    Cr. Due to Shareholder                      4,000
+    Cr. Additional Paid-In Capital              4,000
 ```
+The credit goes to capital, not to the loan balance, because the company does not owe the forgone interest. Ask your tax advisor how IRC 7872 applies to your loan. Disclose the loan and its terms as a related party transaction in any case.
 
 ---
 
@@ -148,9 +151,9 @@ Dr. Interest Expense                     2,500
     Cr. Accrued Interest                        2,500
 ```
 
-**Pay Interest:**
+**Pay Accrued Interest:**
 ```
-Dr. Interest Expense                     2,500
+Dr. Accrued Interest                     2,500
     Cr. Cash                                    2,500
 ```
 
@@ -270,7 +273,7 @@ Dr. Accumulated Depreciation            80,000
 ### Income Statement Presentation
 
 ```
-OTHER INCOME (EXPENSE):
+(above INCOME FROM OPERATIONS)
   Gain (Loss) on Sale of Equipment         $15,000
 ```
 
@@ -364,7 +367,7 @@ Dr. Loss on Notes Receivable            15,000
 **Journal Entry:**
 ```
 Dr. Impairment Loss                     50,000
-    Cr. Equipment (or Accumulated Impairment)  50,000
+    Cr. Equipment                              50,000
 ```
 
 ---
@@ -394,9 +397,11 @@ Dr. Goodwill Impairment Loss            75,000
 ### Income Statement Presentation
 
 ```
-OTHER INCOME (EXPENSE):
+(above INCOME FROM OPERATIONS, if that subtotal is shown)
   Loss on Asset Disposal                 $(5,000)
   Impairment Losses                     (25,000)
+
+OTHER INCOME (EXPENSE):
   Other Expense                          (3,000)
 ```
 
@@ -420,7 +425,7 @@ OTHER INCOME (EXPENSE):
 
 ### C Corporation Income Tax
 
-**2024 Rate:** 21% flat rate
+**Federal Rate (2026):** 21% flat rate
 
 **Journal Entry - Provision:**
 ```
@@ -457,7 +462,7 @@ Dr. Income Tax Expense                  25,000
 
 ### S Corporation / Pass-Through Entities
 
-**NO corporate income tax** - income flows to shareholders/members.
+**Generally no federal income tax at the company level** - income flows to shareholders/members. Exceptions include the built-in gains tax on some former C corporations, and state taxes (including elective pass-through entity taxes).
 
 **Income Statement:**
 ```
@@ -507,20 +512,24 @@ Net Income                             $400,000
 
 ---
 
+**New disclosures for 2026 year-ends:** [ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf) applies to private companies for years beginning after December 15, 2025. Private companies describe in words the items that cause significant differences between the statutory and effective rates, and disclose income taxes paid, net of refunds, split by federal, state, and foreign.
+
+---
+
 ## Complete Other Income/Expense Presentation
 
 ```
 OTHER INCOME (EXPENSE):
   Interest Income                         $5,000
   Interest Expense                       (45,000)
-  Gain on Sale of Equipment               15,000
   Equipment Rental Income                 10,000
   Other Income                            12,500
   Other Expense                           (8,000)
                                        ──────────
-    TOTAL OTHER INCOME (EXPENSE)        $(10,500)
+    TOTAL OTHER INCOME (EXPENSE)        $(25,500)
                                        ══════════
 ```
+The $15,000 gain on sale of equipment is reported within income from operations.
 
 ---
 
@@ -530,7 +539,7 @@ OTHER INCOME (EXPENSE):
 |------|-------------------|
 | Interest Income | Proper accrual at period end |
 | Interest Expense | Include all debt sources |
-| Gain/Loss on Sales | Calculate correctly, proper entries |
+| Gain/Loss on Sales | Report within operating income if that subtotal is shown |
 | Other Income | Proper classification |
 | Other Expense | Distinguish from operating |
 | Income Taxes | Entity type determines treatment |
@@ -543,7 +552,7 @@ OTHER INCOME (EXPENSE):
 ═══════════════════════════════════════════════════════════════════════════════
                     ABC CONSTRUCTION, INC.
                   STATEMENT OF INCOME
-            For the Year Ended December 31, 2024
+            For the Year Ended December 31, 2026
 ═══════════════════════════════════════════════════════════════════════════════
 
 CONTRACT REVENUE                                               $15,000,000
@@ -575,15 +584,17 @@ GENERAL AND ADMINISTRATIVE EXPENSES:
     TOTAL G&A EXPENSES                                           1,000,000
                                                                ───────────
 
-INCOME FROM OPERATIONS                                           2,000,000
+GAIN ON SALE OF EQUIPMENT                                           15,000
+                                                               ───────────
+
+INCOME FROM OPERATIONS                                           2,015,000
 
 OTHER INCOME (EXPENSE):
   Interest Income                                  5,000
   Interest Expense                               (45,000)
-  Gain on Sale of Equipment                       15,000
   Other Income, net                                4,500
                                              ───────────
-    TOTAL OTHER INCOME (EXPENSE)                                   (20,500)
+    TOTAL OTHER INCOME (EXPENSE)                                   (35,500)
                                                                ───────────
 
 NET INCOME BEFORE INCOME TAXES                                   1,979,500

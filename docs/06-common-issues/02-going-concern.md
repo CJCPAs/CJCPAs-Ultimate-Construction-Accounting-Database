@@ -8,7 +8,7 @@ Going concern assessment is particularly important for construction companies du
 
 ### Definition
 
-Substantial doubt exists when conditions and events indicate it is probable an entity will be unable to meet obligations as they become due within one year after financial statement issuance.
+Under ASC 205-40, substantial doubt exists when conditions and events, considered in the aggregate, indicate it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or, for most private companies, **available to be issued**). The window does not run from the balance sheet date.
 
 ### Management's Responsibility
 
@@ -152,13 +152,18 @@ Actual Results:
 - Debt to Equity: 3.2 - VIOLATION
 
 Status: Multiple covenant violations exist
-        Bank has issued waiver through 6/30/25
+        Balance sheet date: 12/31/26
+        Bank has issued waiver through 6/30/27
         SUBSTANTIAL DOUBT INDICATOR
 ```
+
+**Check the debt classification.** A violation at the balance sheet date that makes long-term debt callable generally requires current classification unless the lender waives its right to call the debt for more than one year (or operating cycle, if longer) from the balance sheet date, or another ASC 470-10-45 exception applies. A six-month waiver like this one usually does not keep the debt noncurrent, and reclassifying it can deepen the working capital deficiency and trip surety limits.
 
 ## Management's Plans
 
 ### Evaluating Management's Plans
+
+Management's plans can alleviate substantial doubt only if **both** are probable: (1) the plans will be effectively implemented (generally meaning they were approved before the statements are issued or available to be issued), and (2) once implemented, they will mitigate the conditions within the one-year window. Hoped-for contracts, unsigned financing, and unapproved asset sales usually do not count.
 
 | Plan Type | Evaluation Criteria |
 |-----------|---------------------|
@@ -221,13 +226,14 @@ Assessment:
 
 ### When Substantial Doubt Exists
 
-Required disclosures:
-- Principal conditions or events
-- Management's evaluation
-- Management's plans
-- Whether substantial doubt alleviated
+| Situation | Required disclosures (ASC 205-40-50) |
+|-----------|--------------------------------------|
+| Doubt was raised but **alleviated** by management's plans | Principal conditions or events; management's evaluation of their significance; the plans that alleviated the doubt |
+| Doubt is **not alleviated** | A statement that there is substantial doubt about the ability to continue as a going concern; principal conditions or events; management's evaluation; management's plans |
 
 ### Sample Going Concern Disclosure
+
+This sample is for substantial doubt that is **not** alleviated. Do not combine it with a statement that management believes liquidity is sufficient; the two conclusions contradict each other.
 
 ```
 NOTE X - GOING CONCERN
@@ -237,22 +243,22 @@ that the Company will continue as a going concern. As shown in
 the financial statements, the Company has a working capital 
 deficiency of $500,000, experienced negative cash flows from 
 operations of $400,000, and is in violation of certain debt 
-covenants. These factors raise substantial doubt about the 
-Company's ability to continue as a going concern.
+covenants. Management has concluded that there is substantial doubt 
+about the Company's ability to continue as a going concern within 
+one year after the date the financial statements are available to 
+be issued.
 
-Management has taken the following actions to address these 
-conditions:
-- Obtained a waiver of covenant violations through June 30, 2025
+Management's plans to address these conditions include the 
+following:
+- Obtained a waiver of covenant violations through June 30, 2027
 - Entered into agreement to sell excess equipment for $350,000
 - Implemented cost reduction measures expected to save $200,000 
   annually
 - Accelerated collection efforts on outstanding receivables
 
-Management believes these actions will provide sufficient 
-liquidity to meet obligations as they become due for at least 
-one year from the financial statement issuance date. However, 
-there can be no assurance that management's plans will be 
-successfully implemented.
+Management cannot conclude that it is probable these plans will be 
+effectively implemented and will mitigate the conditions described 
+above. Accordingly, substantial doubt has not been alleviated.
 
 The financial statements do not include any adjustments that 
 might result from the outcome of this uncertainty.
@@ -264,26 +270,28 @@ might result from the outcome of this uncertainty.
 
 | Situation | Report Treatment |
 |-----------|-----------------|
-| Doubt alleviated by plans | Unmodified, emphasis possible |
-| Doubt remains, disclosure adequate | Unmodified with emphasis |
+| Doubt alleviated by plans, disclosure adequate | Unmodified; emphasis-of-matter paragraph optional |
+| Doubt remains, disclosure adequate | Unmodified opinion with a **required** separate section headed "Substantial Doubt About the [Entity]'s Ability to Continue as a Going Concern" |
 | Doubt remains, disclosure inadequate | Qualified or adverse |
 | Liquidation imminent | Different basis of accounting |
 
-### Emphasis-of-Matter Paragraph
+### Going Concern Section of the Report
+
+When substantial doubt remains, this is a separate section required by AU-C 570 (audits) and AR-C 90 (reviews), not an emphasis-of-matter paragraph.
 
 ```
-GOING CONCERN EMPHASIS PARAGRAPH
-
-Emphasis of Matter
+Substantial Doubt About the Company's Ability to Continue as a 
+Going Concern
 
 The accompanying financial statements have been prepared 
 assuming that the Company will continue as a going concern. As 
 discussed in Note X to the financial statements, the Company 
 has experienced declining working capital, negative operating 
-cash flows, and debt covenant violations that raise substantial 
-doubt about its ability to continue as a going concern. 
-Management's plans in regard to these matters are also 
-described in Note X. The financial statements do not include 
+cash flows, and debt covenant violations, and has stated that 
+substantial doubt exists about the Company's ability to continue 
+as a going concern. Management's evaluation of the events and 
+conditions and management's plans regarding these matters are 
+also described in Note X. The financial statements do not include 
 any adjustments that might result from the outcome of this 
 uncertainty. Our opinion is not modified with respect to 
 this matter.
@@ -309,7 +317,7 @@ this matter.
 
 - Construction often seasonal
 - Winter cash flow challenges
-- Consider twelve-month period
+- Consider the full one-year period after the statements are available to be issued
 - Evaluate seasonal financing
 
 ---

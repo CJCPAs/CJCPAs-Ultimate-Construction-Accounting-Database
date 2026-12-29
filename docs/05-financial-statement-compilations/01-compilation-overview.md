@@ -33,7 +33,7 @@ Unlike audits and reviews, independence is NOT required for compilations. Howeve
 
 **If Not Independent:**
 - Must disclose lack of independence
-- May disclose reason (not required)
+- May disclose the reason (not required). **If any reason is given, all reasons must be given**
 - Cannot perform review or audit
 
 ### Sample Independence Disclosure
@@ -49,6 +49,8 @@ We are not independent with respect to XYZ Construction Company
 because the firm's partner has a direct financial interest in 
 the Company.
 ```
+
+(This wording assumes the financial interest is the only reason.)
 
 ## Engagement Requirements
 
@@ -123,16 +125,17 @@ For construction compilations, understand:
 |--------|-------------|-------------|
 | Report Issued | Yes | No report required |
 | Engagement Letter | Required | Required |
-| Legend on Statements | "See accountant's report" | Allowed but not required |
-| Disclosure | All GAAP disclosures | May omit substantially all |
+| Legend on Statements | "See accountant's compilation report" is customary | **Required on each page:** at a minimum, that no assurance is provided |
+| Disclosure | May omit substantially all, if the report says so | May omit substantially all, if the omission is disclosed |
 
 ### Preparation Engagement
 
 If only preparing financial statements:
 - No report required
 - No assurance provided
-- May include legend or not
-- Disclosures may be omitted
+- Each page of the financial statements must state, at a minimum, that "no assurance is provided." If that is not possible, issue a disclaimer or perform a compilation instead
+- Substantially all disclosures may be omitted if the omission is disclosed in the statements or an accompanying disclaimer and is not misleading; known GAAP departures must also be disclosed
+- **SSARS No. 27** (periods ending on or after December 15, 2026): AR-C 70 is not required when statements are prepared as part of a consulting engagement under CS Section 100 and preparing them is not the primary objective. That is a judgment call; check firm policy, your insurer, and your state board ([AICPA at a glance](https://assets.ctfassets.net/rb9cdnjh59cm/7j88rWPDLzBcvLTgiG7HKr/e69117484a0151047e348eb768524b87/ssars-27-at-a-glance.pdf))
 
 ## GAAP Departures
 
@@ -141,14 +144,14 @@ If only preparing financial statements:
 If accountant becomes aware of GAAP departure:
 - Consider effect on financial statements
 - If material, disclose in report
-- May still issue compilation
+- May still issue compilation. If a report modification would not adequately describe the deficiencies, withdraw
 
 ### Material Departure Disclosure
 
 ```
 COMPILATION REPORT WITH GAAP DEPARTURE
 
-[Standard paragraphs]
+[Standard paragraph]
 
 Accounting principles generally accepted in the United States 
 of America require that revenue from long-term construction 
@@ -166,7 +169,7 @@ statements have not been determined.
 Compilations may omit substantially all disclosures if:
 - Omission clearly indicated in report
 - Omission not intended to mislead users
-- Management informed of omission
+- The omission is management's election and is not just a few missing notes (omitting selected required notes is a GAAP departure)
 
 ### Modified Report for Omitted Disclosures
 
@@ -195,8 +198,10 @@ The WIP schedule may be compiled as supplementary information:
 The supplementary information contained in the schedule of work 
 in progress is presented for purposes of additional analysis and 
 is not a required part of the basic financial statements. The 
-information is the representation of management and was compiled 
-from information provided by management without audit or review.
+information is the responsibility of management. The information was 
+subject to our compilation engagement. We have not audited or 
+reviewed the information and do not express an opinion, a conclusion, 
+nor provide any assurance on it.
 ```
 
 ## Uses of Compilations

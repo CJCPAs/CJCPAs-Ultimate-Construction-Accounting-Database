@@ -4,6 +4,8 @@
 
 Insurance and bonding are critical aspects of construction company operations. These disclosures cover the Company's insurance programs, surety bonding arrangements, and related liabilities and commitments.
 
+*GAAP does not require a schedule of insurance policies. What usually is required: accrued liabilities for retained losses (including incurred but not reported claims), reasonably possible additional losses, collateral posted, and guarantees. Policy limits in a published note can also be useful to a claimant, so ask before including them.*
+
 ---
 
 ## Insurance Programs Overview
@@ -94,11 +96,13 @@ Changes in the self-insurance liability:
 
 The Company self-insures employee health benefits under a self-funded plan with stop-loss coverage at $[AMOUNT] per covered individual per year and $[AMOUNT] aggregate.
 
-The accrued liability for health claims was $[AMOUNT] and $[AMOUNT] at [DATE] and [PRIOR YEAR DATE], respectively, representing management's estimate of claims incurred but not yet paid.
+The accrued liability for health claims was $[AMOUNT] and $[AMOUNT] at [DATE] and [PRIOR YEAR DATE], respectively, representing management's estimate of claims incurred but not yet paid, including claims incurred but not reported.
 
 ---
 
 ### Template 4: Captive Insurance
+
+*A wholly owned (single-parent) captive is consolidated, so premiums paid to it are eliminated and its claim liabilities stay on the balance sheet. The investment presentation below fits a minority interest in a group or association captive.*
 
 **Captive Insurance Program**
 
@@ -188,7 +192,7 @@ The Company's surety bonds are issued pursuant to a General Agreement of Indemni
 - [Shareholders | Members | Partners] [NAME(S)] have provided personal indemnities to the surety
 - The Company has pledged [certain assets | assigned contract receivables | posted cash collateral] as security
 
-The GAI requires the Company to maintain certain financial ratios and notify the surety of material adverse changes. At [DATE], the Company was in compliance with all requirements under the GAI.
+The GAI requires the Company to maintain certain financial ratios and notify the surety of material adverse changes. {CONFIRM AGAINST THE AGREEMENT:} At [DATE], the Company was in compliance with these requirements.
 
 ---
 
@@ -212,7 +216,7 @@ During [YEAR], the Company changed its surety relationship from [OLD SURETY] to 
 **Bond Claims**
 
 {IF NO CLAIMS:}
-The Company has not been required to perform under any surety bond agreement, and management does not expect to incur losses related to outstanding bonds.
+No claims have been made against the Company's surety bonds, and management does not expect to incur losses related to outstanding bonds.
 
 {IF CLAIMS EXIST:}
 During [YEAR], claims were made under the Company's surety bonds on [PROJECT NAME] in the amount of $[AMOUNT]. The claim arose from [DESCRIPTION OF CIRCUMSTANCE]. The Company [has | has not] settled this claim. [DESCRIPTION OF STATUS AND ANY AMOUNTS ACCRUED].
@@ -240,14 +244,15 @@ The Company also maintains subcontractor default insurance (SDI) that provides c
 
 ### Template: Builder's Risk Coverage
 
+> **Drafting note:** Builder's risk is separate property coverage. Do not assume it is part of an owner- or contractor-controlled insurance program (OCIP/CCIP); those programs normally provide liability and workers' compensation coverage.
+
 **Builder's Risk Insurance**
 
 The Company maintains or requires builder's risk insurance on construction projects to cover damage to work in progress from covered perils. Builder's risk coverage is typically provided:
 
 | Arrangement | Coverage |
 |-------------|----------|
-| Owner-provided (OCIP) | Coverage included in Owner-Controlled Insurance Program |
-| Contractor-provided (CCIP) | Coverage under Company's Contractor-Controlled Insurance Program |
+| Owner-provided | Policy purchased by the project owner, with the Company as an insured |
 | Project-specific | Coverage purchased for specific projects |
 | Blanket policy | Coverage under Company's annual builder's risk policy |
 
@@ -295,10 +300,10 @@ The Company accrues estimated costs for claims under CCIP programs based on actu
 
 **Completed Operations Coverage**
 
-The Company's general liability policy provides completed operations coverage for claims arising from construction defects discovered after project completion. The standard policy provides coverage for claims made during the policy period, regardless of when the work was completed.
+The Company's general liability policy provides completed operations coverage for claims arising from construction defects discovered after project completion. The policy is written on an occurrence basis: it responds to bodily injury or property damage that occurs during the policy period, even if the claim is made later. Damage that occurs after a policy expires is covered only by the policy in force when the damage occurs. {CONFIRM against the policy, including any prior-work, residential, or condominium exclusions.}
 
 {IF APPLICABLE:}
-The Company has purchased extended completed operations coverage (tail policy) to provide claims-made coverage for projects completed during [YEARS] for an additional [XX] years beyond the standard policy period. The premium for this extended coverage was $[AMOUNT].
+The Company has purchased extended completed operations coverage for [PROJECT(S)], which covers damage occurring up to [XX] years after completion. The premium for this extended coverage was $[AMOUNT].
 
 ---
 
@@ -343,7 +348,7 @@ The Company has insurance receivables for claims filed with insurance carriers:
 | Property claims | [AMOUNT] | [AMOUNT] |
 | **Total insurance receivables** | **$[AMOUNT]** | **$[AMOUNT]** |
 
-Insurance receivables are recorded for claims where the Company has filed a claim with its insurance carrier and expects to receive reimbursement. The Company evaluates the collectibility of insurance receivables based on the terms of the applicable insurance policies and the financial condition of the insurers.
+Insurance receivables are recorded when recovery of a recognized loss is probable, in an amount not exceeding that loss. Amounts in excess of the recognized loss are gain contingencies and are recorded only when realized or realizable. The related claim liabilities are presented gross and are not reduced by expected insurance recoveries. The Company evaluates the collectibility of insurance receivables based on the terms of the applicable insurance policies and the financial condition of the insurers.
 
 ---
 
@@ -360,10 +365,10 @@ The Company has posted the following collateral related to its insurance program
 | Workers' compensation self-insurance | Letter of credit | $[AMOUNT] |
 | General liability self-insurance | Letter of credit | [AMOUNT] |
 | Captive insurance capital | Cash | [AMOUNT] |
-| Surety bonds | Indemnity agreement | [AMOUNT] |
+| Surety program | [Cash / Letter of credit] | [AMOUNT] |
 | **Total collateral posted** |  | **$[AMOUNT]** |
 
-Letters of credit reduce availability under the Company's revolving credit facility.
+Letters of credit reduce availability under the Company's revolving credit facility. The Company has also signed an indemnity agreement in favor of its surety. {An indemnity is an unsecured promise, not posted collateral, so do not put a dollar amount for it in this table.}
 
 ---
 

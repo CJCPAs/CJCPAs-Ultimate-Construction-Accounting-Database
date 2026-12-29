@@ -9,7 +9,7 @@ Joint ventures (JVs) are common in construction when projects are too large, ris
 ### Incorporated Joint Venture
 
 **Characteristics:**
-- Separate legal entity (LLC, corporation)
+- Separate corporation (an LLC may be treated like a corporation or like a partnership for accounting purposes, depending on whether it keeps specific ownership accounts for each investor)
 - Has its own financial statements
 - Partners are equity investors
 - Limited liability protection
@@ -17,9 +17,9 @@ Joint ventures (JVs) are common in construction when projects are too large, ris
 ### Unincorporated Joint Venture
 
 **Characteristics:**
-- Not a separate legal entity
-- Partners have direct ownership of assets/liabilities
-- May be partnership or undivided interest
+- General or limited partnership, partnership-like LLC, or undivided interest
+- In an undivided interest, partners directly own assets and owe liabilities; in a partnership or LLC, the entity does
+- General partners can be jointly and severally liable for JV obligations
 - Flow-through tax treatment
 
 ### Collaborative Arrangements
@@ -32,12 +32,14 @@ Joint ventures (JVs) are common in construction when projects are too large, ris
 
 ## Accounting Methods
 
+**Start with consolidation.** Before choosing between the methods below, evaluate whether the JV must be consolidated under ASC 810: first the variable interest entity (VIE) model, then the voting interest model. The equity method applies only when the investor does not control the JV.
+
 ### Equity Method (Most Common)
 
 **When Required:**
-- Significant influence (typically 20-50% ownership)
-- Incorporated JVs
-- Some unincorporated JVs
+- Significant influence but not control (presumed at 20-50% ownership of a corporation; usually met at much lower percentages in partnerships and partnership-like LLCs)
+- Corporate joint ventures
+- Unincorporated JVs, unless proportionate consolidation is elected
 
 **Accounting Treatment:**
 ```
@@ -54,9 +56,9 @@ Dr. Cash                                  $50,000
     Cr. Investment in Joint Venture                $50,000
 ```
 
-### Proportionate Consolidation (IFRS, limited use in US GAAP)
+### Proportionate Consolidation (Unincorporated Construction JVs)
 
-Records proportionate share of each asset, liability, revenue, and expense.
+Records the investor's proportionate share of each asset, liability, revenue, and expense. US GAAP permits this presentation only as an exception for investments in **unincorporated** legal entities in the construction and extractive industries that would otherwise be accounted for by the equity method (ASC 810-10-45-14). It is not available for corporations or for a JV the contractor must consolidate. IFRS 11 eliminated proportionate consolidation for joint ventures.
 
 ```
 40% JV Interest - Balance Sheet Items:
@@ -69,7 +71,7 @@ Dr. Equipment (40% of JV equipment)      $200,000
 
 ### Pro-Rata Consolidation for Unincorporated JVs
 
-Similar to proportionate consolidation, records share of each element directly.
+This is another name for the proportionate method above. Some contractors use it for the income statement only (share of revenue and costs) with a one-line equity investment on the balance sheet. Whichever presentation is used, apply it consistently and disclose it.
 
 ## Joint Venture Agreement Essentials
 
@@ -135,16 +137,15 @@ Net Income                                $1,610,000
 
 ### Sponsor Accounting
 
-The sponsor typically:
-1. Records 100% of JV revenue and costs
-2. Recognizes management fee income
-3. Eliminates intercompany transactions
-4. Consolidates or uses equity method depending on control
+Being the sponsor or managing partner does not by itself mean the contractor controls the JV. Many construction JVs require unanimous consent for significant decisions.
+
+- **If the sponsor consolidates (ASC 810):** records 100% of JV revenue and costs, eliminates intercompany transactions (including its own management fee), and presents the partners' share as noncontrolling interest
+- **If the sponsor does not control:** uses the equity method (or the proportionate method, where permitted), records only its share, and recognizes management fee income after eliminating its own share of any unrealized intercompany profit
 
 ### Non-Sponsor Accounting
 
 The non-sponsor:
-1. Does NOT record JV revenue/costs (equity method)
+1. Does NOT record JV revenue/costs under the equity method (it does record its share under the proportionate method)
 2. Records only share of JV net income
 3. May record income from services provided to JV
 
@@ -171,7 +172,7 @@ The non-sponsor:
 ### Required Audit Evidence
 
 1. **Joint Venture Agreement:** Review terms and accounting implications
-2. **JV Financial Statements:** Audited or reviewed preferred
+2. **JV Financial Statements:** Audited statements give the strongest evidence. If other auditors audit the JV, consider the group audit requirements: equity method investees count as components, and SAS No. 149 adds a risk-based approach and new guidance on using their audited statements as evidence, for periods ending on or after December 15, 2026 ([AICPA at a glance](https://assets.ctfassets.net/rb9cdnjh59cm/5FVz9QmM7a6U26QfmRo7Xo/5cd1bc628db9efa25162e3a87d373bb3/92317096_sas-149-sqms-3-at-a-glance.pdf); [Journal of Accountancy](https://www.journalofaccountancy.com/issues/2026/aug/sas-149-is-coming-what-audit-teams-need-to-know/))
 3. **Equity Method Calculation:** Recalculate investment balance
 4. **Intercompany Reconciliation:** Agree intercompany balances
 5. **Commitment/Guarantee Analysis:** Identify obligations
@@ -190,13 +191,16 @@ The non-sponsor:
 - Entity-level taxation
 - Dividends taxable to recipients
 - Potential double taxation
-- May elect S-Corp status if qualified
+- An S election is rarely available, because corporations and partnerships cannot be S corporation shareholders
 
-### Constructive Completion
+### Long-Term Contract Method
 
-For tax purposes, a contractor's share of JV project may be treated as:
-- Completed when JV completes (for small contracts)
-- Percentage of completion (for large contracts)
+A JV taxed as a partnership selects its own accounting method for long-term contracts, and the partners report their shares of the result:
+
+- **Percentage of completion (Section 460)** is the default for long-term construction contracts.
+- **Small-contractor exception:** other methods may be available if average annual gross receipts for the three prior tax years do not exceed $32 million (tax years beginning in 2026) or $33 million (2027) and the contract is expected to be completed within two years (three years for qualifying residential contracts under the 2025 tax law). Receipts of related entities may have to be aggregated.
+
+See [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) for the 2026 amount and [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf) for the residential contract changes. The 2027 amount comes from a [secondary summary](https://www.currentfederaltaxdevelopments.com/blog/2026/11/5/2027-inflation-adjusted-tax-provisions-technical-analysis-and-legal-index-for-tax-practitioners).
 
 ## JV Accounting Example
 
@@ -220,7 +224,7 @@ Dr. Investment in Joint Venture          $500,000
 
 Year 1 JV Results:
 - JV Revenue Recognized: $6,000,000
-- JV Costs: $5,200,000
+- JV Costs: $5,520,000 (60% of $9,200,000 total)
 - JV Net Income: $800,000 × 60% = $480,000
 - XYZ Share (40%): $192,000
 
@@ -261,6 +265,8 @@ Dr. Cash                                 $150,000
 
 ## Disclosure Requirements
 
+**Newly formed JVs:** a joint venture formed on or after January 1, 2025 measures the net assets contributed to it at fair value in its own financial statements ([ASU 2023-05](https://www.fasb.org/standards/accounting-standard-updated-effective-date), ASC 805-60).
+
 ### Required Disclosures
 
 1. **Nature of JV:** Description of business and purpose
@@ -268,7 +274,7 @@ Dr. Cash                                 $150,000
 3. **Summarized Financials:** Assets, liabilities, revenue, profit (for significant JVs)
 4. **Commitments:** Capital call obligations, guarantees
 5. **Related Party:** Transactions with JV partners
-6. **Contingencies:** Legal matters, environmental issues
+6. **Contingencies:** Legal matters, environmental issues, joint and several liability for JV obligations
 
 ### Sample Disclosure
 
@@ -282,7 +288,7 @@ influence but not control over the joint ventures.
 Summarized financial information for the Company's significant joint ventures
 is as follows (in thousands):
 
-                                    2024        2023
+                                    2026        2025
 Current Assets                    $ 4,200     $ 3,800
 Noncurrent Assets                   1,800       2,100
 Current Liabilities                (2,400)     (2,200)
@@ -296,10 +302,10 @@ Net Income                        $ 1,750     $ 1,400
 Company's Share of Net Income     $   700     $   560
 
 The Company has outstanding capital commitments of $350,000 related to its
-joint venture investments as of December 31, 2024.
+joint venture investments as of December 31, 2026.
 ```
 
 ---
 
 *Previous: [Equipment Accounting](06-equipment-accounting.md)*  
-*Next: [Bonding and Insurance](../02-industry-specific/01-bonding-insurance.md)*
+*Next: [Year-End Close](08-year-end-close.md)*

@@ -1,6 +1,6 @@
 # A. Revenue
 
-## Complete Guide to Construction Company Revenue Recognition
+## Guide to Construction Company Revenue Recognition
 
 ---
 
@@ -98,13 +98,17 @@ Current Period Revenue = Revenue Earned - Previously Recognized Revenue
 
 ### Journal Entry for Revenue Recognition
 
-**Monthly/Period-End Entry:**
+**Monthly/Period-End Entry** (when billings are posted to Contract Revenue as invoiced and job costs to Cost of Revenue as incurred):
 ```
-Dr. Cost of Revenue                  XXX,XXX
-Dr. Costs in Excess of Billings      XX,XXX  (if underbilled)
-    Cr. Contract Revenue                     XXX,XXX
-    Cr. Billings in Excess of Costs          XX,XXX  (if overbilled)
+If underbilled:
+Dr. Costs in Excess of Billings      XX,XXX
+    Cr. Contract Revenue                     XX,XXX
+
+If overbilled:
+Dr. Contract Revenue                 XX,XXX
+    Cr. Billings in Excess of Costs          XX,XXX
 ```
+Reverse last period's adjustment first, or book only the change.
 
 **Or through WIP adjustment:**
 The WIP schedule drives the revenue calculation. The journal entry records the difference between calculated revenue earned and billings.
@@ -128,7 +132,7 @@ The WIP schedule drives the revenue calculation. The journal entry records the d
 - Widely accepted
 
 **Disadvantages:**
-- Cost inefficiencies inflate revenue
+- Cost inefficiencies inflate revenue (exclude significant wasted labor and materials not reflected in the price, ASC 606-10-55-21(a))
 - Requires accurate cost estimates
 - Uninstalled materials can distort
 
@@ -160,8 +164,10 @@ The WIP schedule drives the revenue calculation. The journal entry records the d
 
 **When Milestones Represent Progress**
 
+Under ASC 606 this is one kind of output method, and it is acceptable only if the milestones fairly depict the work transferred. If significant work happens between milestones, waiting for the next milestone understates revenue.
+
 **Example:**
-| Milestone | Value | Revenue |
+| Milestone | Cumulative Progress | Cumulative Revenue |
 |-----------|-------|---------|
 | Foundation Complete | 25% | $1,250,000 |
 | Structure Complete | 50% | $2,500,000 |
@@ -228,9 +234,9 @@ The WIP schedule drives the revenue calculation. The journal entry records the d
 **Definition:** Hourly rates + material cost markup
 
 **Revenue Recognition:**
-- Revenue = (Hours × Rate) + (Materials × Markup)
+- Revenue = (Hours × Rate) + (Material Cost × (1 + Markup %))
 - Recognized as work performed
-- Practical expedient: Right to invoice amount
+- Practical expedient (ASC 606-10-55-18): recognize the amount you have the right to invoice, if it matches the value delivered
 
 **Example:**
 - 100 hours @ $75/hour = $7,500
@@ -268,6 +274,7 @@ The WIP schedule drives the revenue calculation. The journal entry records the d
 - Fee: $400,000
 - If costs = $4,400,000, full fee earned
 - If costs = $4,800,000, reduced fee ($200,000)
+- If costs = $5,200,000, no fee and a $200,000 loss (recognize the whole expected loss as soon as it is evident)
 
 ---
 
@@ -300,20 +307,21 @@ New Contract Price: $1,150,000
 
 **Accounting - Variable Consideration:**
 1. Estimate expected amount
-2. Apply constraint (highly probable no reversal)
+2. Apply constraint (include only the amount for which it is **probable** that no significant revenue reversal will occur, ASC 606-10-32-11)
 3. Include or exclude from transaction price
 
 **When to Include:**
 - Similar COs historically approved
 - Legal basis is strong
 - Approval expected
-- Amount reliably estimated
+- Amount supported by evidence (cost records, notices, correspondence)
 
 **Journal Entry (if included):**
 ```
-Dr. Contract Receivable - Change Orders     XX,XXX
+Dr. Contract Asset - Change Orders          XX,XXX
     Cr. Contract Revenue                          XX,XXX
 ```
+It becomes a receivable once approved and billed, when the right to payment is unconditional.
 
 ---
 
@@ -328,11 +336,11 @@ Dr. Contract Receivable - Change Orders     XX,XXX
 - Design errors
 - Third-party interference
 
-**Recognition Criteria (Stringent):**
-1. Contract or legal basis
-2. Amount reliably determinable
-3. Evidence supports claim
-4. Collection highly probable
+**Recognition Criteria (hard to meet in practice):**
+1. Enforceable contract or legal basis
+2. Amount estimated using expected value or most likely amount
+3. Objective evidence supports claim
+4. It is probable that including the amount will not cause a significant reversal of revenue (this tests the revenue estimate, not the customer's ability to pay)
 
 **Conservative Approach:**
 Many contractors don't record claims until settled because of the constraint.
@@ -343,7 +351,9 @@ Many contractors don't record claims until settled because of the constraint.
 
 ### When Estimated Costs > Contract Price
 
-**Rule:** Recognize ENTIRE expected loss immediately
+**Rule (ASC 605-35-25-45 to 25-47):** Recognize ENTIRE expected loss as soon as it becomes evident
+
+**Provision = total expected loss × (1 - % complete)**. The rest of the loss has already gone through revenue and cost.
 
 **Example:**
 | Item | Amount |
@@ -353,13 +363,23 @@ Many contractors don't record claims until settled because of the constraint.
 | **Revised** Estimated Costs | $1,150,000 |
 | Expected Loss | ($150,000) |
 
-At the point loss is identified:
+Suppose costs to date are $460,000 when the loss is identified:
+
+| Step | Calculation | Amount |
+|------|-------------|--------|
+| % complete | $460,000 / $1,150,000 | 40% |
+| Revenue to date | 40% × $1,000,000 | $400,000 |
+| Loss already recognized | $400,000 - $460,000 | ($60,000) |
+| Provision needed | $150,000 × (1 - 40%) | $90,000 |
+| Total loss recognized | $60,000 + $90,000 | $150,000 |
 
 **Journal Entry:**
 ```
-Dr. Loss on Construction Contracts     150,000
-    Cr. Provision for Loss on Contracts        150,000
+Dr. Cost of Revenue - Provision for Loss    90,000
+    Cr. Provision for Loss on Contracts          90,000
 ```
+
+If the loss were identified before any work was done, the provision would be the full $150,000.
 
 ---
 
@@ -367,15 +387,16 @@ Dr. Loss on Construction Contracts     150,000
 
 After recording loss:
 - Continue % complete calculation
-- Revenue matches costs (zero margin)
-- Loss provision absorbs excess
+- Release the provision against cost as work proceeds, so later periods show zero margin
+- Re-estimate the loss each period
 
 **Year-End Presentation:**
 
 **Income Statement:**
 ```
-Loss on Construction Contracts           $(150,000)
+Cost of Revenue - Provision for Loss       $90,000
 ```
+The provision is normally shown as an added contract cost, not as a reduction of revenue.
 
 **Balance Sheet:**
 ```
@@ -421,6 +442,7 @@ Dr. Cash/Accounts Receivable            5,000
 Dr. Investment in Joint Venture        50,000
     Cr. Equity in JV Earnings                 50,000
 ```
+The equity method applies when you have significant influence but not control. See [Joint Ventures](../../docs/01-construction-accounting-fundamentals/07-joint-ventures.md) for consolidation and proportionate presentation.
 
 ---
 
@@ -459,6 +481,8 @@ CONTRACT REVENUE:
 
 ## Required Disclosures (ASC 606)
 
+**Private companies may leave some of this out.** Nonpublic entities may omit remaining performance obligations entirely (606-10-50-16). They may skip the quantitative breakdown of revenue if they still split it by timing of transfer and explain the economic factors (606-10-50-7). They must still give opening and closing balances of receivables, contract assets, and contract liabilities (606-10-50-11). Sureties often want the fuller version.
+
 ### Disaggregation of Revenue
 
 Break down revenue by:
@@ -487,12 +511,12 @@ Revenue expected from remaining backlog:
 
 | Topic | Key Point |
 |-------|-----------|
-| Recognition | Over time, as work performed |
+| Recognition | Usually over time, as work performed |
 | Calculation | % complete × contract price |
 | Method | Usually cost-to-cost (input) |
 | Change Orders | Approved = add immediately; Unapproved = variable consideration |
 | Claims | Conservative - stringent criteria |
-| Losses | Recognize entire loss immediately |
+| Losses | Recognize entire loss immediately; provision = loss not yet booked through % complete |
 
 ---
 

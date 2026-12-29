@@ -4,6 +4,8 @@
 
 ASC 820, Fair Value Measurement, establishes a framework for measuring fair value and requires disclosures about fair value measurements. While construction companies may have fewer complex fair value measurements than financial institutions, there are still important disclosures related to certain assets, liabilities, and financial instruments.
 
+> **Private companies: check what you can leave out.** After ASU 2018-13, a nonpublic entity discloses Level 3 purchases, issues, and transfers in and out instead of a full Level 3 rollforward, and no entity has to disclose Level 1/Level 2 transfers or its policy for the timing of transfers (it still needs a consistent policy). See [Deloitte's summary](https://dart.deloitte.com/USDART/home/publications/archive/deloitte-publications/heads-up/2018/fasb-issues-standard-amend-required-fair). Entities that are not public business entities are also generally not required to disclose fair values of financial instruments carried at amortized cost (ASU 2016-01).
+
 ---
 
 ## Fair Value Hierarchy
@@ -22,7 +24,7 @@ The Company uses a fair value hierarchy that prioritizes the inputs to valuation
 | **Level 2** | Observable inputs other than Level 1 prices, such as quoted prices for similar assets or liabilities, quoted prices in inactive markets, or other inputs that are observable or can be corroborated by observable market data |
 | **Level 3** | Unobservable inputs that are supported by little or no market activity and are significant to the fair value of the assets or liabilities |
 
-The Company's policy is to recognize transfers between levels at the end of the reporting period.
+{OPTIONAL:} The Company's policy is to recognize transfers between levels at the end of the reporting period.
 
 ---
 
@@ -67,7 +69,7 @@ The Company uses derivative instruments to manage interest rate risk. The follow
 | **Assets:** |  |  |  |  |
 | Interest rate swap | $— | $[AMOUNT] | $— | $[AMOUNT] |
 | **Liabilities:** |  |  |  |  |
-| Interest rate swap | $— | $[AMOUNT] | $— | $[AMOUNT] |
+| Interest rate swap | $— | $([AMOUNT]) | $— | $([AMOUNT]) |
 
 The fair value of interest rate swaps is determined using discounted cash flow models based on observable market inputs, including SOFR curves and credit spreads.
 
@@ -141,6 +143,8 @@ The fair value of the impaired assets was determined as follows:
 
 ### Template: Level 3 Activity
 
+*Full rollforward: public entities. Nonpublic entities may instead state purchases and issues, and transfers into and out of Level 3.*
+
 **Level 3 Fair Value Measurements**
 
 The following table presents a rollforward of assets measured at fair value using Level 3 inputs:
@@ -167,9 +171,8 @@ The following table presents a rollforward of assets measured at fair value usin
 
 The following table presents the carrying amounts and estimated fair values of the Company's financial instruments:
 
-| | [DATE] | [PRIOR YEAR DATE] |
-|--|--------|-------------------|
-| | Carrying Value | Fair Value | Carrying Value | Fair Value |
+| | [DATE] Carrying Value | [DATE] Fair Value | [PRIOR YEAR DATE] Carrying Value | [PRIOR YEAR DATE] Fair Value |
+|--|--------|--------|--------|--------|
 | **Financial Assets:** |  |  |  |  |
 | Cash and cash equivalents | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] |
 | Accounts receivable | [AMOUNT] | [AMOUNT] | [AMOUNT] | [AMOUNT] |
@@ -201,9 +204,8 @@ Carrying value approximates fair value as the interest rate resets to market rat
 
 The estimated fair values of the Company's debt instruments are as follows:
 
-| | [DATE] | [PRIOR YEAR DATE] |
-|--|--------|-------------------|
-| | Carrying Value | Fair Value | Carrying Value | Fair Value |
+| | [DATE] Carrying Value | [DATE] Fair Value | [PRIOR YEAR DATE] Carrying Value | [PRIOR YEAR DATE] Fair Value |
+|--|--------|--------|--------|--------|
 | Variable rate debt | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] |
 | Fixed rate debt | [AMOUNT] | [AMOUNT] | [AMOUNT] | [AMOUNT] |
 
@@ -261,10 +263,10 @@ Significant increases (decreases) in the discount rate would result in a signifi
 The following items are not measured at fair value in the Company's balance sheet:
 
 *Contract Assets and Contract Liabilities*
-Contract assets (costs and estimated earnings in excess of billings) and contract liabilities (billings in excess of costs and estimated earnings) are not financial instruments and are not measured at fair value. These balances reflect the status of contract accounting and are settled through the normal course of contract performance.
+Contract assets (costs and estimated earnings in excess of billings) and contract liabilities (billings in excess of costs and estimated earnings) are measured under ASC 606 and are not measured at fair value. Contract assets are subject to the credit loss guidance in ASC 326-20.
 
 *Goodwill*
-Goodwill is tested for impairment annually or when indicators of impairment exist but is not carried at fair value unless impaired.
+Goodwill is [tested for impairment annually and when indicators of impairment exist | amortized on a straight-line basis over [10 or fewer] years and tested for impairment when a triggering event occurs, under the private company alternative] and is not carried at fair value.
 
 *Long-Lived Assets*
 Property, plant, and equipment are carried at historical cost less accumulated depreciation and are only measured at fair value when impaired.
@@ -281,21 +283,21 @@ The Company uses interest rate swaps to manage exposure to interest rate fluctua
 
 **Interest Rate Swap**
 
-The Company has an interest rate swap agreement with [COUNTERPARTY] with a notional amount of $[AMOUNT]. Under the swap, the Company pays a fixed rate of [X]% and receives a variable rate based on [SOFR | LIBOR] plus [X]%. The swap expires on [DATE].
+The Company has an interest rate swap agreement with [COUNTERPARTY] with a notional amount of $[AMOUNT]. Under the swap, the Company pays a fixed rate of [X]% and receives a variable rate based on [SOFR | OTHER INDEX] plus [X]%. The swap expires on [DATE].
 
 {CHOOSE ONE:}
 
 *If Designated as Hedge:*
-The swap is designated as a cash flow hedge of the Company's variable rate debt. Changes in fair value of the effective portion of the hedge are recorded in other comprehensive income and reclassified to interest expense as the hedged interest payments are recognized.
+The swap is designated as a cash flow hedge of the Company's variable rate debt. Changes in the fair value of the swap that are included in the assessment of hedge effectiveness are recorded in other comprehensive income and reclassified to interest expense as the hedged interest payments are recognized.
 
 At [DATE], the fair value of the swap was:
 - Asset / (Liability): $[AMOUNT]
 - Accumulated other comprehensive income / (loss): $[AMOUNT]
 
-*If Not Designated as Hedge:*
-The swap is not designated as a hedge for accounting purposes. Changes in fair value are recorded in earnings.
+{IF THE PRIVATE COMPANY SIMPLIFIED HEDGE ACCOUNTING APPROACH IS ELECTED ([ASU 2014-03](https://storage.fasb.org/ASU%202014-03.pdf)):} The Company applies the simplified hedge accounting approach to its receive-variable, pay-fixed swap and measures the swap at settlement value.
 
-During [YEAR], the Company recognized [gains | losses] of $[AMOUNT] related to changes in fair value of the swap.
+*If Not Designated as Hedge:*
+The swap is not designated as a hedge for accounting purposes. Changes in fair value are recorded in earnings. During [YEAR], the Company recognized [gains | losses] of $[AMOUNT] related to changes in fair value of the swap.
 
 ---
 
@@ -336,7 +338,7 @@ During the year ended [DATE], the following transfers between levels occurred:
 | [ASSET] | Level 2 | Level 3 | $[AMOUNT] | [Lack of observable market data] |
 | [ASSET] | Level 3 | Level 2 | $[AMOUNT] | [Market data became available] |
 
-The Company's policy is to recognize transfers at the end of the reporting period.
+{OPTIONAL:} The Company's policy is to recognize transfers at the end of the reporting period.
 
 ---
 
@@ -344,16 +346,21 @@ The Company's policy is to recognize transfers at the end of the reporting perio
 
 ### Template: Acquisition Fair Values
 
+> **Drafting notes**
+>
+> - **Contract assets and liabilities are an exception to fair value.** Since ASU 2021-08 (fiscal years beginning after December 15, 2023 for private companies), the acquirer measures them under ASC 606 as if it had originated the contracts. Leases and deferred taxes are also measured under their own Topics.
+> - A private company that elects the goodwill alternative may also elect to fold noncompete agreements, and customer-related intangibles that cannot be sold or licensed separately, into goodwill (ASU 2014-18).
+
 **Fair Value in Business Combinations**
 
-In connection with the acquisition of [ACQUIRED COMPANY] on [DATE], the Company recorded assets and liabilities at fair value as follows:
+In connection with the acquisition of [ACQUIRED COMPANY] on [DATE], the Company recorded the following assets and liabilities, at fair value except as noted:
 
-| | Fair Value | Level | Valuation Method |
+| | Amount Recorded | Level | Valuation Method |
 |--|-----------|-------|------------------|
 | **Assets Acquired:** |  |  |  |
 | Cash | $[AMOUNT] | Level 1 | — |
 | Accounts receivable | [AMOUNT] | Level 2 | Market rates |
-| Contract assets | [AMOUNT] | Level 3 | Cost approach |
+| Contract assets | [AMOUNT] | N/A | Measured under ASC 606 |
 | Property and equipment | [AMOUNT] | Level 3 | Market/Cost approach |
 | Intangible assets: |  |  |  |
 | &nbsp;&nbsp;Customer relationships | [AMOUNT] | Level 3 | Income approach |
@@ -362,7 +369,7 @@ In connection with the acquisition of [ACQUIRED COMPANY] on [DATE], the Company 
 | Goodwill | [AMOUNT] | — | Residual |
 | **Liabilities Assumed:** |  |  |  |
 | Accounts payable | $[AMOUNT] | Level 2 | Market rates |
-| Contract liabilities | [AMOUNT] | Level 3 | Cost approach |
+| Contract liabilities | [AMOUNT] | N/A | Measured under ASC 606 |
 | Debt | [AMOUNT] | Level 2 | DCF at market rates |
 
 Key assumptions in valuing intangible assets included:

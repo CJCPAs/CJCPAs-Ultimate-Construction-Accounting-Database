@@ -32,7 +32,9 @@ Affiliated Entities:
 Other:
 - Pension plans
 - Employee benefit trusts
-- Bonding company principals
+- Parties that control or can significantly influence the company
+  (a surety or lender is not a related party merely because of
+  its contract)
 ```
 
 ### Common Entity Structures
@@ -66,7 +68,8 @@ Structure:
 Audit/Accounting Issues:
 □ Are lease rates at arm's length?
 □ Is there proper lease documentation?
-□ Should transactions be eliminated?
+□ Must the leasing entity be consolidated (VIE model, then voting
+  model)? If so, eliminate the transactions
 □ Are there tax implications?
 
 Testing Procedures:
@@ -75,6 +78,10 @@ Testing Procedures:
 3. Evaluate substance of transactions
 4. Consider consolidation requirements
 ```
+
+**VIE alternative for private companies.** Under ASU 2018-17, a private company may elect not to apply the VIE guidance to legal entities under common control if neither the parent nor the entity is a public business entity and the company has no controlling financial interest under the voting model. The election covers all qualifying entities, and extra disclosures are required. See [ASU 2018-17](https://storage.fasb.org/ASU%202018-17.pdf).
+
+**Common control leases.** Private companies may use the written terms of a common control arrangement to decide whether a lease exists and how to classify it; the expedient is not available for oral arrangements. Separately, all lessees amortize leasehold improvements on common control leases over the improvements' useful life to the common control group while they control the asset. See [KPMG's summary of ASU 2023-01](https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2023/defining-issues-asu-leases-common-control.pdf).
 
 ### Real Estate Arrangements
 
@@ -190,7 +197,8 @@ RELATED PARTY AUDIT PROCEDURES
    □ Assess risks of transactions
 
 3. Testing
-   □ Verify pricing is at arm's length
+   □ Compare pricing to market, especially if management asserts
+     arm's-length terms
    □ Review supporting documentation
    □ Confirm significant transactions
    □ Evaluate authorization
@@ -221,6 +229,9 @@ Under GAAP, disclose:
 - Dollar amounts
 - Amounts due to/from
 - Terms and manner of settlement
+- Control relationships that could significantly affect results, even if there were no transactions
+
+Do not state or imply that transactions were at arm's length or at market terms unless that can be substantiated (ASC 850-10-50-5). If management cannot support the sentences about comparable rates in the sample below, delete them. Leases with related parties also need the ASC 842 disclosures.
 
 ### Sample Disclosure
 
@@ -230,22 +241,22 @@ NOTE X - RELATED PARTY TRANSACTIONS
 The Company leases certain equipment from XYZ Equipment LLC, an 
 entity owned by the shareholders of the Company. Lease expense 
 under this arrangement was $450,000 for the year ended 
-December 31, 2024. Management believes the lease rates are 
+December 31, 2026. {IF SUBSTANTIATED: Management believes the lease rates are 
 comparable to rates charged by third-party equipment rental 
-companies.
+companies.}
 
 The Company leases its office and yard facilities from XYZ 
 Properties LLC, an entity owned by the shareholders. Annual 
-rent is $180,000. Management believes this rate is comparable 
-to market rates for similar properties.
+rent is $180,000. {IF SUBSTANTIATED: Management believes this rate is comparable 
+to market rates for similar properties.}
 
 The Company owed XYZ Equipment LLC $125,000 and XYZ Properties 
-LLC $15,000 at December 31, 2024, for equipment and facility 
+LLC $15,000 at December 31, 2026, for equipment and facility 
 rent, respectively.
 
 The Company has a note receivable of $200,000 from an officer 
 of the Company. The note bears interest at 5% and is due 
-December 31, 2026.
+December 31, 2028.
 ```
 
 ## Red Flags

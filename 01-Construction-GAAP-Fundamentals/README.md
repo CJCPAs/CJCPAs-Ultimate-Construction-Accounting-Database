@@ -1,6 +1,6 @@
 # Section 01: Construction GAAP Fundamentals
 
-## The Complete Guide to Construction Accounting Under US GAAP
+## Guide to Construction Accounting Under US GAAP
 
 ---
 
@@ -11,7 +11,7 @@
 3. [The Input Method (Percentage of Completion)](#the-input-method-percentage-of-completion)
 4. [The Output Method](#the-output-method)
 5. [Contract Modifications & Change Orders](#contract-modifications--change-orders)
-6. [Variable Consideration & Claims](#variable-consideration--claims)
+6. [Variable Consideration & The Constraint](#variable-consideration--the-constraint)
 7. [Loss Contracts](#loss-contracts)
 8. [Contract Costs (ASC 340-40)](#contract-costs-asc-340-40)
 9. [Combining & Segmenting Contracts](#combining--segmenting-contracts)
@@ -26,7 +26,7 @@
 Most businesses recognize revenue at a **point in time** (when goods are delivered or services completed). Construction companies are different:
 
 - Projects span **multiple accounting periods** (often years)
-- Revenue must be recognized **over time** as work progresses
+- Revenue is usually recognized **over time** as work progresses (when an ASC 606 over-time criterion is met)
 - Requires **estimation** of costs to complete
 - Financial statements depend heavily on **management judgment**
 
@@ -35,10 +35,10 @@ Most businesses recognize revenue at a **point in time** (when goods are deliver
 **Example:** A contractor signs a $10 million contract in Year 1, completes work in Years 1-3, but doesn't get final payment until Year 4.
 
 **Without over-time recognition:**
-- Year 1: $0 revenue, but incurring costs (huge loss)
-- Year 2: $0 revenue, but incurring costs (huge loss)
-- Year 3: $10 million revenue (massive profit)
-- Year 4: $0 revenue
+- Year 1: $0 revenue; costs sit on the balance sheet as inventory
+- Year 2: $0 revenue; costs keep accumulating
+- Year 3: $10 million revenue and all of the profit at once
+- Year 4: $0 revenue (cash collection only)
 
 This **doesn't reflect economic reality**. The contractor is creating value throughout the project.
 
@@ -100,7 +100,7 @@ A good or service is distinct if BOTH:
 
 #### Step 3: Determine the Transaction Price
 
-**Transaction Price = The amount the contractor expects to receive**
+**Transaction Price = The amount of consideration the contractor expects to be entitled to** (credit risk is handled separately, through the collectibility test and ASC 326)
 
 **Components in Construction:**
 
@@ -148,14 +148,14 @@ Revenue is recognized over time if ANY of these criteria are met:
 |-----------|----------------------------|
 | Customer simultaneously receives and consumes benefits | Rarely applies to construction |
 | Contractor's performance creates or enhances an asset the customer controls | **MOST COMMON** - Building on customer's land |
-| Contractor's performance doesn't create an asset with alternative use AND contractor has right to payment for performance to date | Custom construction with termination for convenience clauses |
+| Contractor's performance doesn't create an asset with alternative use AND contractor has right to payment for performance to date | Custom construction where, if the customer terminates for convenience, the contractor is entitled to cost plus a reasonable profit for work done |
 
 **Point in Time Recognition (Rare in Construction):**
 
 Used when:
 - Building spec homes (not contracted with buyer)
 - Prefabricated structures before delivery
-- Custom manufacturing before delivery and transfer of control
+- Standard (non-custom) products made for stock before delivery (custom items may still qualify for over-time recognition under the third criterion above)
 
 ---
 
@@ -241,7 +241,7 @@ Current Period Revenue = Revenue to Recognize - Revenue Previously Recognized
 - Project-specific permits
 
 **Exclude:**
-- Uninstalled materials (unless specifically fabricated)
+- Significant uninstalled materials that meet the four conditions below, and materials still in the contractor's own inventory
 - General & Administrative expenses
 - Selling expenses
 - Abnormal waste/spoilage
@@ -255,20 +255,43 @@ Current Period Revenue = Revenue to Recognize - Revenue Previously Recognized
 
 **WRONG Approach:** Include $500,000 in costs incurred → artificially inflates percent complete
 
-**CORRECT Approach - ASC 606-10-55-21:**
+**CORRECT Approach - first ask who controls the equipment:**
 
-For materials that are significant and purchased in advance:
-- Recognize revenue **equal to cost** (zero profit margin)
-- Don't include in percent complete calculation
-- Recognize remaining profit when installed
+**Case A - The customer does NOT control it yet** (it is in the contractor's own warehouse, not yet delivered, or could be used on another job). This is the usual answer for the scenario above. It is **inventory**: no revenue, no cost of revenue, and nothing in percent complete.
 
-**Journal Entry at Material Purchase:**
 ```
-Dr. Revenue (at cost)                    500,000
-    Cr. Cost of Revenue                           500,000
+Dr. Inventory                            500,000
+    Cr. Accounts Payable                          500,000
 ```
 
-This keeps gross profit at zero for uninstalled materials.
+**Case B - The customer controls it before installation** (for example, delivered to the site with title passed). ASC 606-10-55-21(b) says the best depiction may be revenue **equal to cost** (zero margin) when all four conditions are met at contract inception:
+1. The item is not distinct
+2. The customer is expected to obtain control significantly before the related installation services
+3. The cost is significant relative to total expected contract costs
+4. The contractor buys it from a third party and is not significantly involved in designing and manufacturing it
+
+```
+Dr. Cost of Revenue                      500,000
+    Cr. Accounts Payable (or Inventory)           500,000
+
+Dr. Contract Asset                       500,000
+    Cr. Contract Revenue                          500,000
+```
+
+This keeps gross profit at zero on the uninstalled equipment. Take the cost out of **all three** parts of the calculation: costs to date, total estimated costs, **and** the contract price. Then add the cost back as revenue. The profit is earned through progress on the rest of the job, not in a lump when the equipment is installed.
+
+**Worked numbers (pattern of the Codification's elevator example, 606-10-55-187 to 55-192):** Contract price $5,000,000; expected cost $4,000,000, including $1,500,000 of elevators the customer controls but which are not installed; other costs incurred $500,000.
+
+| Step | Calculation | Amount |
+|------|-------------|--------|
+| % complete | $500,000 / ($4,000,000 - $1,500,000) | 20% |
+| Revenue | 20% × ($5,000,000 - $1,500,000) + $1,500,000 | $2,200,000 |
+| Cost of revenue | $500,000 + $1,500,000 | $2,000,000 |
+| Gross profit | $2,200,000 - $2,000,000 | $200,000 |
+
+If the four conditions are not met (for example, the item is a small share of cost, or the contractor fabricates it), this adjustment does not apply and the cost generally stays in the normal cost-to-cost calculation once control has passed.
+
+Source: [FASB ASU 2014-09, Section A](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf).
 
 ---
 
@@ -308,7 +331,7 @@ Year 1: 60,000 sq ft completed
 | Type | Description | Accounting |
 |------|-------------|------------|
 | **Approved Change Order** | Formally approved by customer | Add to transaction price |
-| **Unapproved Change Order** | Submitted but not yet approved | Variable consideration |
+| **Unapproved Change Order** | Submitted but not yet approved | Confirm the right to payment is enforceable, then variable consideration |
 | **Claims** | Disputes, extras due to customer issues | Variable consideration |
 | **Contract Options** | Future work at customer's option | Usually separate contract |
 
@@ -318,7 +341,7 @@ Year 1: 60,000 sq ft completed
 
 Treat as either:
 1. **Separate contract** (if distinct and at standalone selling price)
-2. **Modification of existing contract** (most common in construction)
+2. **Modification of existing contract** (most common in construction): update price and total estimated cost, then record a cumulative catch-up adjustment in the current period
 
 **Example - Approved Change Order:**
 
@@ -332,9 +355,9 @@ The change order costs are added to total estimated costs, and the new contract 
 
 **Unapproved Change Orders:**
 
-Use **variable consideration** guidance:
+First decide whether the scope change is enforceable (approved in writing, orally, or by customary practice). If the scope is approved but the price is not, estimate the price change. Use **variable consideration** guidance:
 1. Estimate the amount expected to be received
-2. Apply the constraint (only include if "highly probable" no significant reversal)
+2. Apply the constraint (include only the amount for which it is **probable** that no significant revenue reversal will occur)
 3. Update estimate each period
 
 **Example - Unapproved Change Order:**
@@ -344,10 +367,10 @@ Contractor believes they're owed $100,000 for extra work due to design changes. 
 **Analysis:**
 - Similar change orders historically approved: 80% of time
 - Management estimates likely recovery: $80,000
-- Constraint: Is it highly probable no significant reversal?
+- Constraint: Is it probable that there will be no significant revenue reversal?
 
 If YES → Include $80,000 in transaction price
-If NO → Include $0 and disclose
+If NO → Include only the smaller amount, if any, that does pass the test (which may be $0), and disclose
 
 ---
 
@@ -360,19 +383,23 @@ If NO → Include $0 and disclose
 - Third-party interference
 - Acceleration requests
 
-**Recognition Requirements (more stringent than regular variable consideration):**
+**Recognition Requirements (same model as other variable consideration, but claims are harder to support):**
 
 To include a claim in the transaction price:
-1. Reasonable basis for the claim
-2. Amount can be estimated reliably
-3. Evidence supports the claim
-4. It's highly probable collection will occur
+1. The contract or law gives an enforceable basis for the claim (often supported by a legal opinion)
+2. The amount is estimated using expected value or most likely amount
+3. Objective, verifiable evidence supports the claim and the costs behind it
+4. It is probable that including the amount will not lead to a significant reversal of revenue
+
+The constraint is about **reversal of revenue**, not about whether the customer can pay. The older ASC 605-35 claim criteria were superseded by ASC 606.
 
 **Journal Entry When Claim is Recognized:**
 ```
-Dr. Accounts Receivable - Claims              XX
+Dr. Contract Asset - Claims (unbilled)        XX
     Cr. Contract Revenue                           XX
 ```
+
+Use a receivable only once the right to payment is unconditional (for example, a signed settlement).
 
 ---
 
@@ -409,7 +436,9 @@ Based on experience:
 
 ### The Constraint
 
-**Rule:** Include variable consideration ONLY to the extent it's "highly probable" that a significant reversal won't occur.
+**Rule (ASC 606-10-32-11):** Include variable consideration ONLY to the extent it is **probable** that a significant reversal of cumulative revenue won't occur.
+
+**Wording note:** US GAAP says "probable," meaning likely to occur. "Highly probable" is the IFRS 15 wording. The Codification sets no percentage; any percentage cut-off is a company policy.
 
 **Factors increasing uncertainty:**
 - Amount highly susceptible to external factors
@@ -433,7 +462,7 @@ Based on experience:
 
 ### When Total Estimated Costs > Contract Price
 
-**Requirement:** Recognize the ENTIRE loss immediately, even if project just started.
+**Requirement (ASC 605-35-25-45 to 25-47, which still applies alongside ASC 606):** Recognize the ENTIRE expected loss as soon as it becomes evident, even if the project just started. When you test for a loss, estimate the contract price under ASC 606 but leave out the variable-consideration constraint.
 
 **Example - Loss Contract:**
 
@@ -443,9 +472,11 @@ Based on experience:
 | Total Estimated Costs | $900,000 | $1,100,000 |
 | Expected Profit/(Loss) | $100,000 | ($100,000) |
 
-At the point the loss is identified:
+**Provision = total expected loss × (1 - % complete)**
 
-**Journal Entry:**
+The part of the loss that matches work already done reaches the income statement through normal revenue and cost entries. The provision covers only the rest, so the two together equal the full loss.
+
+**Journal Entry if the loss is identified before work starts (0% complete):**
 ```
 Dr. Loss on Construction Contracts           100,000
     Cr. Estimated Loss on Uncompleted Contracts       100,000
@@ -459,17 +490,27 @@ The credit creates a **liability** for the expected loss.
 
 After recognizing the loss:
 1. Continue recognizing revenue based on percent complete
-2. Cost of revenue = Revenue recognized (zero gross profit going forward)
-3. The initial loss provision absorbs the excess costs
+2. Record actual costs, and release (reverse) part of the provision each period
+3. Gross profit going forward is zero as long as the estimates hold
+4. Re-estimate the loss every period and adjust the provision
 
 **Example Continuation:**
 
 Project at 50% complete when loss identified.
 - Revenue earned to date: $500,000
-- Costs incurred to date: $550,000 (actual)
-- Loss recognized: $100,000
+- Costs incurred to date: $550,000 (50% of $1,100,000)
+- Loss already recognized through revenue and cost: $50,000
+- Provision still needed: $100,000 × (1 - 50%) = **$50,000**
+- Total loss recognized: $50,000 + $50,000 = $100,000
 
-Going forward, revenue and costs will offset (the $100,000 loss provision covers the gap).
+```
+Dr. Cost of Revenue - Provision for Loss      50,000
+    Cr. Estimated Loss on Uncompleted Contracts        50,000
+```
+
+Recording a $100,000 provision here would double count: the income statement would show a $150,000 loss on a contract expected to lose $100,000.
+
+For the rest of the job, revenue is $500,000, costs are $550,000, and the $50,000 provision is released against cost, so gross profit is zero.
 
 ---
 
@@ -484,9 +525,9 @@ Going forward, revenue and costs will offset (the $100,000 loss provision covers
 | Sales commissions (if paid only when contract won) | Capitalize if > 1 year benefit |
 | Bid costs (design, estimating for bid) | Expense as incurred |
 | General selling/marketing | Expense as incurred |
-| Legal fees for contract | Typically expense |
+| Legal fees to negotiate or draft the contract | Typically expense (they would be incurred even if the job were lost) |
 
-**Practical Expedient:** If amortization period < 1 year, may expense immediately.
+**Practical Expedient (ASC 340-40-25-4):** If the amortization period would be **one year or less**, may expense immediately. It covers costs to *obtain* a contract only, not costs to fulfill one.
 
 ---
 
@@ -494,17 +535,19 @@ Going forward, revenue and costs will offset (the $100,000 loss provision covers
 
 **Capitalize if ALL of these are met:**
 1. Costs relate directly to a specific contract
-2. Costs generate or enhance resources used to satisfy performance obligations
+2. Costs generate or enhance resources that will be used to satisfy performance obligations **in the future**
 3. Costs are expected to be recovered
+
+Ordinary labor, material, and subcontract costs of work already performed do **not** qualify. They are cost of revenue as incurred.
 
 **Examples in Construction:**
 
 | Cost | Treatment |
 |------|-----------|
-| Mobilization costs | Capitalize, amortize over project |
+| Mobilization costs | Capitalize if all three criteria are met, then amortize over project |
 | Pre-construction engineering | Capitalize if specific to contract |
-| Site setup costs | Capitalize, amortize over project |
-| Training for specific project | Capitalize |
+| Site setup costs | Capitalize if all three criteria are met, then amortize over project |
+| Training for specific project | Generally expense as incurred |
 | General training | Expense |
 
 ---
@@ -513,7 +556,7 @@ Going forward, revenue and costs will offset (the $100,000 loss provision covers
 
 ### Combining Contracts
 
-**Combine multiple contracts if:**
+**Combine contracts entered into at or near the same time with the same customer (or its related parties) if ONE OR MORE of these is true:**
 - Negotiated as a package with single commercial objective
 - Amount paid in one contract depends on another
 - Goods/services are a single performance obligation
@@ -591,8 +634,9 @@ Dr. Cost of Revenue (by job)                  XXX
 **2. Billings:**
 ```
 Dr. Accounts Receivable                       XXX
-    Cr. Billings (per job - not revenue yet)       XXX
+    Cr. Revenue - Billings (by job)                XXX
 ```
+Billings are posted to revenue during the period, then corrected to earned revenue in step 3.
 
 **3. Revenue Recognition (via WIP adjustment):**
 ```
@@ -604,16 +648,16 @@ OR
 
 Dr. Revenue                                   XXX
     Cr. Billings in Excess of Costs                XXX
-    (If overbilled - recording revenue earned)
+    (If overbilled - removes billings not yet earned)
 ```
 
-The WIP schedule then calculates the proper over/under billing positions.
+The WIP schedule calculates the over/under billing position for each job. Reverse the prior period's adjustment first (or record only the change), so it is not counted twice.
 
 ---
 
 ## Summary: Key Takeaways
 
-1. **Construction revenue is recognized OVER TIME** because the customer controls the asset during construction
+1. **Construction revenue is usually recognized OVER TIME** because the customer typically controls the asset during construction
 
 2. **The Input Method (Cost-to-Cost)** is most common:
    - Percent Complete = Costs to Date / Total Estimated Costs
@@ -622,7 +666,7 @@ The WIP schedule then calculates the proper over/under billing positions.
 
 4. **Variable consideration** (change orders, claims) requires careful evaluation against the constraint
 
-5. **Loss contracts** require immediate full recognition of the loss
+5. **Loss contracts** require immediate full recognition of the loss; the provision is the part not already recognized through percent complete
 
 6. **The WIP schedule** is the key document that drives revenue recognition
 

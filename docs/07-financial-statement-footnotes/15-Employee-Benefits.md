@@ -57,7 +57,7 @@ Safe Harbor contributions were $[AMOUNT] and $[AMOUNT] for the years ended [DATE
 
 **SIMPLE IRA Plan**
 
-The Company sponsors a SIMPLE IRA plan for eligible employees. Employees may contribute up to the maximum amount allowed by law. The Company makes matching contributions equal to [100% of employee contributions up to 3% of compensation | 2% non-elective contribution for all eligible employees].
+The Company sponsors a SIMPLE IRA plan for eligible employees. Employees may contribute up to the maximum amount allowed by law. The Company makes [matching contributions equal to 100% of employee contributions up to 3% of compensation | a non-elective contribution of 2% of compensation for all eligible employees].
 
 Company contributions to the plan were $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
@@ -71,8 +71,20 @@ The Company sponsors an Employee Stock Ownership Plan (ESOP) for eligible employ
 
 Company contributions to the ESOP were $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively. At [DATE], the ESOP held [XX] shares of Company stock with a fair value of approximately $[AMOUNT].
 
+{IF THE COMPANY MUST BUY BACK SHARES:} Participants may require the Company to repurchase distributed shares at fair value. At [DATE], the fair value of allocated shares subject to this repurchase obligation was $[AMOUNT].
+
 {IF LEVERAGED ESOP:}
-The ESOP has an outstanding loan of $[AMOUNT], which is guaranteed by the Company. The loan is being repaid from Company contributions and dividends on unallocated shares. As shares are released from the suspense account, they are allocated to participant accounts based on relative compensation.
+The ESOP has an outstanding loan of $[AMOUNT], which is [owed to an outside lender and guaranteed by the Company | owed to the Company]. The loan is being repaid from Company contributions and dividends on unallocated shares. As shares are released from the suspense account, they are allocated to participant accounts based on relative compensation. The Company recognizes compensation cost equal to the average fair value of the shares committed to be released during the period.
+
+|  | [DATE] | [PRIOR YEAR DATE] |
+|--|--------|-------------------|
+| Allocated shares | [XX] | [XX] |
+| Committed-to-be-released shares | [XX] | [XX] |
+| Suspense (unearned) shares | [XX] | [XX] |
+| **Total ESOP shares** | **[XX]** | **[XX]** |
+| Fair value of unearned shares | $[AMOUNT] | $[AMOUNT] |
+
+> **Drafting note:** With an outside ("direct" or employer-guaranteed) loan, the Company generally records the ESOP's debt on its own balance sheet, with a matching reduction of equity for unearned ESOP shares. Omitting that debt overstates net worth to lenders and sureties. If the outside lender lends to the Company, which re-lends to the ESOP, the Company's outside loan is recorded and the inside loan is not. See ASC 718-40.
 
 ---
 
@@ -104,6 +116,8 @@ The underfunded status of the plan is recognized as a liability in the balance s
 | Amortization of prior service cost | [AMOUNT] | [AMOUNT] |
 | Amortization of net actuarial loss | [AMOUNT] | [AMOUNT] |
 | **Net periodic pension cost** | **$[AMOUNT]** | **$[AMOUNT]** |
+
+Service cost is included in the same line items as other compensation cost for the employees involved. The other components are presented outside income from operations in [LINE ITEM].
 
 *Accumulated Other Comprehensive Income*
 
@@ -225,22 +239,26 @@ The Company contributes to multiemployer defined benefit pension plans under col
 
 Information about the Company's participation in significant multiemployer pension plans:
 
-| Plan Name | EIN/Plan Number | PPA Zone Status | FIP/RP Status | Company Contributions | Surcharge Imposed | Expiration of CBA |
-|-----------|-----------------|-----------------|---------------|----------------------|-------------------|-------------------|
-| | | [YEAR] | [PRIOR YEAR] | Pending/Implemented | [YEAR] / [PRIOR YEAR] | | |
+| Plan Name | EIN/Plan Number | Zone Status [YEAR] | Zone Status [PRIOR YEAR] | FIP/RP Pending or Implemented | Contributions [YEAR] / [PRIOR YEAR] | Surcharge Imposed | Expiration of CBA |
+|-----------|-----------------|--------------------|--------------------------|-------------------------------|-------------------------------------|-------------------|-------------------|
 | [PLAN 1] | [XX-XXXXXXX/XXX] | [Green/Yellow/Red] | [Green/Yellow/Red] | [Yes/No] | $[AMOUNT] / $[AMOUNT] | [Yes/No] | [DATE] |
 | [PLAN 2] | [XX-XXXXXXX/XXX] | [Green/Yellow/Red] | [Green/Yellow/Red] | [Yes/No] | $[AMOUNT] / $[AMOUNT] | [Yes/No] | [DATE] |
 
 *Zone Status:*
-- Green: Plan is at least 80% funded
-- Yellow: Plan is between 65% and 80% funded (endangered)
-- Red: Plan is less than 65% funded (critical)
+The zone status is based on information the Company received from each plan and, as required by law, certified by the plan's actuary. It is for the plan's year-end at [PLAN YEAR-END DATES].
+- Green: Neither endangered nor critical, generally at least 80% funded
+- Yellow (endangered): Generally less than 80% funded, or a funding deficiency exists or is projected within the next six years
+- Red (critical, including critical and declining): Generally less than 65% funded, or meets other projected funding deficiency or insolvency tests
+
+> **Drafting note:** Funded percentage alone does not set the zone. Report the zone from the plan's certification or annual notice, not from your own percentage test. The tests are in [29 U.S.C. 1085](https://uscode.house.gov/us/usc/119-118/t29/s1085/).
 
 *FIP/RP Status:*
 Indicates whether a Financial Improvement Plan (FIP) or Rehabilitation Plan (RP) is pending or has been implemented.
 
 *Withdrawal Liability*
 The Company's estimated withdrawal liability if it were to withdraw from all multiemployer pension plans is approximately $[AMOUNT]. The Company has no present intention of withdrawing from any of these plans.
+
+> **Drafting note:** Record a withdrawal liability when withdrawal is probable and the amount can be estimated, and disclose it when withdrawal is at least reasonably possible. Construction employers have a special rule: for plans that mainly cover the building and construction industry, a complete withdrawal generally occurs only if the employer's obligation to contribute ends *and* it keeps doing, or within five years resumes, the same kind of work in the jurisdiction without contributing ([29 U.S.C. 1383(b)](https://uscode.house.gov/us/usc/t29/s1383/)). Going non-union, opening a non-union affiliate, or letting an agreement lapse can trigger it. Get counsel's advice before any of these.
 
 ---
 
@@ -251,7 +269,7 @@ The Company's estimated withdrawal liability if it were to withdraw from all mul
 [PLAN NAME] is in critical (red zone) status and has implemented a Rehabilitation Plan. As required by the Rehabilitation Plan:
 
 - Contribution rates have been increased by $[AMOUNT] per hour effective [DATE]
-- Surcharges of [XX]% are being imposed on contributions
+- {IF APPLICABLE:} Surcharges of [XX]% are being imposed on contributions
 - Benefit accruals for certain participants have been reduced
 
 The Company's contributions to this plan were $[AMOUNT] and $[AMOUNT] for [YEAR] and [PRIOR YEAR], respectively, which included surcharges of $[AMOUNT] and $[AMOUNT].
@@ -299,7 +317,7 @@ The Company provides post-retirement health benefits to certain eligible retiree
 
 **Other Post-Employment Benefits**
 
-The Company provides post-retirement health benefits to certain eligible retirees, subject to an annual cap of $[AMOUNT] per retiree. Due to the cap, increases in health care costs above a certain level will not affect the Company's obligation.
+The Company provides post-retirement health benefits to certain eligible retirees, subject to an annual cap of $[AMOUNT] per retiree. Because of the cap, increases in health care costs above that level will not affect the Company's obligation. {The obligation, cost, and assumption disclosures in Template 1 still apply.}
 
 ---
 

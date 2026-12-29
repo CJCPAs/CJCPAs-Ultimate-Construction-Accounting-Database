@@ -1,6 +1,6 @@
 # B. Non-Current Assets
 
-## Complete Guide to Construction Company Fixed Assets and Other Non-Current Assets
+## Guide to Construction Company Fixed Assets and Other Non-Current Assets
 
 ---
 
@@ -86,9 +86,9 @@ Land                                         $250,000
 Land Improvements                              50,000
 ```
 
-Or combined:
+Or combined (use a caption that says so, because only the improvements are depreciated):
 ```
-Land                                         $300,000
+Land and Improvements                        $300,000
 ```
 
 ---
@@ -121,7 +121,9 @@ Structures owned by the company for operations:
 
 ### Depreciation
 
-| Building Type | Useful Life | Method |
+The lives below are **federal tax recovery periods**. For GAAP, depreciate over your own estimate of useful life. Many small companies use the tax life for buildings when the difference is not material.
+
+| Building Type | Tax Recovery Period | Tax Method |
 |--------------|-------------|--------|
 | Commercial Building | 39 years | Straight-line |
 | Residential Rental | 27.5 years | Straight-line |
@@ -208,10 +210,10 @@ Heavy equipment and machinery used in construction operations:
 
 | Method | Best For | Tax Treatment |
 |--------|----------|---------------|
-| Straight-Line | Book purposes, simple | Allowed |
-| MACRS | Tax purposes | Required for tax |
-| Units of Production | High-use equipment | Allowed |
-| Declining Balance | Accelerated depreciation | Allowed |
+| Straight-Line | Book purposes, simple | Available by election within MACRS |
+| MACRS | Tax purposes | The general rule for tax; often not acceptable for GAAP if the lives are not realistic |
+| Units of Production | High-use equipment | Book method; for tax only if you elect out of MACRS |
+| Declining Balance | Accelerated depreciation | Built into MACRS |
 
 **Typical Useful Lives (Book):**
 | Equipment Type | Useful Life |
@@ -223,8 +225,10 @@ Heavy equipment and machinery used in construction operations:
 **MACRS Lives (Tax):**
 | Equipment | MACRS Class |
 |-----------|-------------|
-| Most construction equipment | 5 years |
-| Some heavy equipment | 7 years |
+| Most equipment used in construction | 5 years |
+| Property with no assigned class life | 7 years |
+
+**Tax write-offs (2026):** Property acquired after January 19, 2025 generally qualifies for **100% bonus depreciation** ([IRS Notice 2026-11](https://www.irs.gov/pub/irs-drop/n-26-11.pdf)). The Section 179 limit for 2026 is **$2,560,000**, reduced once purchases pass $4,090,000 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)). These are tax rules only. Do not write equipment off this way for GAAP books, and record deferred taxes on the difference if you are a C corporation.
 
 ---
 
@@ -248,7 +252,7 @@ And so on...
 ### Equipment Accounting Decision: Own vs. Charge to Jobs
 
 **Option 1: Department Overhead**
-All equipment costs stay in G&A/overhead, allocated to jobs through indirect cost allocation.
+Equipment costs collect in an overhead pool and are allocated to jobs. Job equipment cost is a **contract cost**, so it should end up in cost of revenue, not stay in G&A.
 
 **Option 2: Direct Job Charging**
 Equipment usage charged directly to jobs:
@@ -259,6 +263,8 @@ Dr. Cost of Revenue - Equipment (Job 101)    5,000
 
 **Option 3: Equipment Division**
 Separate profit center "rents" equipment to jobs at market rates.
+
+**For Options 2 and 3:** internal equipment revenue is not revenue for GAAP. Report it as a reduction of equipment cost, and remove any internal profit so jobs carry actual cost. Internal markup left in job cost distorts percent complete.
 
 ---
 
@@ -292,11 +298,10 @@ Dr. Repairs & Maintenance Expense         2,500
 ```
 Dr. Cash                                 75,000
 Dr. Accumulated Depreciation            180,000
+Dr. Loss on Sale of Equipment            45,000
     Cr. Construction Equipment                  300,000
-    Cr. Gain on Sale of Equipment              (45,000)
-                                   OR
-Dr. Loss on Sale of Equipment            XX,XXX
 ```
+Book value is $300,000 - $180,000 = $120,000, so selling for $75,000 is a $45,000 loss. If the price were above book value, the difference would be a credit to Gain on Sale of Equipment.
 
 ---
 
@@ -349,6 +354,7 @@ Dr. Accumulated Depreciation - Old       52,000
     Cr. Vehicles (old)                           65,000
     Cr. Cash (boot paid)                         62,000
 ```
+This works because the trade-in allowance ($75,000 - $62,000 = $13,000) equals the old vehicle's book value ($65,000 - $52,000 = $13,000). When they differ, a gain or loss is normally recorded, because exchanges with commercial substance are measured at fair value (ASC 845).
 
 ---
 
@@ -422,6 +428,8 @@ Improvements to leased property:
 - Lease Term: 5 years with 5-year renewal option
 - Amortization Period: 10 years (if renewal reasonably certain) or 5 years (if not)
 
+**Exception - you lease from an entity under common control** (for example, the owner's LLC owns the yard). Under [ASU 2023-01](https://www.grantthornton.com/insights/articles/audit/2023/snapshot/april/new-leasing-guidance-for-entities-under-common-control), effective for years beginning after December 15, 2023, amortize the improvements over their useful life to the common control group for as long as you control use of the property. When that control ends, the remaining balance goes through equity as a transfer. The period is capped if the related lessor itself leases from an unrelated party.
+
 ---
 
 ### Journal Entries
@@ -482,7 +490,8 @@ Property and Equipment:
 ### Journal Entry (Monthly/Annual)
 
 ```
-Dr. Depreciation Expense - G&A          XX,XXX
+Dr. Cost of Revenue - Depreciation      XX,XXX    (job equipment and trucks)
+Dr. Depreciation Expense - G&A           X,XXX    (office and buildings)
     Cr. Accumulated Depreciation - Buildings     X,XXX
     Cr. Accumulated Depreciation - Equipment    XX,XXX
     Cr. Accumulated Depreciation - Vehicles      X,XXX
@@ -500,6 +509,7 @@ Dr. Depreciation Expense - G&A          XX,XXX
 | **Cash Value Life Insurance (CVLI)** | Cash surrender value of company-owned policies |
 | **Security Deposits** | Deposits due back > 1 year |
 | **Long-term Retention Receivable** | Retention expected > 1 year |
+| **Operating Lease Right-of-Use Assets** | Leased yards, offices, and equipment with terms over 12 months (ASC 842) |
 | **Goodwill** | From business acquisitions |
 | **Other Intangibles** | Customer lists, non-compete agreements |
 | **Long-term Investments** | Investments in other companies |
@@ -526,9 +536,11 @@ Dr. Cash Value Life Insurance            12,000
 
 ### Goodwill
 
-**Arises from acquisitions** when purchase price exceeds fair value of identifiable assets.
+**Arises from acquisitions** when purchase price exceeds fair value of identifiable net assets.
 
-**No longer amortized** - must be tested annually for impairment.
+**Default rule:** not amortized; test for impairment at least annually.
+
+**Private company alternative (ASU 2014-02):** a private company may elect to amortize goodwill straight-line over 10 years or less and test it only when a triggering event occurs. Many private contractors use it. Consider lenders, sureties, and any plan to sell or go public before electing.
 
 **Journal Entry - Impairment:**
 ```

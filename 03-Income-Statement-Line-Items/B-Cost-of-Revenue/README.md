@@ -1,6 +1,6 @@
 # B. Cost of Revenue
 
-## Complete Guide to Construction Company Direct Costs
+## Guide to Construction Company Direct Costs
 
 ---
 
@@ -42,6 +42,8 @@ Also called:
 | Equipment on jobs | Professional fees |
 | Job-specific insurance | General insurance |
 | Job trailers | Corporate overhead |
+
+**There is a middle group: indirect contract costs.** Costs that support several jobs but are not corporate overhead, such as a shared superintendent, the equipment shop, workers' compensation, and liability insurance priced on field payroll, are contract costs. Allocate them to jobs on a consistent basis and report them in **cost of revenue**, not G&A.
 
 ---
 
@@ -93,6 +95,8 @@ Wages and related costs for workers directly performing construction work.
 | **Burden Rate** | | **42.2%** |
 
 **Burdened Rate:** $25 × 1.422 = $35.55/hour
+
+Rates are illustrative. FUTA is higher in states with a federal credit reduction: for 2026 California employers pay a net 2.1%, or $147 per employee ([IRS Schedule A, Form 940](https://www.irs.gov/pub/irs-pdf/f940sa.pdf)).
 
 ---
 
@@ -246,15 +250,19 @@ Dr. Accounts Payable                         5,000
 
 **Problem:** Including in costs incurred inflates percentage complete.
 
-**Solutions:**
+**The answer depends on who controls the equipment:**
 
-1. **Exclude from % Complete Calculation:**
-   - Keep in inventory
-   - Transfer to job cost when installed
+1. **Customer does not control it yet** (in your own warehouse, as in this scenario):
+   - Keep in inventory; no revenue and no job cost
+   - Transfer to job cost when control passes (usually delivery or installation)
 
-2. **ASC 606 Treatment:**
+2. **Customer controls it before installation**, and all four conditions in ASC 606-10-55-21(b) are met:
    - Recognize revenue equal to cost (zero margin)
-   - Adjust when installed
+   - Remove the item from costs to date, total estimated costs, and the contract price when computing progress on the rest of the job
+
+3. **Customer controls it, but the four conditions are not met:** treat it as a normal job cost.
+
+See [The Uninstalled Materials Problem](../../01-Construction-GAAP-Fundamentals/README.md#the-uninstalled-materials-problem) for the conditions and worked numbers.
 
 ---
 
@@ -329,7 +337,7 @@ GC Pays Subcontractor (less retention)
 ### Retention
 
 **Standard Terms:**
-- 5-10% withheld until completion
+- 5-10% withheld until completion (state law may cap the rate and set release and payment deadlines; check your statute)
 - Released upon substantial completion
 - May require lien waivers
 
@@ -417,7 +425,7 @@ Costs for equipment used on construction projects.
 |----------|-------------|
 | **Owned Equipment** | Depreciation, maintenance, fuel |
 | **Rented Equipment** | External rental charges |
-| **Leased Equipment** | Lease payments |
+| **Leased Equipment** | Lease cost (leases over 12 months also go on the balance sheet under ASC 842) |
 | **Small Tools** | Hand tools, power tools |
 
 ---
@@ -462,6 +470,7 @@ Dr. Cost of Revenue - Equipment (Job 101)    5,000
 Dr. Cost of Revenue - Equipment (Job 101)    2,250
     Cr. Equipment Revenue (Internal)              2,250
 ```
+Internal equipment revenue is a cost-recovery account, not GAAP revenue. Net it against equipment costs, and remove any internal profit, before issuing financial statements.
 
 **Record Fuel for Equipment:**
 ```
@@ -654,7 +663,7 @@ COST OF REVENUE:
 | Category | Key Considerations |
 |----------|-------------------|
 | Labor | Include burden; proper job allocation |
-| Materials | Exclude uninstalled from % complete |
+| Materials | Test significant uninstalled materials: inventory, zero-margin, or normal job cost |
 | Subcontractors | Track retention both ways |
 | Equipment | Choose consistent costing method |
 | Other Direct | Don't mix with G&A costs |

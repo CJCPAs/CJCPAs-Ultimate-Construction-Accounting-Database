@@ -22,19 +22,20 @@ Costs that can be directly traced to a specific job.
 ```
 Annual Burden Costs:
 - FICA (7.65%)                    $ 5,814
-- FUTA (0.6%)                     $   456
-- SUTA (varies, assume 3%)        $ 2,280
+- FUTA (0.6% of first $7,000)     $    42
+- SUTA (assume 3% of first $9,000) $   270
 - Workers' Comp (varies, 10%)     $ 7,600
 - Health Insurance                $ 8,400
 - Retirement/401(k)               $ 2,280
 - Other Benefits                  $ 1,520
-Total Burden                      $28,350
+Total Burden                      $25,926
 
 Base Annual Wages                 $76,000
-Burden Rate: $28,350 / $76,000 = 37.3%
+Burden Rate: $25,926 / $76,000 = 34.1%
 
-Fully Burdened Rate: $36.54/hr × 1.373 = $50.17/hr
+Fully Burdened Rate: $36.54/hr × 1.341 = $49.00/hr
 ```
+FUTA and state unemployment tax stop at a wage cap, so do not apply their rates to full annual wages. State wage caps and rates vary. Social Security (6.2% of the 7.65%) also stops at $184,500 of wages for 2026.
 
 #### Materials
 | Type | Description | Tracking |
@@ -83,7 +84,7 @@ Company-wide costs not specific to jobs.
 | Office Rent | Main office facilities |
 | Professional Fees | Accounting, legal |
 | Office Supplies | General office operations |
-| Insurance | General liability, E&O |
+| Insurance | Property, E&O, office coverage (liability and workers' comp premiums based on field payroll are job costs) |
 | Marketing | Advertising, proposals |
 
 ## Cost Code Structure
@@ -107,10 +108,12 @@ Example:
 
 ### CSI MasterFormat Divisions
 
+Selected divisions. Current MasterFormat uses six-digit numbers (for example, 03 10 00); the five-digit codes above are a common in-house shorthand.
+
 | Division | Description | Common Subcategories |
 |----------|-------------|---------------------|
 | 01 | General Requirements | Supervision, temporary facilities |
-| 02 | Existing Conditions | Demolition, site clearing |
+| 02 | Existing Conditions | Site assessment, demolition |
 | 03 | Concrete | Formwork, reinforcement, placing |
 | 04 | Masonry | Block, brick, stone |
 | 05 | Metals | Structural steel, misc metals |
@@ -123,6 +126,9 @@ Example:
 | 22 | Plumbing | Piping, fixtures |
 | 23 | HVAC | Heating, cooling, ventilation |
 | 26 | Electrical | Power, lighting |
+| 31 | Earthwork | Site clearing, excavation, grading |
+| 32 | Exterior Improvements | Paving, landscaping |
+| 33 | Utilities | Water, sewer, storm drainage |
 
 ### Cost Type Codes
 
@@ -189,8 +195,8 @@ Dr. Work in Process - Equipment (by job)          XXX
 ### Job Cost Detail Report
 
 ```
-JOB: 2024-001 ABC Office Building
-PERIOD ENDING: March 31, 2024
+JOB: 2026-001 ABC Office Building
+PERIOD ENDING: December 31, 2026
 
 Cost Code        Description        Budget      Actual    Variance    % Used
 ─────────────────────────────────────────────────────────────────────────────
@@ -208,11 +214,11 @@ TOTALS                           $4,500,000 $4,125,000  $375,000     91.7%
 ### Job Profitability Report
 
 ```
-JOB: 2024-001 ABC Office Building
+JOB: 2026-001 ABC Office Building
 
                                 Original      Current       Variance
 ────────────────────────────────────────────────────────────────────
-Contract Amount               $5,200,000    $5,350,000     $150,000
+Original Contract Amount      $5,200,000    $5,200,000           $0
 Approved Change Orders                 0       150,000      150,000
 ────────────────────────────────────────────────────────────────────
 Total Contract               $5,200,000    $5,350,000     $150,000
@@ -226,8 +232,8 @@ Estimated Costs to Complete              $  475,000
 Total Estimated Costs                    $4,600,000
 ────────────────────────────────────────────────────────────────────
 Percent Complete (Cost Basis)                89.67%
-Revenue Earned to Date                   $4,796,875
-Gross Profit Earned to Date             $  671,875
+Revenue Earned to Date                   $4,797,554
+Gross Profit Earned to Date             $  672,554
 ```
 
 ### Cost Variance Analysis
@@ -240,6 +246,8 @@ Gross Profit Earned to Date             $  671,875
 | Productivity Variance | (Budget Hours - Actual Hours) × Budget Rate | Labor efficiency |
 
 ## Overhead Allocation Methods
+
+For GAAP and for percent complete, allocate only **indirect contract costs** to jobs. Spreading G&A over jobs can help with bidding and management reports, but keep it out of the WIP schedule cost columns.
 
 ### Direct Labor Hours
 ```
@@ -302,6 +310,7 @@ Operating Costs (per hour):
 Total Rate: $85.20/hr (bare)
 With Operator: $85.20 + $55.00 = $140.20/hr
 ```
+This is a management rate. For GAAP job cost, remove the interest component (report it as interest expense) and any internal profit.
 
 ### Equipment Accounting Entries
 
@@ -328,6 +337,7 @@ Less: Equipment Expenses                         (XXX)
 ─────────────────────────────────────────────────────
 Equipment Department Profit/(Loss)               $XXX
 ```
+Internal equipment income is not revenue. Eliminate it, and any unearned internal profit left in job costs, before issuing financial statements.
 
 ## Best Practices
 
