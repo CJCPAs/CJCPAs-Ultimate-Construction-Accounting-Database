@@ -1,5 +1,7 @@
 # Fraud Risk Factors in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The construction industry has inherent characteristics that create fraud opportunities. Understanding these risks is essential for auditors, accountants, and management.
@@ -285,12 +287,15 @@ FRAUD RESPONSE PROTOCOL
 
 ### Auditor Responsibilities
 
+In a GAAS audit, presume a fraud risk in revenue recognition unless you document why it is rebutted, and always address management override of controls. SAS No. 151 strengthens the fraud requirements for periods ending on or after December 15, 2028, with early implementation permitted ([text](https://assets.ctfassets.net/rb9cdnjh59cm/6ezNDY91VxUxCMvhr7x8jl/de4a57b29229e79790a9c0b002bfdbf2/sas-151.pdf)).
+
 If fraud is suspected during engagement:
-1. Discuss with appropriate level of management
+1. Discuss with appropriate level of management, at least one level above those involved (if senior management is involved, go directly to those charged with governance)
 2. Assess implications for financial statements
 3. Consider effect on audit opinion
 4. Communicate to those charged with governance
-5. Consider legal and regulatory reporting obligations
+5. Consider legal and regulatory reporting obligations, with legal counsel (client confidentiality rules still apply)
+6. Consider whether withdrawal is appropriate
 
 ---
 

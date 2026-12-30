@@ -1,6 +1,8 @@
 # Section 06: Financial Statement Audits
 
-## Complete Guide to Auditing Construction Companies
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer-1).*
+
+## Guide to Auditing Construction Companies
 
 ---
 
@@ -8,11 +10,13 @@
 
 | Subsection | Description |
 |------------|-------------|
-| [A. Planning](./A-Planning/) | Engagement planning, risk assessment |
-| [B. Risk Assessment](./B-Risk-Assessment/) | Identifying and assessing risks |
-| [C. Balance Sheet Audit](./C-Balance-Sheet-Audit/) | Procedures for every balance sheet account |
-| [D. Income Statement Audit](./D-Income-Statement-Audit/) | Revenue and expense testing |
-| [E. Sampling and Testing](./E-Sampling-Testing/) | Sample selection and testing approaches |
+| [A. Planning](../docs/03-financial-statement-audits/01-audit-planning.md) | Engagement planning, materiality, timeline, client request list |
+| [B. Risk Assessment](./B-Risk-Assessment/README.md) | Risks by assertion, with a sensitivity test of cost estimates |
+| [C. Balance Sheet Audit](./C-Balance-Sheet-Audit/README.md) | Procedures by balance sheet account |
+| [D. Income Statement Audit](./D-Income-Statement-Audit/README.md) | Tying the WIP to the income statement; payroll, overhead, and interest tests |
+| [E. Sampling and Testing](./E-Sampling-Testing/README.md) | Sample sizes and evaluating results, with worked numbers |
+
+The chapters in [docs/03](../docs/03-financial-statement-audits/01-audit-planning.md) cover the same audit in order, from [internal controls](../docs/03-financial-statement-audits/02-internal-controls.md) to the [audit report](../docs/03-financial-statement-audits/08-audit-report.md).
 
 ---
 
@@ -32,6 +36,8 @@
 ---
 
 ### Key Audit Areas - Risk Assessment
+
+Typical starting points only. Under SAS 145, inherent risk is assessed on a spectrum for each relevant assertion, and revenue carries a presumed fraud risk (AU-C 240).
 
 | Area | Risk Level | Primary Assertions |
 |------|------------|-------------------|
@@ -95,7 +101,8 @@
 ├── Overall Evaluation
 ├── Form Opinion
 ├── Draft Report
-└── Communication with Governance
+└── Communication with Governance (significant deficiencies and
+    material weaknesses must be communicated in writing)
 ```
 
 ---
@@ -141,12 +148,12 @@
 
 ### Setting Materiality
 
-**Common Bases:**
+**Common Bases** (practice conventions, not percentages set by the auditing standards):
 | Base | Typical % | Best For |
 |------|-----------|----------|
-| Revenues | 0.5% - 1% | Growing contractors |
-| Total Assets | 1% - 2% | Asset-heavy contractors |
-| Net Income | 5% - 10% | Profitable contractors |
+| Revenues | 0.5% - 2% | Growing contractors |
+| Total Assets | 0.5% - 2% | Asset-heavy contractors |
+| Pre-Tax Income | 3% - 10% | Profitable contractors |
 | Equity | 2% - 5% | Established contractors |
 
 **Example:**
@@ -204,7 +211,7 @@
 4. Significant judgment involved
 5. High inherent risk
 
-**See [Section 07 - WIP Audit Comprehensive](../07-WIP-Audit-Comprehensive/) for complete WIP audit procedures.**
+**See [Section 07 - WIP Audit Comprehensive](../07-WIP-Audit-Comprehensive/) for detailed WIP audit procedures.**
 
 ---
 
@@ -212,20 +219,20 @@
 
 | Issue | Typical Adjustment |
 |-------|-------------------|
-| ETC understated | Reduce revenue, increase overbillings |
-| Unrecorded payables | Increase AP and job costs |
+| ETC understated | Reduce revenue; reduce underbillings or increase overbillings |
+| Unrecorded payables | Increase AP and job costs, then recompute % complete and revenue |
 | Revenue cutoff | Adjust billings and revenue |
 | Cost cutoff | Adjust job costs |
-| Allowance for bad debts | Increase allowance |
-| Loss contracts | Record loss provision |
+| Allowance for credit losses | Increase allowance |
+| Loss contracts | Record provision = total loss × (1 - % complete) |
 | Related party | Proper classification/disclosure |
 
 ---
 
 ## Click into each section for detailed procedures:
 
-1. **[A. Planning](./A-Planning/)** - Engagement setup and strategy
-2. **[B. Risk Assessment](./B-Risk-Assessment/)** - Identifying risks
-3. **[C. Balance Sheet Audit](./C-Balance-Sheet-Audit/)** - Account-by-account procedures
-4. **[D. Income Statement Audit](./D-Income-Statement-Audit/)** - Revenue and expense testing
-5. **[E. Sampling and Testing](./E-Sampling-Testing/)** - Testing approaches
+1. **[A. Planning](../docs/03-financial-statement-audits/01-audit-planning.md)** - Engagement setup and strategy
+2. **[B. Risk Assessment](./B-Risk-Assessment/README.md)** - Identifying risks
+3. **[C. Balance Sheet Audit](./C-Balance-Sheet-Audit/README.md)** - Account-by-account procedures
+4. **[D. Income Statement Audit](./D-Income-Statement-Audit/README.md)** - Revenue and expense testing
+5. **[E. Sampling and Testing](./E-Sampling-Testing/README.md)** - Testing approaches

@@ -1,8 +1,16 @@
 # Joint Ventures and Investments Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Construction companies frequently participate in joint ventures and other investment arrangements to pursue large projects, share risk, or expand capabilities. These disclosures cover equity method investments, joint venture arrangements, and variable interest entities (VIEs).
+
+> **Drafting notes**
+>
+> - **Order of analysis.** Test for a VIE first, then for voting control, then for significant influence. A 50/50 joint venture is not automatically an equity method investment.
+> - **Private company VIE alternative.** A private company may elect not to apply the VIE guidance to qualifying entities under common control ([ASU 2018-17](https://storage.fasb.org/ASU%202018-17.pdf)). It is all-or-nothing, the voting interest model still applies, and extra disclosures are required. It does not cover a joint venture with an unrelated partner.
+> - **New joint ventures.** A joint venture formed on or after January 1, 2025 records contributed net assets at fair value in *its own* statements (ASU 2023-05, ASC 805-60). The investor's carrying amount can therefore differ from its share of the venture's equity.
 
 ---
 
@@ -66,7 +74,7 @@ The Company owns a [XX]% interest in [JOINT VENTURE NAME], a joint venture forme
 
 **Equity Method Investment - Basis Difference**
 
-The Company's investment in [JOINT VENTURE NAME] includes an embedded basis difference of $[AMOUNT] related to [property and equipment | intangible assets | contract values | OTHER] at the time of investment. This basis difference is being amortized over [XX] years and reduces the Company's share of earnings by approximately $[AMOUNT] annually.
+The Company's investment in [JOINT VENTURE NAME] includes an embedded basis difference of $[AMOUNT] related to [property and equipment | intangible assets | contract values | OTHER] at the time of investment. This basis difference is being amortized over [XX] years and [reduces | increases] the Company's share of earnings by approximately $[AMOUNT] annually.
 
 ---
 
@@ -82,7 +90,9 @@ The Company has guaranteed certain obligations of its equity method investees:
 | [JV 2] | Bank debt | [AMOUNT] |
 | [JV 3] | Lease obligations | [AMOUNT] |
 
-At [DATE], the Company has not been required to perform under any of these guarantees.
+At [DATE], the Company has not been required to perform under any of these guarantees. The liability recorded for these guarantees is $[AMOUNT].
+
+> **Drafting note:** An investor normally stops recording losses when an equity method investment reaches zero. It keeps recording them if it has guaranteed the investee's obligations or is otherwise committed to provide support (ASC 323-10-35-19 through 35-22). Joint and several liability on a bonded project is often exactly that commitment, so a loss job in a joint venture can create a liability.
 
 ---
 
@@ -99,11 +109,13 @@ The Company participates in construction joint ventures to pursue large or compl
 - Allocation of management responsibilities among joint venture partners
 - Distribution of profits in accordance with the joint venture agreement
 
-The Company's joint ventures are typically structured as [partnerships | limited liability companies | unincorporated joint ventures] and are accounted for under the [equity method | proportionate consolidation for unincorporated JVs in certain circumstances].
+The Company's joint ventures are typically structured as [partnerships | limited liability companies | unincorporated joint ventures] and are accounted for under the [equity method | proportionate gross method, under which the Company records its share of each asset, liability, revenue, and expense of unincorporated construction joint ventures, as permitted for the construction industry by ASC 810-10-45-14].
 
 ---
 
 ### Template 2: Jointly Controlled Operations
+
+*"Jointly controlled operations" and "joint operation" are IFRS terms with no direct US GAAP equivalent. In US GAAP statements, use this template only for undivided interests in assets with several (not joint) liability, or an arrangement with no separate legal entity, and describe it in those terms.*
 
 **Jointly Controlled Operations**
 
@@ -114,7 +126,7 @@ The Company participates in certain joint venture arrangements where each partic
 - Revenue from sale of its output from the joint operation
 - Expenses incurred directly by the Company
 
-For the year ended [DATE], the Company recognized revenue of $[AMOUNT] and costs of $[AMOUNT] from jointly controlled operations.
+For the year ended [DATE], the Company recognized revenue of $[AMOUNT] and costs of $[AMOUNT] from [these arrangements].
 
 ---
 
@@ -144,9 +156,9 @@ The allocation of joint venture profits and losses may differ from ownership per
 The Company consolidates [VIE NAME], a variable interest entity for which the Company is the primary beneficiary. The Company was determined to be the primary beneficiary because it has:
 
 - The power to direct the activities that most significantly impact the VIE's economic performance
-- The obligation to absorb losses or the right to receive benefits that could be significant to the VIE
+- The obligation to absorb losses or the right to receive benefits that could potentially be significant to the VIE
 
-The VIE was formed to [PURPOSE - e.g., construct a specific project, hold real property]. The assets of the VIE can only be used to settle the obligations of the VIE, and the creditors of the VIE have no recourse to the general credit of the Company beyond the Company's investment.
+The VIE was formed to [PURPOSE - e.g., construct a specific project, hold real property]. {ONLY IF TRUE:} The assets of the VIE can only be used to settle the obligations of the VIE. {ONLY IF TRUE; not if the Company has guaranteed any of its debt or bonds:} The creditors of the VIE have no recourse to the general credit of the Company.
 
 *Condensed Financial Information of VIE*
 
@@ -164,7 +176,7 @@ The VIE was formed to [PURPOSE - e.g., construct a specific project, hold real p
 
 The Company has a variable interest in [VIE NAME], a [purpose]. The Company is not the primary beneficiary as it does not have the power to direct the activities that most significantly impact the entity's economic performance. The Company's involvement is limited to [description of involvement].
 
-The Company's investment in this VIE is accounted for under the equity method and totaled $[AMOUNT] at [DATE]. The Company's maximum exposure to loss is limited to its investment balance [plus guarantees of $[AMOUNT]].
+The Company's investment in this VIE is accounted for under the equity method and totaled $[AMOUNT] at [DATE]. The Company's maximum exposure to loss is [limited to its investment balance | its investment balance plus guarantees of $[AMOUNT] and [OTHER COMMITMENTS] | not quantifiable because the Company is jointly and severally liable for completion of the project].
 
 ---
 
@@ -218,7 +230,7 @@ The joint venture was awarded a contract with an estimated value of $[AMOUNT] to
 During [YEAR], the Company completed its participation in [JOINT VENTURE NAME] following completion of [PROJECT NAME]. The Company received final distributions of $[AMOUNT] and recognized its final share of joint venture income of $[AMOUNT].
 
 {IF APPLICABLE:}
-The Company retained [XX]% of final distributions totaling $[AMOUNT] as a warranty reserve, which will be released upon expiration of the warranty period in [YEAR].
+The joint venture withheld $[AMOUNT] ([XX]%) of final distributions as a warranty reserve, which will be released upon expiration of the warranty period in [YEAR].
 
 ---
 
@@ -236,19 +248,21 @@ The joint venture was formed to [PURPOSE]. At [DATE], the Company's investment i
 
 ## Cost Method Investments
 
+> **Drafting note:** The cost method no longer exists for equity investments. ASU 2016-01 (ASC 321) replaced it with fair value through net income or, when there is no readily determinable fair value, an elected measurement alternative.
+
 ### Template: Cost Method Investments
 
-**Cost Method Investments**
+**Equity Investments Without Readily Determinable Fair Values**
 
-The Company has investments in entities over which it does not have significant influence. These investments are accounted for at cost, less any impairment.
+The Company has equity investments in entities over which it does not have significant influence and that do not have readily determinable fair values. The Company has elected to measure these investments at cost, less any impairment, adjusted for observable price changes in orderly transactions for the identical or a similar investment of the same issuer.
 
-| Investment | Ownership | Cost | Fair Value (if determinable) |
+| Investment | Ownership | Carrying Amount | Impairments and Adjustments in [YEAR] |
 |------------|----------|------|------------------------------|
 | [INVESTMENT 1] | [XX]% | $[AMOUNT] | $[AMOUNT] |
-| [INVESTMENT 2] | [XX]% | [AMOUNT] | N/A |
-| **Total** |  | **$[AMOUNT]** |  |
+| [INVESTMENT 2] | [XX]% | [AMOUNT] | [AMOUNT] |
+| **Total** |  | **$[AMOUNT]** | **$[AMOUNT]** |
 
-Dividend income from cost method investments was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
+Dividend income from these investments was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
 ---
 
@@ -264,10 +278,12 @@ The Company has investments in partnerships and limited liability companies:
 |--------|------|----------|-------------------|-------------------|
 | [ENTITY 1] | Partnership | [XX]% | Equity method | $[AMOUNT] |
 | [ENTITY 2] | LLC | [XX]% | Equity method | [AMOUNT] |
-| [ENTITY 3] | LLC | [XX]% | Cost method | [AMOUNT] |
+| [ENTITY 3] | LLC | [XX]% | Measurement alternative (ASC 321) | [AMOUNT] |
 | **Total** |  |  |  | **$[AMOUNT]** |
 
 For partnerships and LLCs accounted for under the equity method, the Company records its share of income or loss based on allocations specified in the partnership or operating agreement, which may differ from ownership percentages.
+
+> **Drafting note:** Partnership interests, and LLC interests with separate capital accounts, generally use the equity method unless the interest is so small that the investor has virtually no influence. In practice, interests above roughly 3% to 5% are usually equity method (ASC 323-30).
 
 ---
 
@@ -292,10 +308,10 @@ Income from this joint venture was $[AMOUNT] and $[AMOUNT] for the years ended [
 **Impairment of Equity Method Investments**
 
 {IF NO IMPAIRMENT:}
-The Company evaluates its equity method investments for impairment whenever events or changes in circumstances indicate that the carrying amount may not be recoverable. During [YEAR] and [PRIOR YEAR], no impairment losses were recognized on equity method investments.
+The Company evaluates its equity method investments for impairment whenever events or changes in circumstances indicate that the investment may have experienced a decline in value that is other than temporary. During [YEAR] and [PRIOR YEAR], no impairment losses were recognized on equity method investments.
 
 {IF IMPAIRMENT RECOGNIZED:}
-During [YEAR], the Company recognized an impairment loss of $[AMOUNT] on its investment in [JOINT VENTURE NAME]. The impairment was due to [REASON - e.g., project cancellation, partner bankruptcy, sustained losses]. The fair value of the investment was determined based on [VALUATION METHOD].
+During [YEAR], the Company recognized an impairment loss of $[AMOUNT] on its investment in [JOINT VENTURE NAME]. Management determined that the decline in value was other than temporary because of [REASON - e.g., project cancellation, partner bankruptcy, sustained losses]. The fair value of the investment was determined based on [VALUATION METHOD].
 
 ---
 
@@ -325,6 +341,6 @@ Combined summarized financial information for the Company's equity method invest
 | Total expenses | [AMOUNT] | [AMOUNT] |
 | **Net income** | **$[AMOUNT]** | **$[AMOUNT]** |
 
-Company's share of equity method investees' net income | $[AMOUNT] | $[AMOUNT] |
+The Company's share of equity method investees' net income was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
 ---

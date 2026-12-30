@@ -1,5 +1,7 @@
 # Compilation Report Requirements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The compilation report communicates to users that no assurance is provided on the financial statements. Construction company compilations may have unique considerations affecting the report.
@@ -8,62 +10,43 @@ The compilation report communicates to users that no assurance is provided on th
 
 ### Required Elements
 
+Since SSARS No. 21, the standard compilation report is one short paragraph with no headed sections for management's or the accountant's responsibility.
+
 | Element | Description |
 |---------|-------------|
-| Title | "Independent Accountant's Compilation Report" |
-| Addressee | Management or those who engaged accountant |
-| Identification | Financial statements compiled |
-| Management's Responsibility | Statement preparation |
-| Accountant's Responsibility | Compilation per SSARS |
-| No Assurance | Statement that no opinion or conclusion |
+| Management's Responsibility | Statement that management (or owners) is responsible for the financial statements |
+| Identification | Entity, financial statements compiled, and date or period covered |
+| Standards | Compilation performed in accordance with SSARSs promulgated by the Accounting and Review Services Committee of the AICPA |
+| No Assurance | Did not audit or review; not required to verify information; no opinion, conclusion, or any form of assurance |
 | Signature | Accountant or firm name |
-| Date | Date compilation completed |
+| Location | City and state |
+| Date | Date the compilation procedures were completed |
+
+**Customary but not required:** a title (such as "Accountant's Compilation Report") and an addressee. Do not use "Independent" in the title if the firm is not independent. Source: [Caseware/AICPA compilation report matrix](https://docs.caseware.com/2020/webapps/31/en/Explore/OnPoint-PCR/Compilation-report-checklist-matrix-required-elements.htm?region=us).
 
 ### Sample Standard Report
 
 ```
-INDEPENDENT ACCOUNTANT'S COMPILATION REPORT
+ACCOUNTANT'S COMPILATION REPORT
 
 To Management
 XYZ Construction Company
 Anytown, USA
 
-We have compiled the accompanying financial statements of XYZ 
-Construction Company, which comprise the balance sheet as of 
-December 31, 2024, and the related statements of income, changes 
+Management is responsible for the accompanying financial statements 
+of XYZ Construction Company, which comprise the balance sheet as of 
+December 31, 2026, and the related statements of income, changes 
 in stockholders' equity, and cash flows for the year then ended, 
 and the related notes to the financial statements in accordance 
+with accounting principles generally accepted in the United States 
+of America. We have performed a compilation engagement in accordance 
 with Statements on Standards for Accounting and Review Services 
-issued by the Accounting and Review Services Committee of the AICPA.
-
-Management's Responsibility for the Financial Statements
-
-Management is responsible for the preparation and fair presentation 
-of these financial statements in accordance with accounting 
-principles generally accepted in the United States of America; 
-this includes the design, implementation, and maintenance of 
-internal control relevant to the preparation and fair presentation 
-of financial statements that are free from material misstatement, 
-whether due to fraud or error.
-
-Accountant's Responsibility
-
-Our responsibility is to conduct the compilation in accordance 
-with Statements on Standards for Accounting and Review Services 
-issued by the Accounting and Review Services Committee of the AICPA. 
-The objective of a compilation is to assist management in presenting 
-financial information in the form of financial statements without 
-undertaking to obtain or provide any assurance that there are no 
-material modifications that should be made to the financial 
-statements.
-
-Accountant's Compilation Report
-
-We did not audit or review the financial statements nor were we 
-required to perform any procedures to verify the accuracy or 
-completeness of the information provided by management. We do 
-not express an opinion, a conclusion, nor provide any form of 
-assurance on these financial statements.
+promulgated by the Accounting and Review Services Committee of the 
+AICPA. We did not audit or review the financial statements nor were 
+we required to perform any procedures to verify the accuracy or 
+completeness of the information provided by management. We do not 
+express an opinion, a conclusion, nor provide any form of assurance 
+on these financial statements.
 
 [Signature]
 [City, State]
@@ -77,7 +60,7 @@ assurance on these financial statements.
 ```
 COMPILATION REPORT - NOT INDEPENDENT
 
-[Standard paragraphs through Accountant's Compilation Report]
+[Standard paragraph]
 
 We are not independent with respect to XYZ Construction Company.
 
@@ -86,7 +69,7 @@ We are not independent with respect to XYZ Construction Company.
 [Date]
 ```
 
-With reason disclosed:
+Giving a reason is optional. **If any reason is given, all reasons for the lack of independence must be included:**
 
 ```
 We are not independent with respect to XYZ Construction Company 
@@ -99,9 +82,8 @@ in the Company.
 ```
 COMPILATION REPORT - DISCLOSURES OMITTED
 
-[Standard paragraphs through Accountant's Responsibility]
-
-Accountant's Compilation Report
+[Standard paragraph, deleting "and the related notes to the 
+financial statements"]
 
 Management has elected to omit substantially all of the disclosures 
 required by accounting principles generally accepted in the United 
@@ -110,12 +92,6 @@ financial statements, they might influence the user's conclusions
 about the Company's financial position, results of operations, and 
 cash flows. Accordingly, the financial statements are not designed 
 for those who are not informed about such matters.
-
-We did not audit or review the financial statements nor were we 
-required to perform any procedures to verify the accuracy or 
-completeness of the information provided by management. We do 
-not express an opinion, a conclusion, nor provide any form of 
-assurance on these financial statements.
 
 [Signature]
 [City, State]
@@ -127,22 +103,16 @@ assurance on these financial statements.
 ```
 COMPILATION REPORT - GAAP DEPARTURE
 
-[Standard paragraphs through Accountant's Responsibility]
-
-Accountant's Compilation Report
-
-We did not audit or review the financial statements nor were we 
-required to perform any procedures to verify the accuracy or 
-completeness of the information provided by management. We do 
-not express an opinion, a conclusion, nor provide any form of 
-assurance on these financial statements.
+[Standard paragraph]
 
 Accounting principles generally accepted in the United States of 
-America require that revenue from long-term construction contracts 
-be recognized over time using the percentage-of-completion method. 
-As disclosed in Note X, management has elected to use the completed 
-contract method for these financial statements. The effects of 
-this departure on the financial statements have not been determined.
+America require that revenue from construction contracts that meet 
+the criteria for transfer of control over time be recognized over 
+time. Management has informed us that the Company recognizes revenue 
+on such contracts when they are completed, as disclosed in Note X. 
+The effects of this departure from accounting principles generally 
+accepted in the United States of America on the financial statements 
+have not been determined.
 
 [Signature]
 [City, State]
@@ -151,18 +121,16 @@ this departure on the financial statements have not been determined.
 
 ### Going Concern
 
-If accountant believes there is substantial doubt about going concern:
+A compilation does not require procedures to look for going concern problems, but the accountant should act on information that comes to its attention: ask management to evaluate the matter and disclose it. If required going concern disclosure is missing or inadequate, treat it as a GAAP departure (or consider withdrawing). If the disclosure is adequate, the accountant may choose to add a paragraph:
 
 ```
 COMPILATION REPORT - GOING CONCERN
 
-[Standard paragraphs through Accountant's Compilation Report]
-
-Emphasis of Matter
+[Standard paragraph]
 
 As discussed in Note X to the financial statements, the Company 
-has experienced recurring losses from operations and has a working 
-capital deficiency. These conditions raise substantial doubt about 
+has experienced recurring losses from operations, has a working 
+capital deficiency, and has stated that substantial doubt exists about 
 the Company's ability to continue as a going concern. Management's 
 evaluation of the events and conditions and management's plans 
 regarding these matters are described in Note X. The financial 
@@ -183,17 +151,16 @@ When compiling WIP schedule as supplementary information:
 ```
 COMPILATION REPORT WITH SUPPLEMENTARY INFORMATION
 
-[Standard compilation report paragraphs]
-
-Supplementary Information
+[Standard paragraph]
 
 The supplementary schedule of work in progress is presented for 
 purposes of additional analysis and is not a required part of 
-the basic financial statements. This schedule is the representation 
-of management. The schedule was compiled from information provided 
-by management. We have not audited or reviewed the supplementary 
-information and do not express an opinion, a conclusion, nor 
-provide any assurance on such information.
+the basic financial statements. This information is the 
+responsibility of management. The supplementary information was 
+subject to our compilation engagement. We have not audited or 
+reviewed the supplementary information and do not express an 
+opinion, a conclusion, nor provide any assurance on such 
+information.
 
 [Signature]
 [City, State]
@@ -207,29 +174,25 @@ provide any assurance on such information.
 ```
 COMPILATION REPORT - TAX BASIS
 
-INDEPENDENT ACCOUNTANT'S COMPILATION REPORT
+ACCOUNTANT'S COMPILATION REPORT
 
 [Addressee]
 
-We have compiled the accompanying financial statements of XYZ 
-Construction Company, which comprise the statement of assets, 
-liabilities, and equity - tax basis as of December 31, 2024, 
-and the related statement of revenues and expenses - tax basis 
-for the year then ended, and the related notes to the financial 
-statements in accordance with Statements on Standards for 
-Accounting and Review Services issued by the Accounting and 
-Review Services Committee of the AICPA.
-
-[Management's Responsibility and Accountant's Responsibility - 
-reference to tax basis of accounting]
-
-Accountant's Compilation Report
-
-We did not audit or review the financial statements nor were we 
-required to perform any procedures to verify the accuracy or 
-completeness of the information provided by management. We do 
-not express an opinion, a conclusion, nor provide any form of 
-assurance on these financial statements.
+Management is responsible for the accompanying financial statements 
+of XYZ Construction Company, which comprise the statement of assets, 
+liabilities, and equity - tax basis as of December 31, 2026, and the 
+related statement of revenues and expenses - tax basis for the year 
+then ended, and the related notes to the financial statements in 
+accordance with the tax basis of accounting, and for determining 
+that the tax basis of accounting is an acceptable financial 
+reporting framework. We have performed a compilation engagement in 
+accordance with Statements on Standards for Accounting and Review 
+Services promulgated by the Accounting and Review Services Committee 
+of the AICPA. We did not audit or review the financial statements 
+nor were we required to perform any procedures to verify the accuracy 
+or completeness of the information provided by management. We do not 
+express an opinion, a conclusion, nor provide any form of assurance 
+on these financial statements.
 
 We draw your attention to Note X of the financial statements, 
 which describes the basis of accounting. The financial statements 
@@ -259,18 +222,18 @@ in the United States of America.
 
 ## Legend on Financial Statements
 
-### Required Reference
+### Customary Reference
 
-Each page of compiled financial statements should include:
+A reference on each page of compiled financial statements is good practice; it helps keep the report attached to the statements. Confirm current AR-C 80 text before describing it as mandatory:
 
 ```
-See independent accountant's compilation report.
+See accountant's compilation report.
 ```
 
 Or:
 
 ```
-See accompanying independent accountant's compilation report 
+See accompanying accountant's compilation report 
 and notes to financial statements.
 ```
 
@@ -284,7 +247,7 @@ The compilation report should be dated:
 
 ### Management Acknowledgment
 
-Obtain acknowledgment that management:
+Management's responsibilities are agreed in the signed engagement letter. A representation letter is not required for a compilation. Many firms still obtain acknowledgment that management:
 - Has reviewed the financial statements
 - Acknowledges responsibility
 - Approves issuance
@@ -313,10 +276,10 @@ other than these specified parties.
 
 | Situation | Report Modification |
 |-----------|---------------------|
-| Not independent | Add independence disclosure |
+| Not independent | Add independence disclosure (required, as final paragraph) |
 | Disclosures omitted | Add omission paragraph |
 | GAAP departure | Add departure disclosure |
-| Going concern | Add emphasis of matter |
+| Going concern | Optional paragraph if disclosed; GAAP departure if disclosure is missing |
 | Special purpose framework | Reference basis of accounting |
 | Supplementary information | Add supplementary paragraph |
 | Restricted use | Add restriction paragraph |

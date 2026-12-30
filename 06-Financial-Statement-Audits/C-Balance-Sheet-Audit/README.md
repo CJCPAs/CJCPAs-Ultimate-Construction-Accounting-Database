@@ -1,6 +1,8 @@
 # C. Balance Sheet Audit Procedures
 
-## Complete Audit Procedures for Every Balance Sheet Account
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
+## Audit Procedures by Balance Sheet Account
 
 ---
 
@@ -9,13 +11,13 @@
 1. [Cash and Cash Equivalents](#1-cash-and-cash-equivalents)
 2. [Contract Receivables](#2-contract-receivables)
 3. [Retention Receivable](#3-retention-receivable)
-4. [Costs in Excess of Billings (Underbillings)](#4-costs-in-excess-of-billings)
+4. [Costs in Excess of Billings (Underbillings)](#4-costs-in-excess-of-billings-underbillings)
 5. [Inventory](#5-inventory)
 6. [Prepaid Expenses](#6-prepaid-expenses)
 7. [Property and Equipment](#7-property-and-equipment)
 8. [Accounts Payable - Trade](#8-accounts-payable---trade)
 9. [Accounts Payable - Retention](#9-accounts-payable---retention)
-10. [Billings in Excess of Costs (Overbillings)](#10-billings-in-excess-of-costs)
+10. [Billings in Excess of Costs (Overbillings)](#10-billings-in-excess-of-costs-overbillings)
 11. [Accrued Expenses](#11-accrued-expenses)
 12. [Debt](#12-debt)
 13. [Equity](#13-equity)
@@ -51,23 +53,25 @@
 - Lines of credit (available and used)
 - Compensating balance requirements
 
+**Coming change:** SAS 150 (periods ending on or after December 15, 2028, early use allowed) will require external confirmation of cash held by third parties unless specified conditions are met.
+
 ### Sample Workpaper - Bank Reconciliation
 
 ```
 ABC CONSTRUCTION, INC.
 Bank Reconciliation Testing - Operating Account
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
 Balance per Bank Statement (confirmed)                    $   485,236
 Add: Deposits in Transit
-  12/31/24 deposit (traced to 1/2/25 bank stmt)              45,000
+  12/31/26 deposit (traced to 1/4/27 bank stmt)              45,000
                                                           ───────────
                                                              530,236
 Less: Outstanding Checks
-  Check #5432 - dated 12/28/24 (cleared 1/5/25)             (12,500)
-  Check #5435 - dated 12/30/24 (cleared 1/3/25)              (8,750)
-  Check #5438 - dated 12/31/24 (cleared 1/8/25)             (15,236)
+  Check #5432 - dated 12/28/26 (cleared 1/5/27)             (12,500)
+  Check #5435 - dated 12/30/26 (cleared 1/6/27)              (8,750)
+  Check #5438 - dated 12/31/26 (cleared 1/8/27)             (15,236)
                                                           ───────────
 Balance per Books (agreed to GL)                         $   493,750
 
@@ -124,8 +128,8 @@ Balance per Books (agreed to GL)                         $   493,750
 
 ```
 ABC CONSTRUCTION, INC.
-Allowance for Doubtful Accounts Analysis
-December 31, 2024
+Allowance for Credit Losses Analysis    
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
 AGING ANALYSIS:
@@ -138,10 +142,13 @@ Over 90 days             35,000       25.0%         8,750
 Total                 $ 850,000                  $ 16,875
 
 Per books                                        $ 15,000
-Proposed adjustment                              $  1,875 (immaterial)
+Proposed adjustment                              $  1,875 (post to summary of
+                                                            uncorrected misstatements)
 
 Conclusion: Allowance is reasonably stated.
 ```
+
+Under CECL (ASC 326), also test: how the loss rates reflect current conditions and forecasts, whether **contract assets** are included, and, if the client elected the ASU 2025-05 expedient, that it applied the election properly and disclosed it. The percentages above are illustrative.
 
 ---
 
@@ -160,7 +167,7 @@ Conclusion: Allowance is reasonably stated.
 
 | Procedure | Assertion | Description |
 |-----------|-----------|-------------|
-| **Contract Review** | Existence, Rights | Review retention terms |
+| **Contract Review** | Existence, Rights, Presentation | Review retention terms. Amounts that still depend on completion or acceptance belong in the net contract asset or liability; only amounts awaiting the passage of time are receivables |
 | **Reconciliation** | Accuracy | Tie to WIP and AR subsidiary |
 | **Confirmation** | Existence | Include in AR confirmations |
 | **Collectibility** | Valuation | Evaluate by customer/contract |
@@ -172,17 +179,17 @@ Conclusion: Allowance is reasonably stated.
 ```
 ABC CONSTRUCTION, INC.
 Retention Receivable Summary
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
 Customer          Job      Retention    Expected        Classification
                           Balance      Collection
 ────────────────────────────────────────────────────────────────────────
-Jones Development  2401   $  42,500    Feb 2025        Current
-City of Riverside  2402      68,000    Mar 2025        Current
-ABC Industries     2403      25,500    Apr 2025        Current
-State DOT          2404      85,000    Jun 2025        Current
-Metro Authority    2405      45,000    Dec 2025        Long-term
+Jones Development  2401   $  42,500    Feb 2027        Current
+City of Riverside  2402      68,000    Mar 2027        Current
+ABC Industries     2403      25,500    Apr 2027        Current
+State DOT          2404      85,000    Jun 2027        Current
+Metro Authority    2405      45,000    Mar 2028        Long-term
                           ─────────
 Total                     $ 266,000
 
@@ -255,8 +262,8 @@ Non-current portion                   $  45,000
 **Key Question:** Are significant materials purchased but not installed?
 
 **If Yes:**
-- Should NOT inflate percentage complete
-- Consider proper revenue recognition treatment
+- Establish whether the customer controls them. If not, they are inventory with no revenue
+- If the customer does, test all four conditions of ASC 606-10-55-21(b) before accepting zero-margin revenue, and check that the cost was removed from costs to date, total estimated costs, and contract price
 
 ---
 
@@ -284,16 +291,16 @@ Non-current portion                   $  45,000
 ```
 ABC CONSTRUCTION, INC.
 Prepaid Expenses Testing
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
 Description       Total Paid   Coverage Period    Prepaid 12/31   Tested
 ────────────────────────────────────────────────────────────────────────
-GL Insurance      $ 84,000     4/1/24-3/31/25    $ 21,000        ✓
-Workers' Comp       120,000    7/1/24-6/30/25      60,000        ✓
-Auto Insurance       36,000    9/1/24-8/31/25      24,000        ✓
-Software License     18,000    1/1/24-12/31/24          0        ✓
-Rent (Jan 2025)      8,500     1/1/25-1/31/25       8,500        ✓
+GL Insurance      $ 84,000     4/1/26-3/31/27    $ 21,000        ✓
+Workers' Comp       120,000    7/1/26-6/30/27      60,000        ✓
+Auto Insurance       36,000    9/1/26-8/31/27      24,000        ✓
+Software License     18,000    1/1/26-12/31/26          0        ✓
+Rent (Jan 2027)      8,500     1/1/27-1/31/27       8,500        ✓
                                                 ─────────
 Total per Testing                               $ 113,500
 Per GL                                          $ 114,200
@@ -331,7 +338,7 @@ Difference                                      $    (700) - Immaterial
 ```
 ABC CONSTRUCTION, INC.
 Fixed Asset Roll-Forward
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
                     Beginning     Additions    Disposals    Ending
@@ -376,21 +383,21 @@ Total              $1,550,000    $ 460,000   $(185,000)   $1,825,000
 ```
 ABC CONSTRUCTION, INC.
 Search for Unrecorded Liabilities
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
-Source: Cash disbursements January 1 - February 15, 2025
+Source: Cash disbursements January 1 - February 15, 2027
 
 Selected all disbursements > $10,000
 
 Check    Date     Vendor              Amount      Service Date   Recorded?
 ─────    ────     ──────              ──────      ────────────   ─────────
-5502     1/8/25   ABC Supply Co.    $ 45,000     Dec 2024       Yes ✓
-5515     1/12/25  XYZ Electrical      85,000     Dec 2024       Yes ✓
-5528     1/18/25  Smith Concrete      62,000     Dec 2024       No - AJE #1
-5534     1/22/25  Jones Trucking      28,000     Dec 2024       Yes ✓
-5541     1/25/25  Wilson Plumbing     55,000     Jan 2025       N/A
-5548     2/2/25   Davis Steel         38,000     Dec 2024       No - AJE #2
+5502     1/8/27   ABC Supply Co.    $ 45,000     Dec 2026       Yes ✓
+5515     1/12/27  XYZ Electrical      85,000     Dec 2026       Yes ✓
+5528     1/18/27  Smith Concrete      62,000     Dec 2026       No - AJE #1
+5534     1/22/27  Jones Trucking      28,000     Dec 2026       Yes ✓
+5541     1/25/27  Wilson Plumbing     55,000     Jan 2027       N/A
+5548     2/2/27   Davis Steel         38,000     Dec 2026       No - AJE #2
 
 Proposed Adjustment:
 AJE #1: Dr. Cost of Revenue - Concrete    62,000
@@ -401,6 +408,8 @@ AJE #2: Dr. Cost of Revenue - Steel       38,000
 
 Total unrecorded liabilities identified: $100,000
 ```
+
+These are job costs, so do not stop at the payable. Add them to costs to date, recompute percent complete and revenue for each job, and ask whether the ETC already included them. Errors like these also mean the search should be extended.
 
 ---
 
@@ -500,12 +509,12 @@ Total unrecorded liabilities identified: $100,000
 ```
 ABC CONSTRUCTION, INC.
 Debt Covenant Compliance Testing
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
-BANK OF AMERICA CREDIT FACILITY - COVENANT TESTING
+EXAMPLE BANK CREDIT FACILITY - COVENANT TESTING
 
-Covenant 1: Working Capital Ratio
+Covenant 1: Current Ratio
   Requirement: Current Assets / Current Liabilities ≥ 1.25
 
   Current Assets (per FS)           $ 1,985,000
@@ -516,9 +525,9 @@ Covenant 1: Working Capital Ratio
 Covenant 2: Debt-to-Equity
   Requirement: Total Debt / Equity ≤ 2.5
 
-  Total Debt (per FS)               $   875,000
+  Total Debt (per FS)               $   900,000
   Total Equity (per FS)             $ 1,300,000
-  Ratio                                    0.67
+  Ratio                                    0.69
   In Compliance?                          YES ✓
 
 Covenant 3: Minimum Tangible Net Worth
@@ -557,7 +566,7 @@ Covenant 3: Minimum Tangible Net Worth
 ```
 ABC CONSTRUCTION, INC.
 Stockholders' Equity Roll-Forward
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
                         Common    APIC      Retained      Total
@@ -589,4 +598,4 @@ Ending Balance          $10,000   $90,000   $1,200,000   $1,300,000
 
 ---
 
-## Next: [D. Income Statement Audit](../D-Income-Statement-Audit/)
+## Next: [D. Income Statement Audit](../D-Income-Statement-Audit/README.md)

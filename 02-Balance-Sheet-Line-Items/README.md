@@ -1,5 +1,7 @@
 # Section 02: Balance Sheet Line Items
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Every Line Item of a Construction Company Balance Sheet - Explained in Detail
 
 ---
@@ -52,6 +54,7 @@ PROPERTY AND EQUIPMENT:
     NET PROPERTY AND EQUIPMENT                                     XXX,XXX
 
 OTHER ASSETS:
+  Operating Lease Right-of-Use Assets                               XX,XXX
   Cash Value Life Insurance                                         XX,XXX
   Deposits                                                          XX,XXX
   Goodwill                                                          XX,XXX
@@ -73,6 +76,7 @@ CURRENT LIABILITIES:
   Current Portion of Long-Term Debt                                 XX,XXX
   Line of Credit                                                   XXX,XXX
   Notes Payable - Current                                           XX,XXX
+  Lease Liabilities - Current (operating and finance)               XX,XXX
   Other Current Liabilities                                         XX,XXX
                                                                ────────────
     TOTAL CURRENT LIABILITIES                                    X,XXX,XXX
@@ -81,6 +85,7 @@ LONG-TERM LIABILITIES:
   Notes Payable - Long-Term                                        XXX,XXX
   Equipment Loans                                                  XXX,XXX
   Shareholder Loans                                                 XX,XXX
+  Lease Liabilities - Long-Term (operating and finance)             XX,XXX
   Deferred Taxes                                                    XX,XXX
   Other Long-Term Liabilities                                       XX,XXX
                                                                ────────────
@@ -107,10 +112,10 @@ STOCKHOLDERS' EQUITY:
 | Account | What It Is | Where It Goes |
 |---------|-----------|---------------|
 | **Contract Receivables** | Amounts billed to customers for work | Current Asset |
-| **Retention Receivable** | Amounts withheld by customer until completion | Current or Non-Current Asset |
+| **Retention Receivable** | Amounts withheld by customer until completion | Current or Non-Current Asset. If payment still depends on completion or acceptance, part of that contract's net contract asset or liability |
 | **Costs in Excess of Billings** | Underbillings - revenue earned > amounts billed | Current Asset |
 | **Billings in Excess of Costs** | Overbillings - amounts billed > revenue earned | Current Liability |
-| **Accounts Payable - Retention** | Amounts withheld from subs until completion | Current Liability |
+| **Accounts Payable - Retention** | Amounts withheld from subs until completion | Current or Non-Current Liability |
 
 ---
 
@@ -135,7 +140,7 @@ STOCKHOLDERS' EQUITY:
 
 **Billings in Excess of Costs and Estimated Earnings** means:
 - You've BILLED more than you've EARNED
-- You've received money for work not yet performed
+- The customer has paid, or been billed, for work not yet performed
 - This is a LIABILITY - you owe performance to the customer
 
 **Causes of Overbillings:**
@@ -150,9 +155,9 @@ STOCKHOLDERS' EQUITY:
 
 **WRONG:**
 ```
-Total Underbillings:    $500,000 (Asset)
+Total Underbillings:    $400,000 (Asset)
 Total Overbillings:    ($300,000)(Liability)
-Net:                    $200,000 (Asset)      ← INCORRECT!
+Net:                    $100,000 (Asset)      ← INCORRECT!
 ```
 
 **CORRECT:**

@@ -1,5 +1,7 @@
 # Substantive Audit Procedures for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Substantive procedures provide direct audit evidence about financial statement assertions. For construction companies, these procedures focus on significant estimates, contract accounting, and unique balance sheet presentations.
@@ -30,6 +32,8 @@ Substantive procedures provide direct audit evidence about financial statement a
 | Cutoff testing | Proper period |
 | Restricted cash review | Presentation |
 
+**Looking ahead:** SAS No. 150 (effective for periods ending on or after December 15, 2028, early implementation permitted) generally requires external confirmation of cash held by third parties unless specified conditions are met. See the [GAO summary of professional standards updates](https://www.gao.gov/assets/PSU_No._102_Final.pdf).
+
 ### Construction-Specific Considerations
 
 - **Multiple accounts:** Operating, payroll, retainage
@@ -39,6 +43,8 @@ Substantive procedures provide direct audit evidence about financial statement a
 ## Accounts Receivable
 
 ### Confirmation Procedures
+
+The auditor, not the client, controls sending and receiving confirmations. If receivables are not confirmed, document why (for example, confirmations would be ineffective).
 
 **Selection Criteria:**
 | Category | Selection Method |
@@ -60,11 +66,12 @@ Dear Sir/Madam:
 
 Our auditors, Smith & Jones CPAs, are auditing our financial
 statements. Please confirm directly to them the amount owed
-to us as of December 31, 2024:
+to us as of December 31, 2026:
 
 Trade Receivable:        $   325,000
-Retainage Receivable:    $   165,000
-Total Amount Owed:       $   490,000
+Retainage Withheld:      $   465,000
+Total Amount Billed
+  and Unpaid:            $   790,000
 
 □ The above amount is correct
 □ The above amount is incorrect (please explain below)
@@ -76,7 +83,7 @@ Date: ____________________
 Please return directly to:
 Smith & Jones CPAs
 Fax: 555-123-4567
-Email: confirmations@smithjones.com
+Email: confirmations@example.com
 ```
 
 ### Alternative Procedures
@@ -139,7 +146,7 @@ WIP SCHEDULE ANALYTICAL REVIEW
 CONTRACT REVENUE TESTING WORKPAPER
 
 Contract: ABC Office Building
-Contract Number: 2024-001
+Contract Number: 2026-001
 Customer: ABC Development Corp
 
 1. Contract Terms
@@ -182,7 +189,7 @@ Customer: ABC Development Corp
 ```
 CONTRACT REVENUE TESTING
 
-Contract: 2024-001 ABC Office Building
+Contract: 2026-001 ABC Office Building
 
                                 Per Client    Per Audit    Difference
 ────────────────────────────────────────────────────────────────────────
@@ -200,16 +207,19 @@ Percent Complete:
   Cost to Date / Total Est. Cost     89.67%        89.67%           -
 
 Revenue Recognition:
-  % Complete × Contract          $4,796,875    $4,796,875          $0
-  Less: Prior Period             (4,500,000)   (4,500,000)          0
-  Current Period Revenue           $296,875      $296,875          $0
+  % Complete × Contract          $4,797,554    $4,797,554          $0
+  Less: Through Prior Quarter    (4,500,000)   (4,500,000)          0
+  Current Quarter Revenue          $297,554      $297,554          $0
 
 Billings:
   Billings to Date               $4,650,000    $4,650,000          $0
-  Underbilling (Contract Asset)   ($146,875)    ($146,875)         $0
+  Underbilling (Contract Asset)   ($147,554)    ($147,554)         $0
 
 [1] Tested job cost detail - agreed to source documents
 [2] Discussed with PM - see memo; estimate appears reasonable
+
+Revenue is calculated from the unrounded percentage
+($4,125,000 / $4,600,000 × $5,350,000).
 
 CONCLUSION: Revenue recognition appears appropriate
 ```
@@ -262,9 +272,9 @@ Procedure:
 
 Results:
 Vendor/Item         Amount    Date Rcvd   Period     Proper?
-XYZ Supply         $15,000    12/28/24    12/2024    Yes
-ABC Materials      $22,500    01/02/25    12/2024    Yes - accrued
-123 Services        $8,000    12/30/24    12/2024    Yes
+XYZ Supply         $15,000    12/28/26    12/2026    Yes
+ABC Materials      $22,500    01/02/27    12/2026    Yes - accrued
+123 Services        $8,000    12/30/26    12/2026    Yes
 
 Conclusion: Cost cutoff procedures appear appropriate
 ```
@@ -286,14 +296,14 @@ Conclusion: Cost cutoff procedures appear appropriate
 ```
 ESTIMATE TO COMPLETE REVIEW
 
-Contract: 2024-001 ABC Office Building
-PM Interview Date: January 15, 2025
+Contract: 2026-001 ABC Office Building
+PM Interview Date: January 15, 2027
 PM Name: John Smith
 
 1. Current Status
    - Project approximately 90% complete
    - Interior finishes in progress
-   - Expected completion: February 2025
+   - Expected completion: February 2027
 
 2. Estimate Changes
    - Original estimate: $4,500,000
@@ -313,7 +323,7 @@ PM Name: John Smith
    - Contingency included in estimate
 
 5. Corroborating Evidence
-   - Reviewed subsequent costs through 1/15/25
+   - Reviewed subsequent costs through 1/15/27
    - Costs in line with estimates
    - No significant unexpected costs
 
@@ -373,15 +383,15 @@ SEARCH FOR UNRECORDED LIABILITIES
 
 Procedure: Test subsequent disbursements for proper period
 
-Period Tested: January 1-31, 2025
+Period Tested: January 1-31, 2027
 Selection: Payments over $25,000
 
 Check#    Vendor           Amount     Invoice Date   Period    Result
 ───────────────────────────────────────────────────────────────────────
-10234     ABC Supply      $45,000     12/20/24      12/2024   Accrued ✓
-10235     XYZ Concrete    $82,000     01/05/25      01/2025   Proper ✓
-10238     DEF Electric    $38,000     12/28/24      12/2024   Accrued ✓
-10241     123 Materials   $55,000     01/08/25      01/2025   Proper ✓
+10234     ABC Supply      $45,000     12/20/26      12/2026   Accrued ✓
+10235     XYZ Concrete    $82,000     01/05/27      01/2027   Proper ✓
+10238     DEF Electric    $38,000     12/28/26      12/2026   Accrued ✓
+10241     123 Materials   $55,000     01/08/27      01/2027   Proper ✓
 
 Conclusion: No unrecorded liabilities identified
 ```
@@ -425,17 +435,20 @@ Conclusion: No unrecorded liabilities identified
 
 ### Attorney Letter
 
+Management prepares and signs the letter of inquiry; the auditor mails it and receives the reply directly.
+
 ```
-ATTORNEY CONFIRMATION REQUEST
+ATTORNEY LETTER OF INQUIRY
+[Client letterhead]
 
 Re: XYZ Construction Company
-    Year Ended December 31, 2024
+    Year Ended December 31, 2026
 
 Dear Counselor:
 
-In connection with our audit of XYZ Construction Company,
-please provide the following information regarding matters
-you have handled for the Company:
+Our auditors, Smith & Jones CPAs, are auditing our financial
+statements. Please provide them the following information
+regarding matters you have handled for the Company:
 
 1. List all pending or threatened litigation, including:
    - Nature of matter
@@ -450,10 +463,13 @@ you have handled for the Company:
 
 4. Amount of unbilled fees owed to you
 
-Please respond directly to our office by [date].
+Please respond directly to our auditors, Smith & Jones CPAs,
+by [date], and state the effective date of your response and
+any limitation on it.
 
 Sincerely,
-Smith & Jones CPAs
+[Authorized officer]
+XYZ Construction Company
 ```
 
 ---

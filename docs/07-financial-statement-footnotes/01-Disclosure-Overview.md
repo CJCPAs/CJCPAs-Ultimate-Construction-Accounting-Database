@@ -1,8 +1,10 @@
 # Financial Statement Footnote Disclosures Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Introduction
 
-This section provides a **comprehensive library of financial statement footnote disclosure templates** tailored for construction companies. These templates are designed as GAAP-compliant starting points that require customization to fit specific client circumstances. Professional judgment is always required when applying these templates.
+This section provides a **library of financial statement footnote disclosure templates** tailored for construction companies. These templates are starting points, not finished GAAP disclosures; they require customization to fit specific client circumstances. Professional judgment is always required when applying these templates.
 
 ## Purpose of Financial Statement Disclosures
 
@@ -20,6 +22,10 @@ Financial statement disclosures serve to:
 |----------|-------|---------------------------|
 | ASC 235 | Notes to Financial Statements | Overall disclosure framework |
 | ASC 606 | Revenue from Contracts | Contract revenue disclosures |
+| ASC 340-40 | Contract Costs | Costs to obtain and fulfill contracts |
+| ASC 605-35 | Provision for Losses on Contracts | Loss contracts (the only surviving part of 605-35) |
+| ASC 326 | Credit Losses | Allowance on receivables and contract assets |
+| ASC 205-40 | Going Concern | Substantial doubt evaluation and disclosure |
 | ASC 842 | Leases | Equipment and facility leases |
 | ASC 820 | Fair Value Measurements | Asset valuations |
 | ASC 450 | Contingencies | Claims, disputes, litigation |
@@ -30,10 +36,20 @@ Financial statement disclosures serve to:
 | ASC 740 | Income Taxes | Tax position disclosures |
 | ASC 715 | Compensation—Retirement Benefits | Pension and benefit plans |
 | ASC 323 | Investments—Equity Method | Joint venture accounting |
-| ASC 280 | Segment Reporting | Multi-segment contractors |
+| ASC 810 | Consolidation | VIEs, common control entities, proportionate consolidation of construction JVs |
+| ASC 280 | Segment Reporting | Public entities only; voluntary for private contractors |
 | ASC 470 | Debt | Borrowing arrangements |
 | ASC 505 | Equity | Stockholders' equity |
 | ASC 360 | Property, Plant, and Equipment | Fixed asset disclosures |
+
+### What Is New for 2026 Year-Ends (Private Companies)
+
+| Standard | What changes | Effective (annual periods beginning after) |
+|----------|--------------|--------------------------------------------|
+| ASU 2023-09, Income Taxes | Income taxes paid split among federal, state, and foreign; private companies describe rate differences qualitatively, with no tabular reconciliation required | December 15, 2025 ([text](https://storage.fasb.org/ASU%202023-09.pdf)) |
+| ASU 2025-05, Credit Losses | Optional relief for current receivables and current contract assets from ASC 606 contracts; long-term retainage is outside it | December 15, 2025 ([text](https://storage.fasb.org/ASU%202025-05.pdf)) |
+
+Check the [FASB effective dates table](https://www.fasb.org/standards/accounting-standard-updated-effective-date) before finalizing any set of notes.
 
 ## Disclosure Library Organization
 
@@ -119,14 +135,15 @@ Throughout this library, you will see the following notation:
 
 - [ ] Lease obligations (ASC 842)
 - [ ] Fair value measurements
-- [ ] Income taxes (C corporations)
+- [ ] Income taxes (C corporations; pass-through entities also disclose their status, any entity-level state taxes, and uncertain tax positions)
+- [ ] Allowance for credit losses on receivables and contract assets (ASC 326)
 - [ ] Pension and benefit plans
 - [ ] Going concern (if applicable)
-- [ ] Segment reporting (if multiple segments)
+- [ ] Segment reporting (public entities)
 - [ ] Joint venture interests
 - [ ] Concentrations of credit risk
 - [ ] Insurance and bonding arrangements
-- [ ] Backlog information
+- [ ] Backlog information (remaining performance obligations; nonpublic entities may omit under ASC 606-10-50-16)
 - [ ] Claims and disputes
 
 ## Materiality Considerations

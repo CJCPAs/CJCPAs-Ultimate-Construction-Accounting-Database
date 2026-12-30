@@ -1,8 +1,20 @@
 # Income Tax Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Income tax disclosures vary significantly based on the tax status of the entity. This section provides templates for C Corporations (subject to entity-level tax), S Corporations, LLCs, and partnerships (pass-through entities).
+
+> **New for private companies in 2026.** [ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf) is effective for entities that are not public business entities for annual periods beginning after December 15, 2025, so it applies to calendar 2026 statements. In short:
+>
+> | Disclosure | Private company | Public business entity |
+> |---|---|---|
+> | Rate reconciliation | Narrative: the specific categories and individual jurisdictions that cause a significant difference between the statutory and effective rates. No table required | Expanded table with prescribed categories |
+> | Income taxes paid, net of refunds | Required every year, split federal / state / foreign, plus individual jurisdictions above the ASU's threshold | Same |
+> | Expected 12-month change in unrecognized tax benefits | No longer required | No longer required |
+>
+> Transition is prospective, with retrospective application permitted. See [Cherry Bekaert](https://www.cbh.com/insights/articles/fasbs-new-income-tax-disclosures-for-private-businesses/), [RSM](https://www.rsmus.com/insights/financial-reporting/fasb-issues-final-standard-on-income-tax-disclosures) and [The Tax Adviser, October 2026](https://www.thetaxadviser.com/issues/2026/oct/asu-2023-09-public-company-takeaways-and-2026-private-company-adoption/).
 
 ---
 
@@ -32,6 +44,12 @@ The provision for income taxes consists of the following:
 
 ### Template 2: Rate Reconciliation
 
+*Private company narrative:*
+
+The Company's effective tax rate differs from the 21% federal statutory rate primarily because of [state and local income taxes, principally in STATE(S) | nondeductible expenses | research credits | changes in the valuation allowance | changes in unrecognized tax benefits | OTHER].
+
+*Tabular reconciliation (optional for private companies; public business entities must use the ASU 2023-09 categories and add detail this simplified table does not show):*
+
 **Effective Tax Rate Reconciliation**
 
 The reconciliation of income tax expense computed at the federal statutory rate to actual income tax expense is as follows:
@@ -59,7 +77,7 @@ The significant components of the Company's deferred tax assets and liabilities 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
 | **Deferred tax assets:** |  |  |
-| Allowance for doubtful accounts | $[AMOUNT] | $[AMOUNT] |
+| Allowance for credit losses | $[AMOUNT] | $[AMOUNT] |
 | Accrued expenses | [AMOUNT] | [AMOUNT] |
 | Accrued compensation | [AMOUNT] | [AMOUNT] |
 | Self-insurance reserves | [AMOUNT] | [AMOUNT] |
@@ -113,7 +131,7 @@ At [DATE], the Company has net operating loss (NOL) carryforwards as follows:
 | NOL carryforwards subject to expiration | [AMOUNT] | [AMOUNT] |
 | NOL carryforwards with indefinite carryforward | [AMOUNT] | — |
 
-Federal NOLs generated after 2017 may be carried forward indefinitely but are limited to 80% of taxable income. State NOL carryforwards expire as follows:
+Federal NOLs generated after 2017 may be carried forward indefinitely, but their use in tax years beginning after 2020 is limited to 80% of taxable income. State NOL carryforwards expire as follows:
 
 | Year | Amount |
 |------|--------|
@@ -152,6 +170,7 @@ The Company recognizes the tax benefit from uncertain tax positions only if it i
 As of [DATE] and [PRIOR YEAR DATE], the Company has no uncertain tax positions that would require recognition or disclosure in the financial statements.
 
 *Option B - Uncertain Tax Positions Exist:*
+*(The tabular reconciliation and the effective-rate sentence below it are required of public entities only.)*
 A reconciliation of the beginning and ending amounts of unrecognized tax benefits is as follows:
 
 |  | [YEAR] | [PRIOR YEAR] |
@@ -203,7 +222,7 @@ For income tax purposes, the Company uses [the same | different] accounting meth
 For tax purposes, the Company recognizes revenue on long-term contracts using the [percentage-of-completion method | completed contract method | 10% method].
 
 {IF COMPLETED CONTRACT FOR TAX:}
-The use of the completed contract method for tax purposes creates deferred tax liabilities as revenue is recognized earlier for financial reporting than for tax purposes.
+The use of the completed contract method for tax purposes generally creates deferred tax liabilities on profitable contracts, because income is recognized earlier for financial reporting than for tax purposes. {Confirm eligibility each year: the method is limited to certain home and residential construction contracts and to contractors under the IRC Section 448(c) gross receipts limit, which is $32 million for 2026 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)), on contracts expected to be completed within the statutory period.}
 
 *Depreciation*
 For tax purposes, the Company depreciates property and equipment using [MACRS | bonus depreciation | Section 179 expensing] which differs from the straight-line method used for financial reporting.
@@ -223,13 +242,15 @@ Accordingly, no provision for federal income taxes is included in the accompanyi
 {IF STATE TAXES APPLY:}
 The Company is subject to income taxes in certain states that do not recognize S Corporation status or that impose entity-level taxes on S Corporations. State income tax expense was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
+> **Drafting note:** If the Company elects to pay a state pass-through entity tax, decide and document whether the payment is an income tax of the Company (ASC 740) or a distribution to the owners. The answer depends on how the state law is written. The same question arises for LLCs and partnerships.
+
 ---
 
 ### Template 2: S Corporation - With Built-in Gains
 
 **Income Taxes**
 
-The Company elected S Corporation status effective [DATE]. For [XX] years following the election, the Company may be subject to corporate-level tax on the disposition of assets that had built-in gains at the time of the S election.
+The Company elected S Corporation status effective [DATE]. For five years following the election, the Company may be subject to corporate-level tax on the disposition of assets that had built-in gains at the time of the S election.
 
 {IF APPLICABLE:}
 During [YEAR], the Company recognized built-in gains tax of $[AMOUNT] on the sale of [ASSETS].
@@ -244,7 +265,7 @@ At [DATE], the Company had net built-in gains of approximately $[AMOUNT] that co
 
 The Company makes distributions to shareholders to assist them in paying their individual income tax obligations arising from the Company's taxable income. During [YEAR] and [PRIOR YEAR], the Company made tax distributions of $[AMOUNT] and $[AMOUNT], respectively.
 
-The Company's [shareholders' agreement | operating agreement] [requires | permits] tax distributions based on [the highest individual marginal tax rate | each shareholder's individual tax rate | formula based on DESCRIPTION].
+The Company's shareholders' agreement [requires | permits] tax distributions based on [the highest individual marginal tax rate | each shareholder's individual tax rate | formula based on DESCRIPTION].
 
 ---
 
@@ -254,7 +275,7 @@ The Company's [shareholders' agreement | operating agreement] [requires | permit
 
 **Income Taxes**
 
-[COMPANY NAME] is a [limited liability company | partnership] treated as a [partnership | disregarded entity] for federal income tax purposes. As such, the Company is not subject to federal income tax. The Company's taxable income or loss is allocated to its [members | partners] in accordance with the [Operating Agreement | Partnership Agreement].
+[COMPANY NAME] is a [limited liability company | partnership] treated as a [partnership | disregarded entity] for federal income tax purposes. As such, the Company is generally not subject to federal income tax. The Company's taxable income or loss is [allocated to its members or partners in accordance with the Operating Agreement or Partnership Agreement | reported by its sole member].
 
 {IF STATE TAXES APPLY:}
 The Company is subject to certain state and local taxes, including [franchise tax | gross receipts tax | entity-level income tax]. Tax expense was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
@@ -277,7 +298,7 @@ Tax distributions are calculated based on the [highest individual marginal tax r
 
 The Company is subject to taxation as a pass-through entity for federal purposes but evaluates uncertain tax positions related to the characterization and allocation of income and deductions. As of [DATE], the Company has no uncertain tax positions requiring recognition or disclosure.
 
-The Company's federal and state [partnership | LLC] information returns remain open for examination for tax years [YEARS].
+The Company's federal and state [partnership | LLC] information returns remain open for examination for tax years [YEARS]. {A disregarded entity files no return of its own; describe the owner's return instead.}
 
 ---
 
@@ -355,6 +376,25 @@ All deferred tax assets and liabilities are classified as noncurrent in accordan
 
 ---
 
+## Income Taxes Paid
+
+### Template: Income Taxes Paid by Jurisdiction
+
+**Income Taxes Paid**
+
+Income taxes paid, net of refunds received, were as follows:
+
+|  | [YEAR] | [PRIOR YEAR] |
+|--|--------|--------------|
+| Federal | $[AMOUNT] | $[AMOUNT] |
+| State | [AMOUNT] | [AMOUNT] |
+| Foreign | [AMOUNT] | [AMOUNT] |
+| **Total income taxes paid, net** | **$[AMOUNT]** | **$[AMOUNT]** |
+
+{List separately each individual jurisdiction that meets the ASU 2023-09 threshold. Read the threshold in the ASU itself. If ASU 2023-09 is adopted prospectively, the prior year may keep its previous disclosures.}
+
+---
+
 ## Income Tax Receivable/Payable
 
 ### Template: Current Tax Balances
@@ -385,6 +425,6 @@ The Company is subject to various federal and state tax audits and examinations.
 | Interest and penalties | [AMOUNT] | [AMOUNT] |
 | **Total** | **$[AMOUNT]** |  |
 
-It is reasonably possible that the total amount of unrecognized tax benefits could change within the next twelve months by $[AMOUNT] due to [settlements with taxing authorities | lapse of statute of limitations | resolution of audit issues].
+*ASU 2023-09 removed the requirement to estimate how much unrecognized tax benefits could change over the next twelve months. Delete that sentence when it appears in older notes.*
 
 ---

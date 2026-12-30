@@ -1,5 +1,7 @@
 # Work-in-Progress (WIP) Schedules
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The Work-in-Progress (WIP) schedule is the most critical financial report for construction companies. It summarizes the status of all active contracts, calculates revenue recognition, and determines contract assets and liabilities.
@@ -21,10 +23,10 @@ The Work-in-Progress (WIP) schedule is the most critical financial report for co
 |--------|-------------|--------|
 | Job Number | Unique project identifier | Job master file |
 | Job Name | Project description | Contract |
-| Contract Amount | Total contract price | Original + change orders |
+| Contract Amount | Transaction price | Original + approved change orders, plus unapproved amounts only to the extent they pass the ASC 606 constraint |
 | Estimated Total Cost | Current cost estimate | Cost estimate |
 | Cost to Date | Actual costs incurred | Job cost ledger |
-| Estimated Cost to Complete | Remaining costs | Estimate - costs to date |
+| Estimated Cost to Complete | Remaining costs | Fresh estimate by the project manager each period. Do not just subtract costs to date from the old budget; that hides overruns |
 | Percent Complete | Progress measure | Costs to date / Total estimated |
 | Earned Revenue | Revenue recognized | % complete × contract |
 | Billings to Date | Total billed | Billing records |
@@ -49,24 +51,24 @@ The Work-in-Progress (WIP) schedule is the most critical financial report for co
 ```
 COMPANY NAME
 WORK IN PROGRESS SCHEDULE
-As of December 31, 2024
+As of December 31, 2026
 
                                                                               Earned    Billings   Over/(Under)  Gross    Gross
 Job #    Job Name          Contract    Est Total   Cost to    Est to    %     Revenue   to Date    Billings      Profit   Profit%
                            Amount      Cost        Date       Complete  Compl
 ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-2024-001 ABC Office Bldg   $5,350,000  $4,600,000  $4,125,000 $475,000  89.7% $4,796,875 $4,650,000 ($146,875)   $671,875  14.0%
-2024-002 XYZ Warehouse     $3,200,000  $2,750,000  $1,925,000 $825,000  70.0% $2,240,000 $2,400,000  $160,000    $315,000  14.1%
-2024-003 Highway Bridge    $8,500,000  $7,400,000  $5,180,000 $2,220,000 70.0% $5,950,000 $5,750,000 ($200,000)  $770,000  12.9%
-2024-004 School Renovation $2,100,000  $1,850,000  $1,480,000 $370,000  80.0% $1,680,000 $1,890,000  $210,000    $200,000  11.9%
-2024-005 Medical Center    $12,000,000 $10,200,000 $3,060,000 $7,140,000 30.0% $3,600,000 $3,200,000 ($400,000)  $540,000  15.0%
+2026-001 ABC Office Bldg   $5,350,000  $4,600,000  $4,125,000 $475,000  89.7% $4,797,554 $4,650,000 ($147,554)   $672,554  14.0%
+2026-002 XYZ Warehouse     $3,200,000  $2,750,000  $1,925,000 $825,000  70.0% $2,240,000 $2,400,000  $160,000    $315,000  14.1%
+2026-003 Highway Bridge    $8,500,000  $7,400,000  $5,180,000 $2,220,000 70.0% $5,950,000 $5,750,000 ($200,000)  $770,000  12.9%
+2026-004 School Renovation $2,100,000  $1,850,000  $1,480,000 $370,000  80.0% $1,680,000 $1,890,000  $210,000    $200,000  11.9%
+2026-005 Medical Center    $12,000,000 $10,200,000 $3,060,000 $7,140,000 30.0% $3,600,000 $3,200,000 ($400,000)  $540,000  15.0%
 ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-TOTALS                     $31,150,000 $26,800,000 $15,770,000 $11,030,000     $18,266,875 $17,890,000 ($376,875) $2,496,875
+TOTALS                     $31,150,000 $26,800,000 $15,770,000 $11,030,000     $18,267,554 $17,890,000 ($377,554) $2,497,554
 
 SUMMARY:
-  Total Underbillings (Contract Assets):    $746,875
+  Total Underbillings (Contract Assets):    $747,554
   Total Overbillings (Contract Liabilities): $370,000
-  Net Underbillings:                        $376,875
+  Net Underbillings:                        $377,554
 ```
 
 ## WIP Calculations
@@ -99,7 +101,7 @@ Earned Revenue = % Complete × Total Contract Amount
 Example:
 % Complete: 89.67%
 Contract Amount: $5,350,000
-Earned Revenue = 89.67% × $5,350,000 = $4,796,875
+Earned Revenue = 89.67% × $5,350,000 = $4,797,554 (unrounded %)
 ```
 
 ### Over/Under Billings Calculation
@@ -114,9 +116,9 @@ Overbilling (Contract Liability):
   Amount = Billings - Earned Revenue
 
 Example 1 - Underbilling:
-  Earned Revenue: $4,796,875
+  Earned Revenue: $4,797,554
   Billings to Date: $4,650,000
-  Underbilling: $146,875 (Asset)
+  Underbilling: $147,554 (Asset)
 
 Example 2 - Overbilling:
   Earned Revenue: $2,240,000
@@ -130,9 +132,9 @@ Example 2 - Overbilling:
 Gross Profit to Date = Earned Revenue - Costs to Date
 
 Example:
-Earned Revenue: $4,796,875
+Earned Revenue: $4,797,554
 Costs to Date: $4,125,000
-Gross Profit: $671,875 (14.0%)
+Gross Profit: $672,554 (14.0%)
 ```
 
 ## WIP Analysis and Interpretation
@@ -156,10 +158,12 @@ Track WIP metrics over time:
 
 | Metric | Q1 | Q2 | Q3 | Q4 | Trend |
 |--------|----|----|----|----|-------|
-| Net Underbillings | $250K | $320K | $290K | $377K | ↑ |
+| Net Underbillings | $250K | $320K | $290K | $378K | ↑ |
 | Avg GP % | 12.5% | 13.1% | 13.8% | 14.0% | ↑ |
 | Backlog | $18M | $22M | $25M | $28M | ↑ |
 | Jobs with Fade | 2 | 1 | 3 | 2 | → |
+
+Illustrative. Backlog here includes signed contracts that have not started, so it is larger than the unearned balance on the schedule above.
 
 ### Red Flags in WIP
 
@@ -168,6 +172,7 @@ Track WIP metrics over time:
 | Significant underbillings | Cash flow issue, aggressive revenue | Review billing practices |
 | Large overbillings | Potential future revenue decline | Assess earned profit |
 | Jobs with 0% profit | Breakeven or loss | Review estimates |
+| Total estimated cost above contract amount | Loss contract | Recognize the full expected loss now: provision = total loss × (1 - % complete) (ASC 605-35-25-45) |
 | High % complete, low billings | Collection risk | Accelerate billing |
 | Declining GP percentages | Estimating problems | Analyze fade |
 | Stale jobs (no activity) | Project issues | Investigate status |
@@ -196,20 +201,23 @@ Dr. Cash/Accounts Receivable                  XXX
 **To record monthly WIP adjustment:**
 ```
 Prior Month Earned Revenue: $4,500,000
-Current Month Earned Revenue: $4,796,875
-Revenue to Recognize: $296,875
+Current Month Earned Revenue: $4,797,554
+Revenue to Recognize: $297,554
+Billed This Month: $250,000
+Underbilling: $100,000 last month, $147,554 now (change $47,554)
 
-Dr. Costs in Excess of Billings              $146,875
-Dr. Accounts Receivable                       150,000
-    Cr. Contract Revenue                           $296,875
+Dr. Costs in Excess of Billings              $ 47,554
+Dr. Accounts Receivable                       250,000
+    Cr. Contract Revenue                           $297,554
 ```
+Record only the **change** in the underbilling. Debiting the full ending balance every month double counts.
 
 ## WIP Schedule Variations
 
 ### Detailed WIP with Cost Breakdown
 
 ```
-Job: 2024-001 ABC Office Building
+Job: 2026-001 ABC Office Building
 
                         Budget      Actual     Variance    Est to      Total Est
 Cost Category                       to Date                Complete    at Compl
@@ -217,40 +225,41 @@ Cost Category                       to Date                Complete    at Compl
 Direct Labor           $450,000    $425,000    $25,000    $50,000    $475,000
 Labor Burden           $168,750    $159,375    $9,375     $18,750    $178,125
 Materials              $850,000    $890,000    ($40,000)  $85,000    $975,000
-Subcontractors       $2,400,000  $2,200,000   $200,000   $275,000  $2,475,000
+Subcontractors       $2,400,000  $2,000,000   $400,000   $275,000  $2,275,000
 Equipment              $175,000    $165,000    $10,000    $20,000    $185,000
 Other Direct           $250,000    $245,625    $4,375     $20,000    $265,625
 Job Overhead           $206,250    $240,000    ($33,750)  $6,250     $246,250
 ─────────────────────────────────────────────────────────────────────────────────
-Total                $4,500,000  $4,325,000   $175,000   $475,000  $4,800,000
+Total                $4,500,000  $4,125,000   $375,000   $475,000  $4,600,000
 ```
 
 ### Summary WIP by Project Manager
 
 ```
 PROJECT MANAGER SUMMARY
-As of December 31, 2024
+As of December 31, 2026
 
                       # of    Contract     Earned      Gross      GP%
 Project Manager      Jobs     Value        Revenue     Profit
 ────────────────────────────────────────────────────────────────────
-John Smith            5      $18,500,000  $12,250,000  $1,750,000  14.3%
-Jane Doe              4      $12,650,000   $6,016,875    $746,875  12.4%
+John Smith            3      $15,950,000  $12,427,554  $1,642,554  13.2%
+Jane Doe              2      $15,200,000   $5,840,000    $855,000  14.6%
 ────────────────────────────────────────────────────────────────────
-Company Total         9      $31,150,000  $18,266,875  $2,496,875  13.7%
+Company Total         5      $31,150,000  $18,267,554  $2,497,554  13.7%
 ```
 
 ### WIP with Retainage Tracking
 
 ```
                                              Retainage
-Job        Earned     Billed     Collected   Receivable   Net A/R
+Job        Earned     Billed     Collected   Receivable   Total Uncollected
 ─────────────────────────────────────────────────────────────────────
-2024-001   $4,796,875 $4,650,000 $4,185,000  $465,000    $465,000
-2024-002   $2,240,000 $2,400,000 $2,040,000  $240,000    $360,000
+2026-001   $4,797,554 $4,650,000 $4,185,000  $465,000    $465,000
+2026-002   $2,240,000 $2,400,000 $2,040,000  $240,000    $360,000
 ─────────────────────────────────────────────────────────────────────
-Total      $7,036,875 $7,050,000 $6,225,000  $705,000    $825,000
+Total      $7,037,554 $7,050,000 $6,225,000  $705,000    $825,000
 ```
+Total uncollected includes the retainage. Retainage that still depends on completion or acceptance is presented in the job's net contract asset or liability, not as a receivable ([FASB staff paper, April 2025](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf)).
 
 ## WIP Best Practices
 
@@ -282,6 +291,8 @@ Total      $7,036,875 $7,050,000 $6,225,000  $705,000    $825,000
    - Executive approval
 
 ### Documentation Requirements
+
+Retention periods are examples of company policy, not legal minimums. Check your contracts, tax rules, and your state's time limits for construction claims, which can run many years after completion.
 
 | Document | Purpose | Retention |
 |----------|---------|-----------|

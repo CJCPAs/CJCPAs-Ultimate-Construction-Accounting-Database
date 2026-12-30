@@ -1,6 +1,8 @@
 # C. Current Liabilities
 
-## Complete Guide to Construction Company Current Liabilities
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
+## Guide to Construction Company Current Liabilities
 
 ---
 
@@ -31,7 +33,7 @@ Construction companies often have significant current liabilities because:
 
 **Bonding and Surety:**
 Sureties closely monitor current liabilities when determining bonding capacity:
-- Working capital ratio
+- Working capital (current assets less current liabilities)
 - Current ratio
 - Debt-to-equity ratio
 
@@ -66,7 +68,7 @@ Amounts owed to suppliers and subcontractors for materials, labor, and services.
 
 **Accounting Treatment:**
 - Pay-when-paid: Record liability when work performed
-- Pay-if-paid: May defer recognition (check state law)
+- Pay-if-paid: Still record the cost and the liability as the sub performs. The clause affects when, or whether, payment is due; it does not erase the cost of work already done. Leaving it out overstates profit and understates liabilities. Some states do not enforce these clauses, so get legal advice before relying on one
 
 ---
 
@@ -159,8 +161,10 @@ Dr. Cost of Revenue - Subcontract       100,000
 
 | When Due | Classification |
 |----------|----------------|
-| Within 12 months | Current Liability |
-| Beyond 12 months | Long-Term Liability |
+| Within 12 months (or the operating cycle, if longer) | Current Liability |
+| Beyond that | Long-Term Liability |
+
+Use the same policy for retention payable as for retention receivable.
 
 **Practical Approach:**
 Most contractors classify as current if:
@@ -292,7 +296,7 @@ The WIP schedule calculates earned vs. billed. Overbillings are the result when 
 
 **Standard (Current Liability):**
 ```
-Billings in Excess of Costs and Estimated Earnings    $350,000
+Billings in Excess of Costs and Estimated Earnings    $450,000
 ```
 
 **With Note Disclosure (same as underbillings):**
@@ -335,7 +339,7 @@ Expenses incurred but not yet paid or invoiced:
 | Accrual | Typical Basis |
 |---------|---------------|
 | Utilities | Prior month usage |
-| Audit/Accounting fees | Estimated annual fee |
+| Audit/Accounting fees | Work performed to date (do not accrue audit work that has not been done yet) |
 | Legal fees | Work performed |
 | Consulting fees | Work performed |
 | Property taxes | Pro-rata annual amount |
@@ -357,7 +361,7 @@ Dr. Accrued Expenses                     2,500
     Cr. Cash                                     2,500
 ```
 
-**Accrue Audit Fee:**
+**Accrue Professional Fees (work performed before year-end, not yet billed):**
 ```
 Dr. Professional Fees                   15,000
     Cr. Accrued Expenses                        15,000
@@ -402,10 +406,11 @@ Wages earned but not yet paid, plus related employer taxes:
 
 ### Vacation/PTO Accrual
 
-**GAAP Requirement:** Accrue vacation if it:
-1. Vests or accumulates
-2. Payment is probable
-3. Amount can be estimated
+**GAAP Requirement (ASC 710-10-25-1):** Accrue vacation if ALL are met:
+1. It relates to services employees have already performed
+2. The right vests or accumulates
+3. Payment is probable
+4. The amount can be reasonably estimated
 
 **Example:**
 - Employee earns 2 weeks vacation/year
@@ -429,6 +434,7 @@ Dr. Salaries Expense - G&A              25,000
 Dr. Payroll Tax Expense                  5,355
     Cr. Accrued Payroll Taxes                    5,355
 ```
+This is 7.65% of the $70,000 above. Charge the part on job labor to the jobs ($45,000 × 7.65% = $3,442.50) and the rest to G&A.
 
 **Accrue Vacation:**
 ```
@@ -524,10 +530,11 @@ Dr. Interest Expense                     2,500
 - Subject to demand or short notice
 - Intended for short-term use
 
-**However, if:**
-- Multi-year commitment exists
-- No intent to pay within 12 months
-- **Could be partially non-current**
+**Could be non-current if:**
+- A multi-year commitment extends more than one year past the balance sheet date, **and**
+- The lender cannot call the balance or stop the facility within that year except for objectively measurable violations
+
+Wanting to keep the balance outstanding is not enough. If the agreement combines a lockbox that pays down the line with a subjective acceleration clause ("material adverse change"), the balance is generally current (ASC 470-10-45). Read the loan agreement.
 
 ---
 
@@ -583,6 +590,8 @@ CURRENT LIABILITIES:
 LONG-TERM LIABILITIES:
   Notes Payable, net of current portion      $475,000
 ```
+
+**Covenant violations:** if a covenant was broken at year-end and the lender can demand payment, the **whole** loan is generally current, unless the lender waives its right for more than one year (or the operating cycle, if longer) (ASC 470-10-45-11). Get the waiver in writing before the financial statements are issued.
 
 ---
 
@@ -647,18 +656,19 @@ Current liabilities not fitting other categories:
 
 | Item | Description |
 |------|-------------|
-| **Customer Deposits** | Prepayments before work starts |
+| **Customer Deposits** | Prepayments before work starts (a contract liability under ASC 606) |
 | **Sales Tax Payable** | Collected but not remitted |
 | **Warranty Reserve** | Estimated warranty costs |
 | **Deferred Revenue** | Non-contract deposits |
 | **Due to Shareholders** | Loans from owners |
 | **Insurance Premium Payable** | Workers' comp audit adjustment |
+| **Operating Lease Liabilities - Current** | Next 12 months' portion of the lease liability (ASC 842) |
 
 ---
 
 ### Warranty Reserve
 
-**For contractors offering warranties:**
+**For contractors offering standard warranties that the work meets specifications.** (An extended warranty the customer can buy separately is its own performance obligation; defer that revenue instead.) If the cost is included in the job's estimated costs, do not accrue it a second time.
 
 **Estimate based on:**
 - Historical warranty claims

@@ -1,6 +1,8 @@
 # C. Operating Expenses
 
-## Complete Guide to Construction Company G&A and Overhead
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
+## Guide to Construction Company G&A and Overhead
 
 ---
 
@@ -35,7 +37,8 @@ Also called:
 
 **The Test:** Can this cost be directly traced to a specific job?
 - YES → Direct Cost (Cost of Revenue)
-- NO → G&A (Operating Expense)
+- NO, but it supports jobs in general (shared superintendent, equipment shop, workers' comp on field labor) → Indirect contract cost: allocate to jobs, report in Cost of Revenue
+- NO, and it runs the company → G&A (Operating Expense)
 
 ---
 
@@ -55,7 +58,7 @@ Also called:
 
 ### G&A as Percentage of Revenue
 
-**Industry Benchmarks:**
+**Illustrative ranges** (rough estimates, not survey data; for published figures use a source such as CFMA's Construction Financial Benchmarker):
 
 | Company Size | Typical G&A % |
 |--------------|---------------|
@@ -89,7 +92,7 @@ Also called:
 - Surety scrutiny of officer compensation
 - Related party considerations
 
-**Journal Entry:**
+**Journal Entry** (two officers at $100,000 each):
 ```
 Dr. Officers' Salaries                  200,000
 Dr. Payroll Taxes - Officers             15,300
@@ -114,9 +117,9 @@ Dr. Payroll Taxes - Officers             15,300
 
 **Journal Entry:**
 ```
-Dr. Office Salaries                     150,000
-    Cr. Cash                                   125,000
-    Cr. Payroll Tax Liabilities                 25,000
+Dr. Office Salaries                     175,000
+    Cr. Cash                                   145,000
+    Cr. Payroll Tax Liabilities                 30,000
 ```
 
 ---
@@ -126,10 +129,12 @@ Dr. Office Salaries                     150,000
 **Employer Payroll Taxes:**
 | Tax | Rate | Cap |
 |-----|------|-----|
-| Social Security | 6.2% | $160,200 (2023) |
+| Social Security | 6.2% | $184,500 (2026); $192,300 (2027) |
 | Medicare | 1.45% | None |
-| FUTA | 0.6% | $7,000 |
+| FUTA | 0.6% (2.1% in California for 2026) | $7,000 |
 | SUTA | Varies | Varies by state |
+
+Sources: [2027 wage base, Journal of Accountancy](https://www.journalofaccountancy.com/news/2026/oct/social-security-wage-base-and-cola-announced-for-2027/); [Form 940 instructions](https://www.irs.gov/instructions/i940).
 
 **Benefits:**
 - Health insurance
@@ -270,7 +275,7 @@ Dr. Insurance Expense - G&A               3,750
 
 **Definition:** Coverage for employee injuries.
 
-**Note:** May be allocated to jobs based on labor, or kept in G&A.
+**Note:** Premium on field labor is a job cost. Allocate it to jobs through the labor burden rate. Only the premium on office staff belongs in G&A. The entry below shows the G&A side only.
 
 **Initial Premium:**
 ```
@@ -462,6 +467,8 @@ Dr. Computer and Software                25,000
 
 **Note:** Job-specific travel = Direct Cost
 
+**Tax note:** Keep entertainment and meals in separate accounts. Client entertainment is generally not deductible for federal tax, and business meals are generally limited to 50%.
+
 **Journal Entry:**
 ```
 Dr. Travel and Entertainment             12,000
@@ -496,7 +503,7 @@ GENERAL AND ADMINISTRATIVE EXPENSES:
 - Non-job-specific vehicles
 - Leasehold improvements
 
-**Note:** Job-specific equipment depreciation may be Direct Cost.
+**Note:** Depreciation on equipment used on jobs is a contract cost and belongs in Cost of Revenue.
 
 **Journal Entry:**
 ```
@@ -511,10 +518,11 @@ Dr. Depreciation Expense - G&A           45,000
 **Definition:** Allocation of intangible asset cost over useful life.
 
 **Examples:**
-- Goodwill (if impaired)
+- Goodwill, only if a private company elected the amortization alternative (ASU 2014-02); otherwise goodwill is tested for impairment, not amortized
 - Non-compete agreements
-- Software development costs
-- Organizational costs
+- Capitalized internal-use software costs
+
+Organizational and start-up costs are **expensed as incurred** under GAAP (ASC 720-15), even though tax law may amortize them.
 
 **Journal Entry:**
 ```
@@ -536,19 +544,19 @@ GENERAL AND ADMINISTRATIVE EXPENSES:
 
 ## 7. Other G&A Expenses
 
-### Bad Debt Expense
+### Credit Loss Expense (Bad Debt Expense)
 
-**Definition:** Estimated uncollectible receivables.
+**Definition:** Change in expected credit losses on receivables and contract assets (ASC 326, CECL). See [Allowance for Credit Losses](../../02-Balance-Sheet-Line-Items/A-Current-Assets/README.md#2-contract-receivables) for the 2026 simplification.
 
 **Methods:**
-- Percentage of receivables
+- Loss rate (percentage of receivables), adjusted for current and expected conditions
 - Aging method
 - Specific identification
 
 **Journal Entry:**
 ```
-Dr. Bad Debt Expense                     15,000
-    Cr. Allowance for Doubtful Accounts         15,000
+Dr. Credit Loss Expense                  15,000
+    Cr. Allowance for Credit Losses             15,000
 ```
 
 ---
@@ -668,7 +676,7 @@ Dr. Contributions                         5,000
 
 ```
 GENERAL AND ADMINISTRATIVE EXPENSES:
-  Bad Debt Expense                        $15,000
+  Credit Loss Expense                     $15,000
   Dues and Subscriptions                    8,000
   Training and Education                   10,000
   Licenses and Permits                      5,000
@@ -696,11 +704,13 @@ GENERAL AND ADMINISTRATIVE EXPENSES:
   Computer and Software                     25,000
   Travel and Entertainment                  12,000
   Depreciation                              45,000
-  Bad Debt Expense                          15,000
+  Credit Loss Expense                       15,000
   Other G&A Expenses                        61,700
                                         ───────────
     TOTAL G&A EXPENSES                  $1,000,000
 ```
+
+*Illustrative. "Other G&A Expenses" is a combined line and does not tie to each sample entry above.*
 
 ---
 

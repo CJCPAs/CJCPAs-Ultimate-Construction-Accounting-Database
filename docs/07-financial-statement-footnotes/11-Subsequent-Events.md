@@ -1,8 +1,12 @@
 # Subsequent Events Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
-ASC 855, Subsequent Events, requires entities to evaluate events occurring after the balance sheet date through the date the financial statements are issued (or available to be issued) and to disclose the date through which subsequent events were evaluated.
+ASC 855, Subsequent Events, requires entities to evaluate events occurring after the balance sheet date through the date the financial statements are issued (or available to be issued) and, except for SEC filers, to disclose the date through which subsequent events were evaluated.
+
+> **Drafting note:** The question is when the *underlying condition* arose, not when the news arrived. A lawsuit over last year's work that settles in February, or a customer that was already failing at year-end and files in March, is a recognized event. Sorting it as nonrecognized leaves the year-end balance sheet misstated.
 
 ---
 
@@ -33,9 +37,9 @@ The Company has evaluated subsequent events through [DATE], the date the financi
 {CHOOSE ONE:}
 
 *For SEC Filers or Public Entities:*
-The Company has evaluated subsequent events through [DATE], the date the financial statements were issued.
+The Company has evaluated subsequent events through the date the financial statements were issued. {SEC filers are not required to state the date (ASU 2010-09). Conduit bond obligors with publicly traded debt that are not SEC filers also evaluate through issuance, and do state the date.}
 
-*For Non-Public Entities:*
+*For Other Entities:*
 The Company has evaluated subsequent events through [DATE], the date the financial statements were available to be issued.
 
 ---
@@ -46,7 +50,9 @@ The Company has evaluated subsequent events through [DATE], the date the financi
 
 **Subsequent Events - Receivable Collection**
 
-Subsequent to year-end, the Company collected $[AMOUNT] on an account receivable that was fully reserved at [DATE]. The allowance for doubtful accounts has been adjusted to reflect this collection.
+Subsequent to year-end, the Company collected $[AMOUNT] on an account receivable that was fully reserved at [DATE]. The allowance for credit losses at [DATE] has been adjusted to reflect this collection.
+
+> **Drafting note:** For current receivables and current contract assets, an entity that is not a public business entity may elect to consider collections after year-end if it also elects the practical expedient in [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf). It must disclose the date through which collections were evaluated. Without the election, consider whether the collection tells you about conditions that existed at the balance sheet date.
 
 ---
 
@@ -66,7 +72,7 @@ On [DATE], subsequent to year-end, the Company settled litigation with [PLAINTIF
 
 **Subsequent Events - Contract Loss**
 
-Subsequent to year-end, the Company received revised cost estimates on [PROJECT NAME] indicating that the contract will result in a loss at completion. The estimated loss of $[AMOUNT] has been recognized in the accompanying financial statements as of [DATE].
+Subsequent to year-end, the Company received revised cost estimates on [PROJECT NAME] indicating that the contract will result in a loss at completion. The revised estimates reflect conditions that existed at [DATE]. The estimated loss of $[AMOUNT] has been recognized in the accompanying financial statements as of [DATE].
 
 ---
 
@@ -74,7 +80,7 @@ Subsequent to year-end, the Company received revised cost estimates on [PROJECT 
 
 **Subsequent Events - Customer Bankruptcy**
 
-On [DATE], subsequent to year-end, [CUSTOMER NAME], a customer of the Company, filed for bankruptcy protection. At [DATE], the Company had accounts receivable from this customer of $[AMOUNT]. Based on information available subsequent to year-end, the Company has increased its allowance for doubtful accounts by $[AMOUNT] to reflect the estimated uncollectible amount.
+On [DATE], subsequent to year-end, [CUSTOMER NAME], a customer of the Company, filed for bankruptcy protection. At [DATE], the Company had accounts receivable from this customer of $[AMOUNT]. Based on information available subsequent to year-end, the Company has increased its allowance for credit losses at [DATE] by $[AMOUNT] to reflect the estimated uncollectible amount, because the customer's financial condition had deteriorated before that date. {If the failure was caused by an event after year-end, such as a fire, evaluate it as a nonrecognized event instead. Also evaluate the customer's contract assets.}
 
 ---
 
@@ -82,7 +88,7 @@ On [DATE], subsequent to year-end, [CUSTOMER NAME], a customer of the Company, f
 
 **Subsequent Events - Asset Impairment**
 
-Subsequent to year-end, the Company determined that certain [equipment | assets] were impaired based on events that existed at [DATE]. An impairment charge of $[AMOUNT] has been recognized in the accompanying financial statements.
+Subsequent to year-end, the Company determined that certain [equipment | assets] were impaired based on conditions that existed at [DATE]. An impairment charge of $[AMOUNT] has been recognized in the accompanying financial statements.
 
 ---
 
@@ -99,6 +105,8 @@ The Company entered into a new credit agreement with [BANK NAME] providing for a
 
 *Refinancing:*
 The Company refinanced its existing debt with [BANK NAME], resulting in [reduced interest rates | extended maturity | modified covenants]. The refinancing [will | will not] result in a gain or loss on extinguishment of debt.
+
+{State the effect on the year-end classification of the debt. See [Debt and Borrowings](07-Debt-Borrowings.md#subsequent-refinancing).}
 
 ---
 
@@ -150,12 +158,14 @@ These awards will significantly increase the Company's backlog and are expected 
 
 ### Template 5: Contract Termination or Cancellation
 
+*If the dispute or default behind the termination existed at year-end, evaluate this as a recognized event and revisit the contract's estimated revenue and cost at the balance sheet date.*
+
 **Subsequent Events - Contract Termination**
 
 On [DATE], subsequent to year-end, [OWNER NAME] terminated the contract for [PROJECT NAME] for [convenience | cause | other reason]. The contract had a remaining value of approximately $[AMOUNT] at the date of termination.
 
 {IF TERMINATED FOR CAUSE:}
-The Company disputes the termination and intends to pursue all available remedies under the contract. The Company does not expect to incur material losses as a result of this termination.
+The Company disputes the termination and intends to pursue all available remedies under the contract. {SUPPORT OR DELETE:} The Company does not expect to incur material losses as a result of this termination. {OR:} The Company estimates a reasonably possible loss of $[AMOUNT] to $[AMOUNT].
 
 {IF TERMINATED FOR CONVENIENCE:}
 The Company expects to recover its costs incurred plus a reasonable profit under the termination for convenience provisions of the contract.
@@ -180,9 +190,11 @@ On [DATE], subsequent to year-end, [PLAINTIFF NAME] filed a lawsuit against the 
 
 ### Template 8: Litigation Resolved
 
+> **Use this only when the event behind the claim happened after the balance sheet date.** If the claim arose from events before year-end, a settlement before the statements are issued (or available to be issued) is a **recognized** event: adjust the year-end accrual and use [Template 2 under Recognized Events](#template-2-settlement-of-litigation). See [Deloitte's roadmap, 2.9](https://dart.deloitte.com/USDART/home/codification/liabilities/asc450-10/deloitte-s-roadmap-contingencies-loss-recoveries/chapter-2-loss-contingencies-commitments/2-9-subsequent-event-considerations).
+
 **Subsequent Events - Litigation Resolution**
 
-On [DATE], subsequent to year-end, the Company resolved litigation with [PARTY NAME] for $[AMOUNT]. This resolution was [within | outside] the range estimated at year-end. {IF DIFFERENT:} The Company expects to recognize a [charge | credit] of approximately $[AMOUNT] in the [first quarter | subsequent period] related to this resolution.
+On [DATE], subsequent to year-end, the Company resolved litigation with [PARTY NAME] for $[AMOUNT]. The litigation arose from [EVENT], which occurred on [DATE AFTER YEAR-END]. The Company expects to recognize a [charge | credit] of approximately $[AMOUNT] in the [first quarter | subsequent period] related to this resolution.
 
 ---
 
@@ -211,7 +223,9 @@ Subsequent to year-end, the Company announced the following management changes:
 
 **Subsequent Events - Debt Covenant Waiver/Amendment**
 
-On [DATE], subsequent to year-end, the Company [obtained a waiver | amended its credit agreement] regarding the [COVENANT NAME] covenant. Under the [waiver | amendment], [DESCRIPTION OF CHANGES].
+On [DATE], subsequent to year-end, the Company [obtained a waiver | amended its credit agreement] regarding the [COVENANT NAME] covenant. Under the [waiver | amendment], [DESCRIPTION OF CHANGES]. The debt of $[AMOUNT] is classified as [current | noncurrent] at [DATE] because [REASON].
+
+*A waiver has to meet specific conditions before the debt can stay noncurrent. See [Covenant Violation Disclosure](07-Debt-Borrowings.md#template-3-covenant-violation-disclosure).*
 
 ---
 
@@ -251,7 +265,9 @@ Subsequent to year-end, the Company [obtained additional financing | collected s
 - [DESCRIPTION OF EVENT 1]
 - [DESCRIPTION OF EVENT 2]
 
-As a result of these events, management believes the Company has sufficient resources to meet its obligations for the next twelve months.
+As a result of these events, management believes the Company has sufficient resources to meet its obligations for at least one year after the date the financial statements are [issued | available to be issued].
+
+*When management's plans alleviate substantial doubt, the conditions and plans must still be disclosed. See [Going Concern](16-Going-Concern.md).*
 
 ---
 

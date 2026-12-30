@@ -1,5 +1,7 @@
 # Compilation Procedures for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 While compilations do not require assurance procedures, the accountant must apply accounting and financial reporting expertise to assist management in presenting financial statements properly.
@@ -80,22 +82,22 @@ WIP SCHEDULE COMPILATION PROCEDURES
 
 ```
 SCHEDULE OF WORK IN PROGRESS
-As of December 31, 2024
+As of December 31, 2026
 (Compiled from Information Provided by Management)
 
                                         Est.    Costs    Est.to   Total    %      Earned    Billings   Over/
 Job     Description         Contract    Cost    To Date  Complt   Est Cost Compl  Revenue   To Date    (Under)
 ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-2024-01 Office Building    $2,500,000  $2,150,000  $1,850,000  $280,000  $2,130,000  86.9%  $2,171,361  $2,100,000  ($71,361)
-2024-02 Warehouse          $1,800,000  $1,550,000    $890,000  $650,000  $1,540,000  57.8%  $1,040,260  $1,150,000  $109,740
-2024-03 School Addition      $950,000    $825,000    $495,000  $320,000    $815,000  60.7%    $576,687    $540,000  ($36,687)
+2026-01 Office Building    $2,500,000  $2,150,000  $1,850,000  $280,000  $2,130,000  86.9%  $2,171,361  $2,100,000  ($71,361)
+2026-02 Warehouse          $1,800,000  $1,550,000    $890,000  $650,000  $1,540,000  57.8%  $1,040,260  $1,150,000  $109,740
+2026-03 School Addition      $950,000    $825,000    $495,000  $320,000    $815,000  60.7%    $576,994    $540,000  ($36,994)
 ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-TOTALS                     $5,250,000  $4,525,000  $3,235,000  $1,250,000  $4,485,000       $3,788,308  $3,790,000    $1,692
+TOTALS                     $5,250,000  $4,525,000  $3,235,000  $1,250,000  $4,485,000       $3,788,615  $3,790,000    $1,385
 
 Summary:
-Underbillings (Contract Assets):     $108,048
+Underbillings (Contract Assets):     $108,355
 Overbillings (Contract Liabilities): $109,740
-Net Overbillings:                      $1,692
+Net Overbillings:                      $1,385
 ```
 
 ## Compiling Financial Statements
@@ -107,7 +109,7 @@ Construction-specific items to address:
 | Account | Compilation Consideration |
 |---------|--------------------------|
 | Contract Assets | Underbillings from WIP |
-| Retainage Receivable | Separately presented |
+| Retainage Withheld by Owners | Receivable only if waiting on the passage of time; if conditional on completion or acceptance, part of the net contract asset or liability |
 | Contract Liabilities | Overbillings from WIP |
 | Retainage Payable | Separately presented |
 | Equipment | Proper depreciation |
@@ -119,7 +121,7 @@ Construction-specific items to address:
 | Contract Revenue | Per WIP calculation |
 | Cost of Revenue | Direct job costs |
 | Gross Profit | By job if supplementary |
-| Equipment Income | Internal charges |
+| Equipment Income | Eliminate internal charges to jobs; show only income from outside parties |
 
 ### Cash Flow Considerations
 
@@ -220,7 +222,7 @@ C. Financial Statements
 
 D. Report
    □ Compilation report
-   □ Management acknowledgment
+   □ Management acknowledgment (optional)
 ```
 
 ### Working Paper Organization
@@ -247,7 +249,8 @@ C-3      Equipment schedule
 
 D        Report
 D-1      Compilation report
-D-2      Representation letter
+D-2      Representation letter (optional; not
+         required for a compilation)
 ```
 
 ## Assistance with Adjusting Entries
@@ -262,17 +265,18 @@ D-2      Representation letter
 
 ### Documentation
 
-Document proposed adjustments and ensure management approves.
+Document proposed adjustments and ensure management approves. Proposing entries for a client is a nonattest service: to stay independent, meet the general requirements of the AICPA Code (management takes responsibility and designates someone with suitable skill, knowledge, or experience, and the understanding is documented).
 
 ```
 ADJUSTING ENTRY DOCUMENTATION
 
 Entry #1: WIP Adjustment
-Dr. Contract Assets (Underbillings)    $108,048
-Dr. Contract Liabilities (Overbillings) $109,740
-    Cr. Billings in Excess                       $109,740
-    Cr. Costs in Excess                          $108,048
-To record WIP schedule balances
+(Ledger shows billings of $3,790,000 as revenue; earned is $3,788,615)
+
+Dr. Contract Assets (Underbillings)    $108,355
+Dr. Contract Revenue                     $1,385
+    Cr. Contract Liabilities (Overbillings)      $109,740
+To adjust billings-basis revenue to earned revenue per WIP schedule
 
 Entry #2: Depreciation
 Dr. Depreciation Expense               $45,000

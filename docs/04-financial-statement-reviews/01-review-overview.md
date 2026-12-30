@@ -1,5 +1,7 @@
 # Financial Statement Review Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Introduction
 
 A financial statement review provides limited assurance that there are no material modifications needed for financial statements to conform with GAAP. Reviews are less extensive than audits but more involved than compilations.
@@ -9,7 +11,10 @@ A financial statement review provides limited assurance that there are no materi
 ### SSARS Framework
 
 Statements on Standards for Accounting and Review Services (SSARS) govern reviews:
-- **SSARS No. 21:** Clarification and recodification
+- **SSARS No. 21:** Clarification and recodification (created the AR-C sections)
+- **SSARS No. 25:** Requires the accountant to determine and use materiality in a review and permits adverse conclusions (periods ending on or after December 15, 2021; [text](https://assets.ctfassets.net/rb9cdnjh59cm/5BMOcgkNedJtTs90b7cnrs/b6d98fb77d96db625e9154050be92e2e/92317096_ssars-25.pdf))
+- **SSARS No. 26:** Quality management at the engagement level (periods beginning on or after December 15, 2025; [text](https://assets.ctfassets.net/rb9cdnjh59cm/3de2ucl8GiBDR19TLMp9yP/f38dfa742630038cbf1e63ca4a167065/ssars-26.pdf))
+- **SSARS No. 27:** Narrows when AR-C 70 (preparation) applies in consulting engagements (periods ending on or after December 15, 2026); it does not change reviews ([at a glance](https://assets.ctfassets.net/rb9cdnjh59cm/7j88rWPDLzBcvLTgiG7HKr/e69117484a0151047e348eb768524b87/ssars-27-at-a-glance.pdf))
 - **AR-C Section 90:** Review of Financial Statements
 - **AR-C Section 60:** General Principles
 
@@ -67,10 +72,14 @@ REVIEW ENGAGEMENT LETTER ELEMENTS
 | Procedure | Description |
 |-----------|-------------|
 | Understanding | Obtain understanding of industry and entity |
+| Materiality | Determine materiality for the financial statements as a whole; use it to design procedures and evaluate results |
 | Analytical Procedures | Identify unusual items requiring inquiry |
 | Inquiries | Ask management about financial statements |
 | Reading Financial Statements | Assess appropriateness of presentation |
 | Additional Procedures | If aware of possible material misstatement |
+| Written Representations | Obtain a signed management representation letter dated as of the review report date, covering all periods presented |
+
+If the accountant cannot obtain enough review evidence to form a conclusion, or management refuses required representations, no review report is issued and the accountant should withdraw. A qualified conclusion is for GAAP departures, not scope limitations.
 
 ### Construction-Specific Inquiries
 
@@ -118,10 +127,12 @@ Related Parties:
 Minimum documentation:
 1. Engagement letter
 2. Understanding of entity and industry
-3. Analytical procedures performed
-4. Inquiries made and responses
-5. Communications with management
-6. Review report
+3. Materiality and how it was determined
+4. Analytical procedures performed
+5. Inquiries made and responses
+6. Communications with management
+7. Management representation letter
+8. Review report
 
 ## Comparison to Audit
 

@@ -1,5 +1,7 @@
 # Section 03: Income Statement Line Items
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Every Line Item of a Construction Company Income Statement - Explained in Detail
 
 ---
@@ -50,10 +52,13 @@ GENERAL AND ADMINISTRATIVE EXPENSES:
   Telephone and Communications                       XX,XXX
   Travel and Entertainment                           XX,XXX
   Depreciation                                       XX,XXX
-  Bad Debt Expense                                   XX,XXX
+  Credit Loss Expense                                XX,XXX
   Other G&A Expenses                                 XX,XXX
                                                 ───────────
     TOTAL G&A EXPENSES                                           X,XXX,XXX
+                                                               ───────────
+
+GAIN (LOSS) ON SALE OF EQUIPMENT                                    XX,XXX
                                                                ───────────
 
 INCOME FROM OPERATIONS                                             XXX,XXX
@@ -61,7 +66,6 @@ INCOME FROM OPERATIONS                                             XXX,XXX
 OTHER INCOME (EXPENSE):
   Interest Income                                     X,XXX
   Interest Expense                                  (XX,XXX)
-  Gain (Loss) on Sale of Equipment                   XX,XXX
   Other Income                                        X,XXX
                                                 ───────────
     TOTAL OTHER INCOME (EXPENSE)                                   (XX,XXX)
@@ -80,6 +84,8 @@ NET INCOME                                                     $   XXX,XXX
 
 ## Key Metrics and Ratios
 
+The ranges in this section are rough illustrations, not survey data. Compare yourself with a published source such as CFMA's Construction Financial Benchmarker or with your surety's peer data.
+
 ### Gross Profit Margin
 
 ```
@@ -88,7 +94,7 @@ Gross Profit % = ──────────────── × 100
                   Contract Revenue
 ```
 
-**Industry Benchmarks:**
+**Illustrative ranges:**
 | Contractor Type | Typical GP% |
 |----------------|-------------|
 | General Contractor | 8-15% |
@@ -106,7 +112,7 @@ Operating Margin % = ───────────────────�
                        Contract Revenue
 ```
 
-**Industry Benchmark:** 2-8%
+**Illustrative range:** 2-8%
 
 ---
 
@@ -118,7 +124,7 @@ Net Profit % = ──────────────── × 100
                Contract Revenue
 ```
 
-**Industry Benchmark:** 2-5%
+**Illustrative range:** 2-5%
 
 ---
 
@@ -130,7 +136,7 @@ G&A % = ──────────────────── × 100
          Contract Revenue
 ```
 
-**Industry Benchmark:** 5-12%
+**Illustrative range:** 5-12%
 
 ---
 
@@ -138,21 +144,21 @@ G&A % = ──────────────────── × 100
 
 ### What Goes to Cost of Revenue (Direct/Job Costs)
 
-**Rule:** If the cost can be directly traced to a specific job, it's a direct cost.
+**Rule:** If the cost can be directly traced to a specific job, it's a direct cost. If it supports several jobs, it is an **indirect contract cost**: allocate it to jobs and still report it in cost of revenue. Only costs of running the company are G&A.
 
-| Cost Type | Direct (COR) | Indirect (G&A) |
-|-----------|--------------|----------------|
-| Field labor working on job | ✓ | |
-| Superintendent on multiple jobs | | ✓ |
-| Materials installed on job | ✓ | |
-| Office supplies | | ✓ |
-| Subcontractor on job | ✓ | |
-| Equipment used on job | ✓ | |
-| Equipment depreciation (pool) | | ✓ |
-| Job-specific insurance | ✓ | |
-| General liability insurance | | ✓ |
-| Job trailer rental | ✓ | |
-| Office rent | | ✓ |
+| Cost Type | Direct (COR) | Allocated to jobs (COR) | G&A |
+|-----------|--------------|-------------------------|-----|
+| Field labor working on job | ✓ | | |
+| Superintendent on multiple jobs | | ✓ | |
+| Materials installed on job | ✓ | | |
+| Office supplies | | | ✓ |
+| Subcontractor on job | ✓ | | |
+| Equipment used on job | ✓ | | |
+| Equipment depreciation (pool) | | ✓ | |
+| Job-specific insurance | ✓ | | |
+| General liability insurance (premium based on field payroll or revenue) | | ✓ | |
+| Job trailer rental | ✓ | | |
+| Office rent | | | ✓ |
 
 ---
 
@@ -188,7 +194,7 @@ where:
 ### Revenue EQUALS:
 - Work performed and earned
 - Based on input or output methods
-- Recognized over time
+- Usually recognized over time
 
 ---
 
@@ -281,7 +287,7 @@ Express each line as % of revenue:
 
 Compare year-over-year:
 
-| Line Item | 2023 | 2024 | Change | % Change |
+| Line Item | 2025 | 2026 | Change | % Change |
 |-----------|------|------|--------|----------|
 | Revenue | $8,000,000 | $10,000,000 | $2,000,000 | 25% |
 | Cost of Revenue | 6,800,000 | 8,500,000 | 1,700,000 | 25% |

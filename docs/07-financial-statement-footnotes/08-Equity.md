@@ -1,8 +1,10 @@
 # Equity Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
-Equity disclosures vary significantly based on the entity type (C Corporation, S Corporation, LLC, Partnership). This section provides comprehensive templates for all common entity structures in the construction industry.
+Equity disclosures vary significantly based on the entity type (C Corporation, S Corporation, LLC, Partnership). This section provides templates for common entity structures in the construction industry.
 
 ---
 
@@ -14,7 +16,7 @@ Equity disclosures vary significantly based on the entity type (C Corporation, S
 
 **Common Stock**
 
-The Company is authorized to issue [XX] shares of common stock with a par value of $[X.XX] per share. At [DATE] and [PRIOR YEAR DATE], [XX] shares were issued and outstanding.
+The Company is authorized to issue [XX] shares of common stock with a par value of $[X.XX] per share. At [DATE] and [PRIOR YEAR DATE], [XX] shares were issued and [XX] shares were outstanding.
 
 **Retained Earnings**
 
@@ -43,7 +45,7 @@ Common stockholders are entitled to one vote per share on all matters submitted 
 
 **Preferred Stock**
 
-{IF APPLICABLE:} The Company has issued [XX] shares of [X]% cumulative preferred stock. The preferred stock has a liquidation preference of $[AMOUNT] per share plus accumulated unpaid dividends. Preferred dividends of $[AMOUNT] per share ($[AMOUNT] in aggregate) were [declared and paid | accrued] during [YEAR].
+{IF APPLICABLE:} The Company has issued [XX] shares of [X]% cumulative preferred stock. The preferred stock has a liquidation preference of $[AMOUNT] per share plus accumulated unpaid dividends. Preferred dividends of $[AMOUNT] per share ($[AMOUNT] in aggregate) were declared and paid during [YEAR]. {IF UNDECLARED:} Cumulative preferred dividends in arrears were $[AMOUNT] ($[AMOUNT] per share) at [DATE]; they have not been declared and are not recorded as a liability.
 
 ---
 
@@ -132,15 +134,17 @@ The Company is authorized to issue [XX] shares of common stock with [no par valu
 
 **Distributions**
 
-Distributions to stockholders represent returns of previously taxed earnings. During the years ended [DATE] and [PRIOR YEAR DATE], the Company made distributions to stockholders of $[AMOUNT] and $[AMOUNT], respectively.
+During the years ended [DATE] and [PRIOR YEAR DATE], the Company made distributions to stockholders of $[AMOUNT] and $[AMOUNT], respectively.
 
 ---
 
 ### Template 2: S Corporation with AAA Disclosure
 
+> **Drafting note:** The AAA is an income tax account. It is computed on tax-basis income and rarely equals GAAP retained earnings, so it is not a component of GAAP equity. If you disclose it, disclose it separately and label it as tax basis.
+
 **Stockholders' Equity**
 
-The Company is an S Corporation for federal and state income tax purposes. The Company maintains an Accumulated Adjustments Account (AAA) to track the balance of previously taxed but undistributed S Corporation earnings.
+The Company is an S Corporation for federal [and state] income tax purposes.
 
 At [DATE], the components of stockholders' equity are:
 
@@ -148,8 +152,10 @@ At [DATE], the components of stockholders' equity are:
 |--|--------|
 | Common stock | $[AMOUNT] |
 | Additional paid-in capital | [AMOUNT] |
-| Accumulated Adjustments Account (AAA) | [AMOUNT] |
+| Retained earnings | [AMOUNT] |
 | **Total stockholders' equity** | **$[AMOUNT]** |
+
+{OPTIONAL:} The Company's Accumulated Adjustments Account, an income tax measure of previously taxed but undistributed S corporation earnings, was approximately $[AMOUNT] at [DATE].
 
 ---
 
@@ -236,6 +242,8 @@ The Company has [XX] preferred units outstanding with a capital account balance 
 *Common Units*
 The Company has [XX] common units outstanding with a capital account balance of $[AMOUNT]. Common units receive all remaining distributions after payment of the preferred return and return of preferred capital.
 
+> **Drafting note:** If the LLC grants profits interests to key employees, evaluate whether they are share-based payments (ASC 718) or closer to a bonus arrangement (ASC 710). [ASU 2024-01](https://storage.fasb.org/ASU%202024-01.pdf) added an example on this scoping question, effective for private companies for annual periods beginning after December 15, 2025.
+
 ---
 
 ## Partnership - Partners' Capital
@@ -319,7 +327,7 @@ The Company accounts for treasury stock using the cost method. Treasury stock ac
 | Reissuances | ([XX]) | ([AMOUNT]) |
 | **Balance at end of year** | **[XX]** | **$[AMOUNT]** |
 
-{IF APPLICABLE:} During [YEAR], the Company reissued [XX] shares of treasury stock for $[AMOUNT], resulting in a [gain | loss] of $[AMOUNT] recorded to [additional paid-in capital | retained earnings].
+{IF APPLICABLE:} During [YEAR], the Company reissued [XX] shares of treasury stock for $[AMOUNT], [above | below] cost by $[AMOUNT]. The [excess was credited to additional paid-in capital | shortfall was charged to additional paid-in capital to the extent of prior treasury stock gains, with the remainder charged to retained earnings]. No gain or loss is recognized in income.
 
 ---
 
@@ -343,8 +351,8 @@ The components of accumulated other comprehensive income (loss) are as follows:
 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
-| Unrealized gain (loss) on available-for-sale securities | $[AMOUNT] | $[AMOUNT] |
-| Pension liability adjustment | ([AMOUNT]) | ([AMOUNT]) |
+| Unrealized gain (loss) on available-for-sale debt securities, net of tax | $[AMOUNT] | $[AMOUNT] |
+| Pension liability adjustment, net of tax | ([AMOUNT]) | ([AMOUNT]) |
 | Foreign currency translation adjustment | [AMOUNT] | [AMOUNT] |
 | **Accumulated other comprehensive income (loss)** | **$[AMOUNT]** | **$[AMOUNT]** |
 
@@ -415,7 +423,9 @@ Certain [shareholders | members | partners] have the right to require the Compan
 
 The redemption price is calculated as [fair market value as determined by independent appraisal | book value | formula based on DESCRIPTION].
 
-At [DATE], redeemable equity totaled $[AMOUNT] and is classified [within equity | outside of permanent equity (mezzanine)] on the balance sheet.
+At [DATE], redeemable interests totaled $[AMOUNT] and are classified [within equity | outside of permanent equity (mezzanine) | as a liability] on the balance sheet.
+
+> **Drafting note:** Shares that *must* be redeemed on a date or event certain to occur (death is certain to occur) are mandatorily redeemable and are a liability under ASC 480-10-25-4. A scope exception in ASC 480-10-15-7A covers many nonpublic companies that are not SEC registrants, unless redemption is on fixed dates for amounts that are fixed or tied to an interest rate index. An option the holder may or may not exercise is a different case. Read the agreement before classifying. See [Deloitte's roadmap](https://dart.deloitte.com/USDART/home/codification/liabilities/asc480-10/roadmap-distinguishing-liabilities-from-equity/chapter-2-scope-asc-480/2-1-entities).
 
 ---
 

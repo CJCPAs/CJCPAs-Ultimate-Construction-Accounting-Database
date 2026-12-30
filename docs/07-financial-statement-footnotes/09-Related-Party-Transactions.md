@@ -1,8 +1,16 @@
 # Related Party Transactions Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Related party disclosures are particularly important for construction companies, which often involve ownership by multiple family members, transactions with affiliated entities, and various arrangements between owners and the company. ASC 850 requires disclosure of material related party transactions.
+
+> **Drafting notes**
+>
+> - **Do not claim arm's-length terms by default.** ASC 850-10-50-5 says related party transactions cannot be presumed to be at arm's length, and a statement implying that they were may be made only if it can be substantiated (bids, appraisals, market rent studies). See [Deloitte](https://dart.deloitte.com/USDART/home/publications/deloitte/additional-deloitte-guidance/roadmap-initial-public-offerings/chapter-5-accounting-matters/5-3-related-party-transactions) and [FASB Statement 57](https://storage.fasb.org/fas57.pdf), the origin of the rule. Otherwise delete the bracketed sentences below; nothing requires them.
+> - **Consolidation comes first.** An owner's real estate or equipment entity may be a variable interest entity the Company must consolidate. A private company may elect not to apply the VIE guidance to qualifying entities under common control, but the election covers all of them and brings its own disclosures ([ASU 2018-17](https://storage.fasb.org/ASU%202018-17.pdf)).
+> - **Credit losses.** Receivables between entities under common control are outside ASC 326-20. Other related party receivables are in scope.
 
 ---
 
@@ -20,7 +28,7 @@ The Company enters into various transactions with related parties in the ordinar
 - Joint ventures and other entities in which the Company has significant influence
 - Key management personnel
 
-Related party transactions are conducted on terms that management believes are comparable to those that would be available from unrelated parties. The Company's Board of Directors [or governing body] reviews and approves all material related party transactions.
+{ONLY IF IT CAN BE SUBSTANTIATED:} Management believes related party transactions are conducted on terms comparable to those that would be available from unrelated parties, based on [SUPPORT - e.g., competitive bids, independent appraisal]. The Company's Board of Directors [or governing body] reviews and approves all material related party transactions.
 
 ---
 
@@ -34,7 +42,7 @@ The Company leases its [corporate headquarters | equipment yard | warehouse | ot
 
 Rent expense under this lease was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
-At [DATE], future minimum lease payments under this related party lease are:
+At [DATE], undiscounted future lease payments under this related party lease are:
 
 | Year | Amount |
 |------|--------|
@@ -61,7 +69,9 @@ The Company leases the following properties from related parties:
 | Warehouse | [NAME] | [AMOUNT] | Through [DATE] | [AMOUNT] |
 | **Total** |  |  |  | **$[AMOUNT]** |
 
-These leases are at rates management believes are comparable to fair market rates for similar properties. Related party rent expense totaled $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
+{ONLY IF IT CAN BE SUBSTANTIATED:} These leases are at rates management believes are comparable to market rates for similar properties, based on [SUPPORT].
+
+Related party rent expense totaled $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
 ---
 
@@ -117,6 +127,8 @@ The Company has notes receivable from [shareholders | members | partners | offic
 
 The note is [secured by the borrower's ownership interest in the Company | secured by personal assets | unsecured]. Interest income on this note was $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
+> **Drafting note:** A note received from an owner in exchange for equity is generally presented as a reduction of equity, not as an asset (ASC 505-10-45-2). Sureties and lenders also commonly deduct owner notes from net worth.
+
 ---
 
 ### Template 3: Guarantee of Related Party Debt
@@ -125,12 +137,12 @@ The note is [secured by the borrower's ownership interest in the Company | secur
 
 The Company has guaranteed debt obligations of related parties as follows:
 
-| Related Party | Nature of Debt | Guaranteed Amount |
+| Related Party | Nature of Debt | Maximum Potential Payment |
 |--------------|----------------|-------------------|
 | [ENTITY NAME] - owned by [OWNER] | Bank line of credit | $[AMOUNT] |
 | [ENTITY NAME] - owned by [OWNER] | Equipment note | [AMOUNT] |
 
-At [DATE], management does not expect the Company will be required to perform under these guarantees.
+The guarantees expire on [DATES] and would require payment if [EVENTS - e.g., the borrower defaults]. The maximum potential amount of future payments is $[AMOUNT]. The liability recorded for these guarantees is $[AMOUNT]. {IF APPLICABLE: The Company holds the following recourse or collateral: [DESCRIPTION].} At [DATE], management does not expect the Company will be required to perform under these guarantees.
 
 {IF APPLICABLE:} As consideration for the guarantee, the Company receives a fee of $[AMOUNT] annually from [ENTITY NAME].
 
@@ -190,7 +202,7 @@ The Company purchases [materials | supplies | subcontractor services | equipment
 | [ENTITY 3] | Officer's family | Equipment parts | [AMOUNT] | [AMOUNT] |
 | **Total purchases** |  |  | **$[AMOUNT]** | **$[AMOUNT]** |
 
-Management believes these purchases are made at prices comparable to those available from unrelated suppliers.
+{ONLY IF IT CAN BE SUBSTANTIATED:} Management believes these purchases are made at prices comparable to those available from unrelated suppliers, based on [SUPPORT].
 
 Accounts payable to related parties totaled $[AMOUNT] and $[AMOUNT] at [DATE] and [PRIOR YEAR DATE], respectively.
 
@@ -202,7 +214,7 @@ Accounts payable to related parties totaled $[AMOUNT] and $[AMOUNT] at [DATE] an
 
 The Company regularly engages [SUBCONTRACTOR NAME], a company owned by [RELATIONSHIP DESCRIPTION], to perform [TYPE OF WORK] services on the Company's construction projects. Subcontract costs paid to [SUBCONTRACTOR NAME] were $[AMOUNT] and $[AMOUNT] for the years ended [DATE] and [PRIOR YEAR DATE], respectively.
 
-The Company obtains competitive bids for work performed by related party subcontractors to ensure pricing is comparable to market rates.
+{ONLY IF TRUE AND DOCUMENTED:} The Company obtains competitive bids for work performed by related party subcontractors.
 
 ---
 
@@ -219,7 +231,9 @@ During [YEAR], the Company performed construction services on the following proj
 | [PROJECT 1] | [ENTITY] - owned by shareholder | $[AMOUNT] | $[AMOUNT] |
 | [PROJECT 2] | [ENTITY] - owned by officer | [AMOUNT] | [AMOUNT] |
 
-These contracts were entered into on terms management believes are comparable to contracts with unrelated parties. At [DATE], costs and estimated earnings in excess of billings on related party contracts totaled $[AMOUNT], and billings in excess of costs and estimated earnings totaled $[AMOUNT].
+{ONLY IF IT CAN BE SUBSTANTIATED:} These contracts were entered into on terms management believes are comparable to contracts with unrelated parties, based on [SUPPORT].
+
+At [DATE], costs and estimated earnings in excess of billings on related party contracts totaled $[AMOUNT], and billings in excess of costs and estimated earnings totaled $[AMOUNT].
 
 ---
 
@@ -245,6 +259,8 @@ See Note [X] - Joint Ventures for additional information.
 ## Officer Compensation
 
 ### Template: Officer Compensation Disclosure
+
+*Optional. ASC 850-10-50-1 excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business from required related party disclosure. Some lenders and sureties ask for this as supplementary information.*
 
 **Compensation of Officers and Key Employees**
 
@@ -372,6 +388,6 @@ The following table summarizes all related party transactions for the years ende
 | [ENTITY/PERSON 5] | [Relationship] | Interest on notes | [AMOUNT] | [AMOUNT] |
 | [ENTITY/PERSON 6] | [Relationship] | Revenue | [AMOUNT] | [AMOUNT] |
 
-All related party transactions are conducted on terms that management believes are comparable to those available from unrelated parties.
+{ONLY IF IT CAN BE SUBSTANTIATED:} Management believes the transactions above are on terms comparable to those available from unrelated parties, based on [SUPPORT].
 
 ---

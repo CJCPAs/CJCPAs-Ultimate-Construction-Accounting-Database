@@ -1,8 +1,12 @@
 # Segment Reporting Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
-ASC 280, Segment Reporting, requires disclosure of information about operating segments for public companies. While many construction companies are privately held and not subject to these requirements, some may voluntarily provide segment information or be required to under certain circumstances.
+ASC 280, Segment Reporting, requires disclosure of information about operating segments for public entities. Most construction companies are privately held and are not subject to these requirements, though some provide segment information voluntarily.
+
+> **Drafting note:** [ASU 2023-07](https://www.fasb.org/projects/recently-completed-projects/segment-reporting) expanded these disclosures for public entities (fiscal years beginning after December 15, 2023; interim periods in fiscal years beginning after December 15, 2024). It added significant segment expenses, other segment items, the title and position of the chief operating decision maker (CODM), and how the CODM uses the measure of profit or loss. **It also requires a public entity with a single reportable segment to give all of the segment disclosures.** It has no private company effective date because ASC 280 does not apply to private companies. A private company should not say its voluntary information complies with ASC 280 unless it does.
 
 ---
 
@@ -20,6 +24,8 @@ The Company is a non-public entity and is not required to present segment inform
 
 ### Template: Single Segment Conclusion
 
+*For a public entity this paragraph is not enough on its own; see the drafting note above.*
+
 **Segment Information**
 
 Management has evaluated the Company's operations and determined that the Company operates as a single reportable segment. This conclusion is based on the following factors:
@@ -27,6 +33,8 @@ Management has evaluated the Company's operations and determined that the Compan
 - The chief operating decision maker (CODM) reviews consolidated financial information to assess performance and make resource allocation decisions
 - The Company provides similar services to similar customers
 - Resources are allocated and performance is evaluated on a company-wide basis
+
+{PUBLIC ENTITIES:} The CODM is the Company's [TITLE]. The CODM uses [consolidated net income | OTHER MEASURE] to assess performance and decide how to allocate resources. Significant segment expenses regularly provided to the CODM are [contract costs by type | indirect costs | general and administrative expenses | OTHER], as shown in [the statement of income | the table below].
 
 ---
 
@@ -46,7 +54,7 @@ The Company has [XX] reportable segments based on the type of services provided:
 
 *Measurement*
 
-The Company evaluates segment performance based on operating income. Segment operating income includes direct project costs, field overhead, and allocated indirect costs. Corporate overhead, interest expense, and income taxes are not allocated to segments.
+The Company evaluates segment performance based on operating income. Segment operating income includes direct project costs, field overhead, and allocated indirect costs. Corporate overhead, interest expense, and income taxes are not allocated to segments. The CODM is the Company's [TITLE] and uses segment operating income to [DESCRIPTION OF USE].
 
 *Segment Financial Information*
 
@@ -56,7 +64,10 @@ The Company evaluates segment performance based on operating income. Segment ope
 | Revenue from external customers | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] | $— | $[AMOUNT] |
 | Intersegment revenue | [AMOUNT] | [AMOUNT] | [AMOUNT] | ([AMOUNT]) | — |
 | **Total revenue** | **$[AMOUNT]** | **$[AMOUNT]** | **$[AMOUNT]** | **$([AMOUNT])** | **$[AMOUNT]** |
-| Segment operating income | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] |  | $[AMOUNT] |
+| Less: [SIGNIFICANT EXPENSE 1 - e.g., Direct contract costs] | ([AMOUNT]) | ([AMOUNT]) | ([AMOUNT]) |  |  |
+| Less: [SIGNIFICANT EXPENSE 2 - e.g., Field overhead] | ([AMOUNT]) | ([AMOUNT]) | ([AMOUNT]) |  |  |
+| Less: Other segment items | ([AMOUNT]) | ([AMOUNT]) | ([AMOUNT]) |  |  |
+| **Segment operating income** | **$[AMOUNT]** | **$[AMOUNT]** | **$[AMOUNT]** |  | **$[AMOUNT]** |
 | Depreciation and amortization | [AMOUNT] | [AMOUNT] | [AMOUNT] |  | [AMOUNT] |
 | Segment assets | [AMOUNT] | [AMOUNT] | [AMOUNT] |  | [AMOUNT] |
 | Capital expenditures | [AMOUNT] | [AMOUNT] | [AMOUNT] |  | [AMOUNT] |
@@ -67,7 +78,10 @@ The Company evaluates segment performance based on operating income. Segment ope
 | Revenue from external customers | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] | $— | $[AMOUNT] |
 | Intersegment revenue | [AMOUNT] | [AMOUNT] | [AMOUNT] | ([AMOUNT]) | — |
 | **Total revenue** | **$[AMOUNT]** | **$[AMOUNT]** | **$[AMOUNT]** | **$([AMOUNT])** | **$[AMOUNT]** |
-| Segment operating income | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] |  | $[AMOUNT] |
+| Less: [SIGNIFICANT EXPENSE 1 - e.g., Direct contract costs] | ([AMOUNT]) | ([AMOUNT]) | ([AMOUNT]) |  |  |
+| Less: [SIGNIFICANT EXPENSE 2 - e.g., Field overhead] | ([AMOUNT]) | ([AMOUNT]) | ([AMOUNT]) |  |  |
+| Less: Other segment items | ([AMOUNT]) | ([AMOUNT]) | ([AMOUNT]) |  |  |
+| **Segment operating income** | **$[AMOUNT]** | **$[AMOUNT]** | **$[AMOUNT]** |  | **$[AMOUNT]** |
 
 ---
 
@@ -237,6 +251,8 @@ Long-lived assets by geographic area at [DATE]:
 ---
 
 ### Template 4: Major Customers
+
+*A public entity also names the segment that reports the revenue. Private companies disclose major customers under the [concentration guidance](12-Concentrations-Risk.md) instead.*
 
 **Major Customers**
 

@@ -1,6 +1,8 @@
 # E. Equity
 
-## Complete Guide to Construction Company Stockholders' Equity
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
+## Guide to Construction Company Stockholders' Equity
 
 ---
 
@@ -261,7 +263,7 @@ Payments to shareholders/owners from company earnings.
 - Distributions reduce stock basis
 
 **AAA Account (Accumulated Adjustments Account):**
-Tracks S corp earnings available for tax-free distribution.
+A tax account, not a GAAP equity account. It matters mostly for S corps that have old C corporation earnings and profits (E&P): distributions come out of AAA first, before E&P that would be taxed as dividends. An S corp with no E&P generally looks to **stock basis** instead: distributions are tax-free up to the shareholder's basis, and any excess is usually capital gain. Ask your tax advisor before making large distributions.
 
 **Example:**
 - Shareholder owns 50%
@@ -352,6 +354,7 @@ Dr. Cash                                80,000
 Dr. Additional Paid-In Capital          20,000
     Cr. Treasury Stock                         100,000
 ```
+Use paid-in capital only up to the amount created by earlier treasury stock gains. Any excess is a debit to Retained Earnings. Treasury stock transactions never produce income statement gains or losses.
 
 ---
 
@@ -513,7 +516,7 @@ PARTNERS' CAPITAL:
 
 ### Overview
 
-S Corporations are the most common structure for mid-size construction companies.
+S Corporations are a very common structure for small and mid-size construction companies.
 
 ---
 
@@ -523,7 +526,7 @@ S Corporations are the most common structure for mid-size construction companies
 |---------|-------------|
 | **Pass-Through** | Income taxed at shareholder level |
 | **Limited Shareholders** | Max 100 shareholders |
-| **Single Class of Stock** | Only one class allowed |
+| **Single Class of Stock** | Only one class allowed (differences in voting rights are fine). Distributions must follow ownership percentages |
 | **Basis Tracking** | Shareholders track stock basis |
 
 ---
@@ -553,10 +556,12 @@ Taking all income as distributions to avoid payroll taxes.
 - Distribute remaining profits (not subject to payroll taxes)
 
 **Example:**
-- S Corp income: $300,000
+- S Corp income before owner's salary: $300,000
 - Reasonable salary: $150,000 (payroll taxes apply)
 - Distribution: $100,000 (no payroll taxes)
 - Retained: $50,000
+
+The shareholder pays income tax on the full $150,000 left after salary, not only on the $100,000 distributed. The numbers are illustrative; what is reasonable depends on the owner's duties and local market pay.
 
 ---
 
@@ -610,15 +615,18 @@ STOCKHOLDERS' EQUITY:
 
 | Metric | Typical Requirement |
 |--------|-------------------|
-| Single Job Limit | 10× equity |
-| Aggregate Program | 15-20× equity |
+| Single Job Limit | About 10× **adjusted** working capital |
+| Aggregate Program | About 10-20× adjusted working capital, also tested at about 10× equity; the **lesser** governs |
 | Debt-to-Equity | < 3:1 |
 | Working Capital | 5-10% of backlog |
 
+These are rules of thumb, not standards. Each surety sets its own limits. "Adjusted" means after the surety removes items it doubts, such as old receivables, related-party notes, prepaids, inventory, and unsupported underbillings. Sources: [UHY](https://uhy-us.com/insights/news/2026/august/a-contractor-s-guide-to-increasing-bonding-capacity), [Procore](https://www.procore.com/library/bonding-capacity).
+
 **Example:**
 - Stockholders' Equity: $1,000,000
-- Single Job Limit: ~$10,000,000
-- Aggregate Program: ~$15,000,000-$20,000,000
+- Adjusted Working Capital: $800,000
+- Single Job Limit: ~$8,000,000
+- Aggregate Program: $8,000,000-$16,000,000 on working capital, capped near $10,000,000 by equity
 
 ---
 
@@ -660,11 +668,13 @@ Ending Equity             $  900,000
 
 ## Complete Balance Sheet Example
 
+*This sample is a C corporation (it shows deferred taxes) with no leases over 12 months. Retention is shown as a receivable, which assumes only the passage of time is left before payment; retention that depends on completion or acceptance belongs in the net contract asset or liability.*
+
 ```
 ═══════════════════════════════════════════════════════════════════════════
                     ABC CONSTRUCTION, INC.
                       BALANCE SHEET
-                    December 31, 2024
+                    December 31, 2026
 ═══════════════════════════════════════════════════════════════════════════
 
 ASSETS

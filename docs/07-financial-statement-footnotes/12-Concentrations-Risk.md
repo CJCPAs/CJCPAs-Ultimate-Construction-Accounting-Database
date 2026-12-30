@@ -1,8 +1,12 @@
 # Concentrations and Risk Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
-ASC 275, Risks and Uncertainties, and ASC 825, Financial Instruments, require disclosure of significant concentrations of credit risk, customer concentrations, and other risk factors. Construction companies often have significant concentrations due to the project-based nature of the business.
+ASC 275, Risks and Uncertainties, and ASC 825, Financial Instruments, require disclosure of significant concentrations of credit risk, customer concentrations, and other risk factors. Under ASC 275-10-50-16, a concentration is disclosed when it exists at the balance sheet date, makes the entity vulnerable to a near-term severe impact, and it is at least reasonably possible that the events that could cause that impact will occur in the near term (within one year). Construction companies often have significant concentrations due to the project-based nature of the business.
+
+*Use only the templates that apply. Several below (technology, insurance carrier, supply chain, banking, skilled trades) go beyond what GAAP normally requires and can bury the concentrations that matter.*
 
 ---
 
@@ -15,12 +19,12 @@ ASC 275, Risks and Uncertainties, and ASC 825, Financial Instruments, require di
 Financial instruments that potentially subject the Company to concentration of credit risk consist principally of cash and cash equivalents, accounts receivable, and contract assets.
 
 *Cash and Cash Equivalents*
-The Company maintains cash balances at [XX] financial institutions. Balances at these institutions may, at times, exceed federally insured limits. The Company has not experienced any losses on its cash balances and believes it is not exposed to significant credit risk.
+The Company maintains cash balances at [XX] financial institutions. Balances at these institutions may, at times, exceed federally insured limits. The Company has not experienced any losses on its cash balances.
 
 At [DATE], the Company had cash balances exceeding FDIC insured limits by approximately $[AMOUNT].
 
 *Accounts Receivable and Contract Assets*
-The Company's accounts receivable and contract assets are primarily from [general contractors | building owners | developers | government entities] in [GEOGRAPHIC AREA]. The Company performs ongoing credit evaluations of its customers and generally does not require collateral. The Company maintains an allowance for doubtful accounts based on expected credit losses.
+The Company's accounts receivable and contract assets are primarily from [general contractors | building owners | developers | government entities] in [GEOGRAPHIC AREA]. The Company performs ongoing credit evaluations of its customers and generally does not require collateral. The Company maintains an allowance for expected credit losses.
 
 ---
 
@@ -37,7 +41,7 @@ The Company maintains substantially all of its cash balances with [XX] financial
 | [BANK 2] | [AMOUNT] | [AMOUNT] |
 | **Total** | **$[AMOUNT]** | **$[AMOUNT]** |
 
-The Company monitors the creditworthiness of its financial institutions and believes it is not exposed to significant credit risk.
+The Company monitors the creditworthiness of its financial institutions.
 
 *Receivable Concentrations*
 The Company's receivable portfolio is concentrated in the [commercial | industrial | government | residential] construction sector. At [DATE]:
@@ -186,7 +190,7 @@ The Company maintains relationships with multiple subcontractors in each trade t
 
 **Labor Concentration**
 
-The Company employs both union and non-union labor. At [DATE], approximately [XX]% of the Company's workforce was covered by collective bargaining agreements.
+The Company employs both union and non-union labor. At [DATE], approximately [XX]% of the Company's workforce was covered by collective bargaining agreements, and approximately [XX]% was covered by agreements that will expire within one year. {Both percentages are called for when the concentration of labor meets the disclosure criteria (ASC 275-10-50-20).}
 
 | Union | Employees | Contract Expiration |
 |-------|-----------|-------------------|
@@ -232,6 +236,8 @@ A termination or significant reduction of the Company's bonding relationship cou
 ## Financial Instrument Risk
 
 ### Template: Interest Rate Risk
+
+*The sensitivity sentence is an SEC-style market risk disclosure. It is optional for private companies.*
 
 **Interest Rate Risk**
 
@@ -320,13 +326,13 @@ The Company maintains disaster recovery and business continuity plans to mitigat
 
 **Significant Estimates and Uncertainties**
 
-The Company's financial statements include estimates that are particularly sensitive to changes in conditions:
+The Company's financial statements include estimates that are particularly sensitive to changes in conditions. It is at least reasonably possible that these estimates will change in the near term and that the effect will be material:
 
 *Contract Revenue and Cost Estimates*
 Revenue is recognized using the cost-to-cost method, which requires estimates of total contract costs. These estimates may be revised as conditions change. Significant changes in estimates could result in material adjustments to revenue and profitability.
 
 *Accounts Receivable Collectibility*
-The allowance for doubtful accounts requires judgment about the collectibility of receivables. Economic downturns affecting the Company's customers could result in increased uncollectible accounts.
+The allowance for credit losses requires judgment about the collectibility of receivables. Economic downturns affecting the Company's customers could result in increased uncollectible accounts.
 
 *Self-Insurance Reserves*
 The Company self-insures portions of its workers' compensation, general liability, and health insurance programs. Reserves for claims are based on historical experience and actuarial estimates, which are subject to variability.
@@ -352,7 +358,7 @@ The following table summarizes the Company's significant concentrations:
 | Receivables | Customer A | [XX]% of receivables |
 | Cash deposits | Uninsured | $[AMOUNT] |
 | Debt - Lender | [BANK NAME] | [XX]% of debt |
-| Bonding | [SURETY NAME] | 100% of bonds |
+| Bonding | [SURETY NAME] | [XX]% of bonds |
 | Labor | Union | [XX]% of workforce |
 
 ---

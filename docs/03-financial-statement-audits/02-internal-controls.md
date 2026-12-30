@@ -1,5 +1,7 @@
 # Internal Controls for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Internal controls are essential in construction companies due to decentralized operations, multiple job sites, and significant estimates. Understanding and testing controls is crucial for both financial reporting and operational efficiency.
@@ -69,7 +71,7 @@ CEO/President
    - Project manager prepares change order request
    - Estimator prices the work
    - Operations VP approves (based on limits)
-   - Owner approval required before recognition
+   - Owner approval obtained before recognition, or a documented analysis that the change is enforceable and passes the variable consideration constraint
 
 ### Cost Cycle
 
@@ -159,7 +161,9 @@ Output Controls:
 
 **Sample Size Determination:**
 
-| Control Frequency | Sample Size (25 Reliance) | Sample Size (60 Reliance) |
+Illustrative ranges; use your firm's sampling guidance.
+
+| Control Frequency | Sample Size (Lower Reliance) | Sample Size (Higher Reliance) |
 |-------------------|---------------------------|---------------------------|
 | Annual | 1 | 1 |
 | Quarterly | 2 | 2 |
@@ -245,7 +249,14 @@ XYZ Parts     $12,800     Yes     Yes     Yes     Yes
 
 Exception: 1 item missing receiving document
 
-Conclusion: Control operating effectively with minor exception
+Evaluation: 1 deviation in 40 is a 2.5% sample rate, but the upper
+limit at 90% confidence is about 9.4%. Compare that limit to the
+tolerable rate set in planning. Investigate the cause before
+concluding; do not dismiss an exception as minor.
+
+Conclusion: [Effective only if the upper limit is within the
+tolerable rate and the deviation is not systematic or a fraud
+indicator; otherwise expand testing or reduce reliance]
 ```
 
 ## Control Deficiencies
@@ -254,9 +265,9 @@ Conclusion: Control operating effectively with minor exception
 
 | Type | Definition | Example |
 |------|------------|---------|
-| Deficiency | Control doesn't prevent/detect misstatement | Missing approval signature |
-| Significant Deficiency | Less severe than material weakness | No segregation of duties |
-| Material Weakness | Reasonable possibility of material misstatement | No WIP review process |
+| Deficiency | Design or operation of a control does not allow misstatements to be prevented, or detected and corrected, on a timely basis | Missing approval signature |
+| Significant Deficiency | Less severe than a material weakness, yet important enough to merit the attention of those charged with governance | No segregation of duties |
+| Material Weakness | Reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on a timely basis | No WIP review process |
 
 ### Common Deficiencies in Construction
 
@@ -293,12 +304,14 @@ Compensating Controls:
 - Monthly subcontractor cost review by operations
 
 Likelihood of Misstatement:
-- Possible - payments could be made for work not performed
+- Reasonably possible - payments could be made for work not performed
 
 Magnitude of Potential Misstatement:
 - Material - subcontractor costs are 60% of revenue
 
-Conclusion: Significant Deficiency
+Conclusion: Material Weakness, unless the compensating controls were
+tested and operate precisely enough to catch a material misstatement.
+If they do, conclude Significant Deficiency and document why.
 
 Recommendation:
 - Implement mandatory PM approval for all sub invoices
@@ -311,7 +324,8 @@ Recommendation:
 
 | Item | When | How |
 |------|------|-----|
-| All deficiencies | During/after audit | Written letter |
+| Significant deficiencies and material weaknesses | No later than 60 days after the report release date | In writing |
+| Other deficiencies that merit management's attention | During/after audit | In writing or orally (document oral communications) |
 | Fraud indicators | Immediately | In person, then written |
 | Recommendations | With deficiency letter | Written |
 
@@ -321,10 +335,12 @@ Recommendation:
 |------|----------------------|
 | Significant deficiencies | Yes - in writing |
 | Material weaknesses | Yes - in writing |
-| Other deficiencies | Optional |
+| Other deficiencies | Not required |
 | Management letter | Common practice |
 
 ### Sample Management Letter Comment
+
+The example below (no review of the WIP schedule) will usually be a material weakness for a contractor. If so, it belongs in the required written communication under AU-C 265 and must be labeled as a material weakness, not only in an informal management letter.
 
 ```
 INTERNAL CONTROL OBSERVATION
@@ -348,7 +364,7 @@ We recommend implementing a monthly WIP review process that includes:
 
 Management Response:
 Management agrees with the recommendation and will implement a
-formal WIP review process beginning January 1, 2025.
+formal WIP review process beginning January 1, 2027.
 ```
 
 ---

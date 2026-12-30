@@ -1,5 +1,7 @@
 # Key Inquiries for Construction Reviews
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Inquiries are a primary procedure in review engagements. For construction companies, inquiries must address industry-specific risks and complexities.
@@ -17,6 +19,25 @@ GOVERNANCE INQUIRIES
 □ Have there been any disputes with owners, shareholders, or partners?
 □ Are there any pending or threatened legal actions?
 □ Has the company received any regulatory inquiries?
+```
+
+### Fraud, Noncompliance, and Unusual Transactions
+
+```
+FRAUD, NONCOMPLIANCE, AND UNUSUAL TRANSACTION INQUIRIES
+
+□ Are you aware of any fraud, suspected fraud, or allegations of fraud
+  affecting the company?
+□ Are you aware of any actual or suspected noncompliance with laws or
+  regulations (including prevailing wage and licensing rules)?
+□ Were there any significant, unusual, or complex transactions,
+  especially near period end? Were related parties involved?
+□ Are there any uncorrected misstatements?
+□ Were there significant journal entries or other adjustments?
+□ What actions were taken at owner, member, or board meetings that
+  affect the financial statements?
+□ Have the financial statements been prepared in accordance with GAAP
+  (or the applicable framework)?
 ```
 
 ### Accounting Policies
@@ -108,6 +129,9 @@ LIQUIDITY INQUIRIES
 □ Are there any significant debts maturing in the next year?
 □ Have you had to defer any vendor payments?
 □ Are there any significant collection issues?
+□ Has management evaluated whether there is substantial doubt about
+  the ability to continue as a going concern for one year after the
+  statements are available to be issued? What are its plans?
 ```
 
 ### Bonding
@@ -202,7 +226,7 @@ SUBSEQUENT EVENTS INQUIRIES
 ```
 INQUIRY DOCUMENTATION
 
-Date of Inquiry: February 15, 2025
+Date of Inquiry: February 15, 2027
 Person Interviewed: Jane Smith, CFO
 Interviewer: John Doe, CPA
 
@@ -219,9 +243,9 @@ A2: "Monthly. Project managers prepare updates and the CFO
     reviews all significant changes."
 
 Q3: Have there been significant estimate changes this year?
-A3: "Yes, on project 2024-003, we increased the estimate to 
+A3: "Yes, on project 2026-003, we increased the estimate to 
     complete by $200,000 due to unforeseen site conditions. 
-    The change was approved by the surety."
+    No recovery from the owner has been recorded."
 
 Q4: Are there any loss contracts?
 A4: "No contracts are currently expected to result in a loss. 

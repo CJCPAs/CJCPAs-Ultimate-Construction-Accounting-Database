@@ -1,5 +1,7 @@
 # Summary of Significant Accounting Policies Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 235 requires disclosure of all significant accounting policies. This note is typically the first (or combined with Nature of Operations as Note 1) and establishes the foundation for understanding the financial statements.
@@ -82,7 +84,7 @@ The accompanying consolidated financial statements include the accounts of [COMP
 
 **Template: Standard**
 
-The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities, disclosure of contingent assets and liabilities at the date of the financial statements, and the reported amounts of revenues and expenses during the reporting period. Significant estimates include the estimated costs to complete construction contracts, the recoverability of contract assets, the collectibility of accounts receivable, the useful lives of property and equipment, and contingent liabilities. Actual results could differ from those estimates.
+The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities, disclosure of contingent assets and liabilities at the date of the financial statements, and the reported amounts of revenues and expenses during the reporting period. Significant estimates include the estimated costs to complete construction contracts, the allowance for credit losses on accounts receivable and contract assets, the useful lives of property and equipment, and contingent liabilities. Actual results could differ from those estimates.
 
 ---
 
@@ -93,8 +95,8 @@ The preparation of financial statements in conformity with GAAP requires managem
 Significant estimates inherent in the preparation of these financial statements include:
 
 - **Contract revenue and cost estimates** - The Company recognizes revenue over time using the cost-to-cost method, which requires estimates of total contract costs. Changes in estimates can significantly affect recognized revenue and gross profit.
-- **Contract claims and unapproved change orders** - Revenue from claims and unapproved change orders is recognized when recovery is probable and amounts can be reliably estimated.
-- **Accounts receivable collectibility** - The allowance for doubtful accounts is based on historical experience and management's assessment of current conditions.
+- **Contract claims and unapproved change orders** - Revenue from claims and unapproved change orders is estimated and included in the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur.
+- **Collectibility of receivables and contract assets** - The allowance for credit losses is based on historical loss experience, current conditions, and reasonable and supportable forecasts {IF ELECTED: (see the ASU 2025-05 practical expedient)}.
 - **Useful lives of property and equipment** - Depreciation is based on estimated useful lives that may differ from actual service lives.
 - **Self-insurance reserves** - The Company estimates liabilities for self-insured workers' compensation and general liability claims based on actuarial analyses and historical experience.
 - **Legal contingencies** - The Company estimates liabilities for pending legal matters based on the probability of loss and ability to estimate the amount.
@@ -120,9 +122,11 @@ Changes in estimates of total contract revenue or costs are recognized in the pe
 
 ---
 
-**Template: Completed Contract Method (If Still Applicable)**
+**Template: Contracts That Do Not Qualify for Over-Time Recognition**
 
-The Company recognizes revenue from certain short-term construction contracts upon completion of the contract. This method is used for contracts that are expected to be completed within a [XX]-month period and where reliable estimates of progress toward completion cannot be made. Under this method, contract costs are accumulated during the construction period, and no revenue or income is recognized until the contract is substantially complete.
+*Drafting note: ASC 606 has no completed contract method and no exception for short or small contracts. Use this policy only for contracts that meet none of the three over-time criteria in ASC 606-10-25-27. Do not use it because progress is hard to estimate: in that case, if costs are expected to be recovered, revenue is recognized over time to the extent of costs incurred (ASC 606-10-25-37).*
+
+For certain contracts, the Company's performance does not transfer control to the customer over time. The Company recognizes revenue from these contracts at the point in time when control of the completed [structure | product] transfers to the customer, which is generally upon [delivery | closing | customer acceptance]. Costs incurred before control transfers are recorded as [inventory | work in process].
 
 ---
 
@@ -134,7 +138,7 @@ For time-and-materials contracts, the Company recognizes revenue in the amount t
 
 **Template: Unit Price Contracts**
 
-For unit-price contracts, the Company recognizes revenue based on the number of units delivered or installed multiplied by the contractually agreed-upon price per unit. Revenue is recognized as units are completed and accepted by the customer.
+For unit-price contracts, the Company recognizes revenue based on the number of units delivered or installed multiplied by the contractually agreed-upon price per unit. Revenue is recognized as units are completed, because control of the work transfers to the customer as it is performed. {IF APPLICABLE: This output method is used only when units delivered faithfully depict progress and any mobilization or work in process at period end is not significant.}
 
 ---
 
@@ -150,9 +154,9 @@ Certain contracts contain multiple performance obligations, such as design servi
 
 **Template: Change Orders and Modifications**
 
-Contract modifications, including change orders and claims, are included in total estimated contract revenue when the modification is approved by the customer or when realization is probable and the amount can be reliably estimated. Modifications that create new enforceable rights and obligations are accounted for as separate contracts. Modifications to existing contracts are typically accounted for as part of the existing contract as a cumulative catch-up adjustment.
+Contract modifications, including change orders and claims, are accounted for when they create new, or change existing, enforceable rights and obligations. A modification is accounted for as a separate contract only when it adds distinct goods or services at a price that reflects their standalone selling prices. Most of the Company's modifications are for goods or services that are not distinct from the existing contract and are accounted for as part of that contract, with a cumulative catch-up adjustment to revenue.
 
-Unapproved change orders and claims are included in contract revenue when recovery is probable and the amount can be reliably estimated. The Company evaluates the probability of recovery based on past experience with the customer, the nature of the work performed, and the specific terms of the contract.
+For unapproved change orders and claims to which the Company has an enforceable right, the Company estimates the additional consideration using the [expected value | most likely amount] method and includes it in the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur. The Company considers its contractual entitlement, past experience with the customer, the nature of the work performed, and the status of negotiations.
 
 ---
 
@@ -162,9 +166,9 @@ Unapproved change orders and claims are included in contract revenue when recove
 
 **Template: Standard**
 
-Contract assets arise when the Company performs work in advance of billing and represent the Company's right to consideration for work completed but not yet billed. Contract assets are transferred to accounts receivable when billing occurs and the right to consideration becomes unconditional.
+Contract assets represent the Company's right to consideration for work performed when that right is conditional on something other than the passage of time. They include unbilled revenue and retainage that is conditional on further performance, completion, or acceptance. Contract assets are transferred to accounts receivable when the right to consideration becomes unconditional.
 
-Contract liabilities arise when the Company receives advance payments from customers before work is performed and represent the Company's obligation to transfer goods or services to the customer. Contract liabilities are recognized as revenue as the Company satisfies its performance obligations.
+Contract liabilities arise when the Company receives advance payments from customers before work is performed and represent the Company's obligation to transfer goods or services to the customer. Contract liabilities are recognized as revenue as the Company satisfies its performance obligations. Contract assets and contract liabilities are presented net on a contract-by-contract basis.
 
 ---
 
@@ -174,15 +178,23 @@ Contract liabilities arise when the Company receives advance payments from custo
 
 **Template: Standard**
 
-Accounts receivable are recorded at the invoiced amount and do not bear interest unless payment is past due. The Company evaluates the collectibility of its accounts receivable based on historical experience and current economic conditions. An allowance for doubtful accounts is established for specific accounts receivable where collection is doubtful. Receivables are written off against the allowance when they are deemed uncollectible.
+Accounts receivable are recorded at the invoiced amount and do not bear interest unless payment is past due. The Company maintains an allowance for credit losses at an amount equal to expected losses over the contractual life of the receivables and contract assets. The estimate is based on historical loss experience, the age of the balances, the financial condition of customers, current conditions, and reasonable and supportable forecasts. Balances that share similar risk characteristics are evaluated together; others are evaluated individually. Balances are written off against the allowance when they are deemed uncollectible.
 
 ---
 
 **Template: With Retainage**
 
-Accounts receivable include billed and unbilled amounts arising from construction contracts. Retainage receivable represents amounts billed but not yet paid pending completion of the contract and satisfaction of contractual conditions. Retainage is typically collected within [XX] days after project completion and acceptance.
+Accounts receivable represent amounts for which the Company's right to payment is unconditional. Retainage withheld by customers that is conditional on further performance, completion, or acceptance is included in the net contract asset or contract liability for the related contract. Retainage for which only the passage of time remains is included in accounts receivable. Retainage is typically collected within [XX] days after project completion and acceptance.
 
-The Company evaluates the collectibility of its accounts receivable based on historical experience and current economic conditions. An allowance for doubtful accounts is established for specific accounts receivable where collection is doubtful. Receivables are written off against the allowance when they are deemed uncollectible.
+The Company maintains an allowance for credit losses at an amount equal to expected losses over the contractual life of the receivables and contract assets. The estimate is based on historical loss experience, the age of the balances, the financial condition of customers, current conditions, and reasonable and supportable forecasts. Balances that share similar risk characteristics are evaluated together; others are evaluated individually. Balances are written off against the allowance when they are deemed uncollectible.
+
+---
+
+**Template: ASU 2025-05 Expedient and Election**
+
+*Drafting note: Optional. The expedient is available to all entities and covers only **current** receivables and **current** contract assets arising from ASC 606 contracts. The subsequent-collections election is available only to entities other than public business entities, and only with the expedient. Effective for annual periods beginning after December 15, 2025 ([ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf)). For the retainage presentation above, see the [FASB staff educational paper](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf) (April 2025).*
+
+In estimating expected credit losses on current accounts receivable and current contract assets arising from contracts with customers, the Company has elected the practical expedient to assume that conditions at the balance sheet date do not change over the remaining life of the assets. {IF ELECTED (nonpublic): The Company has also elected to consider cash collected after the balance sheet date. Subsequent collections were evaluated through [DATE], and no allowance is recorded for amounts collected by that date.}
 
 ---
 
@@ -210,7 +222,7 @@ Restricted cash consists of amounts held in escrow for [retainage obligations | 
 
 **Template: Marketable Securities**
 
-Marketable securities are classified as available-for-sale and are carried at fair value, with unrealized gains and losses reported as a separate component of [stockholders' | members' | partners'] equity. Realized gains and losses are determined using the specific identification method and are included in other income (expense).
+Marketable **debt** securities are classified as available-for-sale and are carried at fair value, with unrealized gains and losses reported in accumulated other comprehensive income, a separate component of [stockholders' | members' | partners'] equity. Investments in marketable **equity** securities are carried at fair value, with changes in fair value recognized in net income. Realized gains and losses are determined using the specific identification method and are included in other income (expense).
 
 ---
 
@@ -231,7 +243,7 @@ Property, plant, and equipment are stated at cost less accumulated depreciation.
 | Computer equipment and software | [XX] - [XX] years |
 | Small tools and equipment | [XX] - [XX] years |
 
-Leasehold improvements are amortized over the shorter of the useful life of the improvement or the remaining lease term.
+Leasehold improvements are amortized over the shorter of the useful life of the improvement or the remaining lease term. {IF APPLICABLE: Leasehold improvements on leases with entities under common control are amortized over their useful life to the common control group for as long as the Company controls the use of the leased asset.}
 
 Expenditures for repairs and maintenance are charged to expense as incurred. Expenditures for major renewals and betterments that extend the useful lives of assets are capitalized. When assets are retired or disposed of, the cost and accumulated depreciation are removed from the accounts, and any resulting gain or loss is recognized in income.
 
@@ -253,9 +265,9 @@ The Company reviews long-lived assets for impairment whenever events or changes 
 
 The Company determines if an arrangement is or contains a lease at inception. Right-of-use (ROU) assets represent the Company's right to use an underlying asset for the lease term, and lease liabilities represent the Company's obligation to make lease payments arising from the lease.
 
-ROU assets and liabilities are recognized at the lease commencement date based on the present value of lease payments over the lease term. The Company uses its incremental borrowing rate to determine the present value of lease payments when the implicit rate is not readily determinable. The ROU asset also includes any lease payments made at or before commencement and excludes lease incentives received.
+ROU assets and liabilities are recognized at the lease commencement date based on the present value of lease payments over the lease term. {CHOOSE ONE: The Company uses its incremental borrowing rate to determine the present value of lease payments when the implicit rate is not readily determinable. | When the implicit rate is not readily determinable, the Company, as a nonpublic entity, has elected to use a risk-free rate for a period comparable to the lease term for [CLASSES OF UNDERLYING ASSETS].} The ROU asset also includes any lease payments made at or before commencement and excludes lease incentives received.
 
-The Company has elected to apply the practical expedient to not separate lease and non-lease components for all classes of underlying assets. Additionally, the Company has elected the short-term lease exception, under which leases with terms of 12 months or less are not recorded on the balance sheet.
+{IF ELECTED: The Company has elected to apply the practical expedient to not separate lease and non-lease components for all classes of underlying assets. Additionally, the Company has elected the short-term lease exception, under which leases with terms of 12 months or less are not recorded on the balance sheet.}
 
 Variable lease payments that do not depend on an index or a rate are recognized as expense in the period incurred.
 
@@ -305,7 +317,7 @@ The Company evaluates its tax positions and recognizes only those positions that
 
 **Template: LLC**
 
-The Company is a limited liability company and has elected to be treated as a [partnership | disregarded entity | S corporation] for federal income tax purposes. The Company's taxable income or loss is allocated to its members in accordance with the operating agreement. Accordingly, no provision for federal income taxes is included in the accompanying financial statements.
+The Company is a limited liability company and is treated as a [partnership | disregarded entity | S corporation] for federal income tax purposes. The Company's taxable income or loss is allocated to its members in accordance with the operating agreement. Accordingly, no provision for federal income taxes is included in the accompanying financial statements.
 
 {IF APPLICABLE: The Company is subject to certain state income and franchise taxes, which are included in income tax expense.}
 
@@ -347,6 +359,12 @@ The Company may first perform a qualitative assessment to determine whether it i
 
 ---
 
+**Template: Goodwill (Private Company Alternative)**
+
+The Company has elected the private company alternative for goodwill. Goodwill is amortized on a straight-line basis over [10 years | a shorter period, if demonstrated to be more appropriate] and is tested for impairment only when a triggering event indicates that the fair value of the [Company | reporting unit] may be below its carrying amount. {IF ELECTED: The Company evaluates triggering events only as of the end of each reporting period.} {IF ELECTED: The Company does not separately recognize noncompetition agreements or customer-related intangible assets that cannot be sold or licensed independently from other assets of the business; these amounts are included in goodwill.}
+
+---
+
 **Template: Intangible Assets**
 
 Intangible assets consist of [customer relationships | non-compete agreements | trade names | contract backlog | OTHER] acquired in business combinations and are amortized on a straight-line basis over their estimated useful lives as follows:
@@ -368,7 +386,7 @@ The Company reviews intangible assets for impairment whenever events or changes 
 
 **Template: Standard**
 
-The Company accounts for business combinations using the acquisition method. Under this method, the purchase price is allocated to the assets acquired and liabilities assumed based on their estimated fair values at the acquisition date. The excess of the purchase price over the fair value of net assets acquired is recorded as goodwill. Acquisition-related costs are expensed as incurred.
+The Company accounts for business combinations using the acquisition method. Under this method, the purchase price is allocated to the assets acquired and liabilities assumed based on their estimated fair values at the acquisition date, except for certain items measured under other GAAP, such as contract assets and contract liabilities, which are measured under ASC 606 as if the Company had originated the contracts. The excess of the purchase price over the fair value of net assets acquired is recorded as goodwill. Acquisition-related costs are expensed as incurred.
 
 ---
 
@@ -379,6 +397,12 @@ The Company accounts for business combinations using the acquisition method. Und
 **Template: Structure**
 
 In [MONTH YEAR], the Financial Accounting Standards Board (FASB) issued Accounting Standards Update (ASU) [NUMBER], "[TITLE]." This ASU [BRIEF DESCRIPTION]. The Company adopted this ASU effective [DATE] using the [modified retrospective | full retrospective | prospective] method. {CHOOSE ONE: The adoption did not have a material impact on the Company's financial statements. | The adoption resulted in [DESCRIPTION OF IMPACT].}
+
+---
+
+**Template: ASU 2023-09 (Private Companies, First Required for Calendar Year 2026)**
+
+In December 2023, the FASB issued ASU 2023-09, "Income Taxes (Topic 740): Improvements to Income Tax Disclosures." For entities other than public business entities, the ASU requires qualitative disclosure of the categories and jurisdictions that cause significant differences between the statutory and effective tax rates, and disclosure of income taxes paid by federal, state, and foreign jurisdiction. The Company adopted this ASU effective January 1, 2026 on a [prospective | retrospective] basis. The adoption affected disclosures only.
 
 ---
 

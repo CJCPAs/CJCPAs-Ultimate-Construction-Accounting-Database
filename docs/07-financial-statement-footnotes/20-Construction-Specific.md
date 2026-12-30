@@ -1,8 +1,12 @@
 # Construction Industry-Specific Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 This section provides disclosure templates specific to the construction industry that may not fit neatly into other categories. These disclosures address backlog, significant projects, union matters, and other industry-specific topics.
+
+> **Before using these templates.** Most of this file is *not* required by GAAP. Notes to audited or reviewed statements are covered by the accountant's report, so forward-looking or operational information (backlog detail, bonding capacity, safety rates, bid pipeline, sustainability) should be left out, labeled "unaudited" (or "not reviewed"), or moved to supplementary information outside the notes. Agree the placement with the CPA first.
 
 ---
 
@@ -13,6 +17,8 @@ This section provides disclosure templates specific to the construction industry
 **Contract Backlog**
 
 Contract backlog represents the unearned portion of revenue on signed contracts. Backlog is not a measure defined by GAAP and may not be comparable to similar measures reported by other companies.
+
+> **Drafting note:** The GAAP measure is *remaining performance obligations* (ASC 606-10-50-13). A nonpublic entity may omit it entirely (ASC 606-10-50-16). A company that reports both should explain the differences; backlog often includes awards that are not yet enforceable contracts, or cancelable work, that remaining performance obligations exclude.
 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
@@ -94,7 +100,7 @@ These projects represent approximately [XX]% of the Company's total backlog.
 The Company is constructing [PROJECT DESCRIPTION] for [OWNER] under a $[AMOUNT] contract. The project is [ahead of | on | behind] schedule and is currently [XX]% complete.
 
 {IF ISSUES EXIST:}
-The project has experienced [delays | cost overruns | disputes] due to [DESCRIPTION]. The Company has [filed claims | is negotiating change orders | OTHER] and believes it will recover [a substantial portion | all] of the additional costs incurred. As of [DATE], revenue recognized from claims on this project totaled $[AMOUNT].
+The project has experienced [delays | cost overruns | disputes] due to [DESCRIPTION]. The Company [has filed claims | is negotiating change orders | OTHER]. As of [DATE], revenue recognized from unapproved change orders and claims on this project totaled $[AMOUNT], which has been recognized only to the extent it is probable that a significant reversal of cumulative revenue will not occur. {IF A LOSS CONTRACT:} The Company has recorded a provision of $[AMOUNT] for the remaining estimated loss on this contract.
 
 ---
 
@@ -141,11 +147,11 @@ Government contract revenue for the years ended [DATE]:
 The Company's federal contracts are subject to the Federal Acquisition Regulation (FAR) and various agency supplements. Compliance requirements include:
 
 - Cost accounting standards for contracts exceeding certain thresholds
-- Truth in Negotiations Act (TINA) requirements for negotiated contracts
+- Certified cost or pricing data requirements (the Truthful Cost or Pricing Data statute, formerly called the Truth in Negotiations Act or TINA) for negotiated contracts
 - Contract Disputes Act procedures for claims and disputes
 - Buy American Act requirements for domestic sourcing
 
-The Company's federal contracts are subject to audit by the Defense Contract Audit Agency (DCAA) or other government agencies. At [DATE], the Company has [XX] contract years open for audit. Management does not expect audits to result in material adjustments.
+The Company's federal contracts are subject to audit by the Defense Contract Audit Agency (DCAA) or other government agencies. At [DATE], the Company has [XX] contract years open for audit. {SUPPORT OR DELETE:} Management does not expect audits to result in material adjustments.
 
 ---
 
@@ -157,11 +163,11 @@ The Company's federal contracts are subject to audit by the Defense Contract Aud
 
 On [DATE], [GOVERNMENT AGENCY] terminated the Company's contract for [PROJECT NAME] for the convenience of the government. Under the termination for convenience provisions:
 
-- The Company is entitled to recover costs incurred plus a reasonable profit
+- The Company is entitled to recover allowable costs incurred plus a reasonable profit on work performed {profit is generally not allowed on a contract that would have been completed at a loss}
 - The Company has filed a termination claim of $[AMOUNT]
 - Settlement negotiations are [in progress | completed]
 
-At [DATE], the Company has recognized $[AMOUNT] in termination claim revenue based on management's assessment of probable recovery.
+At [DATE], the Company has recognized $[AMOUNT] in revenue from the termination claim. The amount is included only to the extent it is probable that a significant reversal of cumulative revenue will not occur.
 
 ---
 
@@ -206,7 +212,7 @@ The Company is currently negotiating renewal of the agreement and expects to rea
 
 A significant portion of the Company's projects require payment of prevailing wages as determined by:
 
-- The Davis-Bacon Act (federal projects)
+- The Davis-Bacon Act and related acts (federal and many federally assisted projects)
 - State prevailing wage laws
 - Local ordinances
 
@@ -303,7 +309,7 @@ The Company is committed to maintaining a safe work environment and complies wit
 | Experience Modification Rate (EMR) | [X.XX] | [X.XX] | 1.00 |
 | Lost workdays | [XX] | [XX] | — |
 
-The Company's workers' compensation Experience Modification Rate (EMR) of [X.XX] compares favorably to the industry average of 1.00, reflecting the Company's safety performance over the past three years.
+The Company's workers' compensation Experience Modification Rate (EMR) of [X.XX] is [below | at | above] the 1.00 average for its classifications. {A rate below 1.00 is better than average. The rate normally uses three earlier policy years and leaves out the most recent one, so it lags current performance.}
 
 {IF OSHA CITATIONS:}
 During [YEAR], the Company received [XX] OSHA citations resulting in penalties of $[AMOUNT]. The citations were related to [DESCRIPTION]. Corrective actions have been implemented.
@@ -318,12 +324,14 @@ During [YEAR], the Company received [XX] OSHA citations resulting in penalties o
 
 Certain of the Company's contracts require minimum participation levels by Minority Business Enterprises (MBE), Women Business Enterprises (WBE), and Disadvantaged Business Enterprises (DBE).
 
+> **Drafting note (December 2026):** The federal DBE program changed. A USDOT interim final rule effective October 3, 2025, largely kept by the [final rule of September 25, 2026](https://www.federalregister.gov/documents/2026/09/25/2026-19688/disadvantaged-business-enterprise-and-airport-concession-disadvantaged-business-enterprise-program), removed race- and sex-based presumptions and requires every certified firm to be re-evaluated on individual evidence. Some agencies, including [TxDOT](https://www.txdot.gov/content/dam/docs/division/civ/dbe-sbe-hub/dbe-program-update-statement-100325.pdf), suspended contract goals. Confirm the Company's current certification and each contract's current goal before using this template. State and local MBE/WBE programs have their own rules.
+
 During [YEAR]:
 - [XX]% of subcontract dollars were awarded to certified MBE/WBE/DBE firms
 - The Company met participation requirements on [XX]% of contracts with such requirements
 
 {IF THE COMPANY IS CERTIFIED:}
-[COMPANY NAME] is certified as a [MBE | WBE | DBE | HUBZone | Service-Disabled Veteran-Owned | OTHER] business by [CERTIFYING AGENCY]. This certification provides competitive advantages on [government | private] contracts with diversity requirements.
+[COMPANY NAME] is certified as a [MBE | WBE | DBE | HUBZone | Service-Disabled Veteran-Owned | OTHER] business by [CERTIFYING AGENCY]. This certification may make the Company eligible for certain [government | private] contracting programs.
 
 ---
 
@@ -380,7 +388,6 @@ The Company has the following capacity to pursue and finance construction projec
 | Bonding capacity - aggregate | $[AMOUNT] |
 | Line of credit availability | $[AMOUNT] |
 | Current liquidity (cash plus availability) | $[AMOUNT] |
-| Maximum project size (based on resources) | $[AMOUNT] |
 
 These resources support the Company's ability to pursue projects within its strategic plan and risk parameters.
 
@@ -401,7 +408,7 @@ The Company is involved in various claims and disputes arising from construction
 - Change order disputes
 - Acceleration claims
 
-At [DATE], the Company has pending claims against owners and others totaling approximately $[AMOUNT]. Revenue of $[AMOUNT] has been recognized from claims where recovery is probable.
+At [DATE], the Company has pending claims against owners and others totaling approximately $[AMOUNT]. Revenue of $[AMOUNT] has been recognized from these claims, only to the extent it is probable that a significant reversal of cumulative revenue will not occur.
 
 *Claims Against the Company*
 - Construction defect allegations
@@ -409,7 +416,7 @@ At [DATE], the Company has pending claims against owners and others totaling app
 - Subcontractor claims
 - Back charges
 
-At [DATE], claims against the Company total approximately $[AMOUNT]. The Company has accrued $[AMOUNT] for probable liabilities.
+At [DATE], claims against the Company total approximately $[AMOUNT]. The Company has accrued $[AMOUNT] for probable liabilities. {IF APPLICABLE:} The reasonably possible loss in excess of the amount accrued is [$[AMOUNT] to $[AMOUNT] | not estimable].
 
 See Note [X] - Commitments and Contingencies for additional information.
 

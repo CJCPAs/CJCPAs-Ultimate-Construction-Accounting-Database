@@ -1,5 +1,7 @@
 # Audit Report Considerations for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The audit report communicates the auditor's opinion on whether the financial statements are fairly presented. Construction company audits may involve unique reporting considerations related to estimates, going concern, and emphasis matters.
@@ -19,6 +21,7 @@ The audit report communicates the auditor's opinion on whether the financial sta
 | Signature | Firm name |
 | Date | Date of sufficient appropriate evidence |
 | Location | City and state |
+| Going Concern Section (if applicable) | Separate headed section when substantial doubt remains |
 
 ### Sample Unmodified Opinion
 
@@ -31,14 +34,14 @@ XYZ Construction Company
 Opinion
 
 We have audited the financial statements of XYZ Construction Company, 
-which comprise the balance sheet as of December 31, 2024, and the 
+which comprise the balance sheet as of December 31, 2026, and the 
 related statements of income, changes in stockholders' equity, and 
 cash flows for the year then ended, and the related notes to the 
 financial statements.
 
 In our opinion, the accompanying financial statements present fairly, 
 in all material respects, the financial position of XYZ Construction 
-Company as of December 31, 2024, and the results of its operations 
+Company as of December 31, 2026, and the results of its operations 
 and its cash flows for the year then ended in accordance with 
 accounting principles generally accepted in the United States 
 of America.
@@ -70,7 +73,7 @@ In preparing the financial statements, management is required to
 evaluate whether there are conditions or events, considered in the 
 aggregate, that raise substantial doubt about XYZ Construction 
 Company's ability to continue as a going concern for one year 
-after the date the financial statements are issued.
+after the date the financial statements are available to be issued.
 
 Auditor's Responsibilities for the Audit of the Financial Statements
 
@@ -149,7 +152,7 @@ States of America require revenue to be recognized over time for
 contracts meeting the criteria of ASC 606. Had the Company applied 
 the percentage-of-completion method, contract revenue would have 
 increased by $X, costs would have increased by $X, and net income 
-would have increased by $X for the year ended December 31, 2024. 
+would have increased by $X for the year ended December 31, 2026. 
 Additionally, total assets would have increased by $X and 
 stockholders' equity would have increased by $X.
 ```
@@ -178,7 +181,7 @@ adjustments to revenue and related accounts might be necessary.
 
 | Situation | Required/Optional |
 |-----------|-------------------|
-| Going concern | Required if substantial doubt |
+| Going concern | Not an emphasis paragraph: a separate section is **required** if substantial doubt remains (see below) |
 | Change in accounting principle | Required |
 | Significant estimates uncertainty | Optional |
 | Significant related party transactions | Optional |
@@ -186,20 +189,23 @@ adjustments to revenue and related accounts might be necessary.
 
 ### Going Concern Example
 
+If, after considering management's plans, substantial doubt remains, AU-C 570 requires a separate section with the heading below. State plainly that substantial doubt exists; do not use conditional language such as "may" or "if." If disclosure is inadequate, modify the opinion.
+
 ```
-Emphasis of Matter — Going Concern
+Substantial Doubt About the Company's Ability to Continue as a 
+Going Concern
 
 The accompanying financial statements have been prepared assuming 
 that the Company will continue as a going concern. As discussed in 
-Note X to the financial statements, the Company has experienced 
-recurring losses from operations and has a working capital deficiency. 
-Additionally, the Company's bonding capacity has been reduced by its 
-surety. These conditions raise substantial doubt about the Company's 
-ability to continue as a going concern. Management's plans regarding 
-these matters are also described in Note X. The financial statements 
-do not include any adjustments that might result from the outcome 
-of this uncertainty. Our opinion is not modified with respect to 
-this matter.
+Note X to the financial statements, the Company has suffered 
+recurring losses from operations, has a working capital deficiency, 
+has had its bonding capacity reduced by its surety, and has stated 
+that substantial doubt exists about the Company's ability to 
+continue as a going concern. Management's evaluation of the events 
+and conditions and management's plans regarding these matters are 
+also described in Note X. The financial statements do not include 
+any adjustments that might result from the outcome of this 
+uncertainty. Our opinion is not modified with respect to this matter.
 ```
 
 ### Significant Estimate Example
@@ -220,7 +226,7 @@ respect to this matter.
 ### Supplementary Information
 
 ```
-Other Matter
+Supplementary Information
 
 Our audit was conducted for the purpose of forming an opinion on 
 the financial statements as a whole. The accompanying schedule 
@@ -255,7 +261,7 @@ Opinion
 In our opinion, the accompanying financial statements present 
 fairly, in all material respects, the assets, liabilities, and 
 equity arising from cash transactions of XYZ Construction Company 
-as of December 31, 2024, and its revenue collected and expenses 
+as of December 31, 2026, and its revenue collected and expenses 
 paid for the year then ended in accordance with the cash basis 
 of accounting described in Note X.
 
@@ -279,11 +285,11 @@ with respect to this matter.
 Opinion
 
 In our opinion, the accompanying financial statements present 
-fairly, in all material respects, the financial position of 
-XYZ Construction Company as of December 31, 2024, and the 
-results of its operations and its cash flows for the year then 
-ended in accordance with the basis of accounting the Company 
-uses for federal income tax purposes.
+fairly, in all material respects, the assets, liabilities, and 
+equity of XYZ Construction Company as of December 31, 2026, and 
+its revenue and expenses for the year then ended in accordance 
+with the basis of accounting the Company uses for federal income 
+tax purposes described in Note X.
 
 Emphasis of Matter — Basis of Accounting
 

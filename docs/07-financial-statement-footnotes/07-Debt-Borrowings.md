@@ -1,8 +1,10 @@
 # Debt and Borrowings Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
-Construction companies typically utilize various forms of debt financing, including lines of credit, term loans, equipment financing, and bonds. These disclosures provide information about the nature, terms, and maturities of debt obligations.
+Construction companies typically utilize various forms of debt financing, including lines of credit, term loans, and equipment financing. (Surety bonds are not debt; see [Insurance and Bonding](19-Insurance-Bonding.md).) These disclosures provide information about the nature, terms, and maturities of debt obligations.
 
 ---
 
@@ -55,7 +57,9 @@ Long-term debt consists of the following:
 
 **Revolving Line of Credit**
 
-The Company has a revolving line of credit agreement with [BANK NAME] providing for borrowings up to $[AMOUNT]. The line of credit bears interest at [SOFR | Prime Rate] plus [X.XX]% (effective rate of [X.XX]% at [DATE]) and is secured by [accounts receivable, inventory, equipment, and other assets | substantially all assets] of the Company. The line of credit matures on [DATE] and is subject to annual renewal.
+The Company has a revolving line of credit agreement with [BANK NAME] providing for borrowings up to $[AMOUNT]. The line of credit bears interest at [SOFR | Prime Rate] plus [X.XX]% (effective rate of [X.XX]% at [DATE]) and is secured by [accounts receivable, inventory, equipment, and other assets | substantially all assets] of the Company. The line of credit matures on [DATE] {IF APPLICABLE: and is subject to annual renewal}.
+
+> **Drafting note on classification:** A revolver with both a subjective acceleration clause and a lockbox that applies receipts to the balance is generally current whatever its stated maturity (ASC 470-10-45-5). FASB proposed changes to this area on December 17, 2026 (comments due February 16, 2027); a proposal is not GAAP. Check [FASB exposure documents](https://fasb.org/archive/exposure-documents) for status.
 
 At [DATE] and [PRIOR YEAR DATE], borrowings outstanding on the line of credit were $[AMOUNT] and $[AMOUNT], respectively. Available borrowing capacity at [DATE] was $[AMOUNT].
 
@@ -259,6 +263,8 @@ The Company's credit facilities require compliance with certain financial covena
 
 ### Template 3: Covenant Violation Disclosure
 
+> **Drafting note: a waiver alone does not keep the debt noncurrent.** Debt that is callable at the balance sheet date because of a violation is current unless, broadly, (1) the lender has waived or lost the right to call it for more than one year (or operating cycle, if longer) from the balance sheet date, or (2) the agreement has a grace period and cure within it is probable (ASC 470-10-45-11). Even with a waiver, assess whether it is probable the same or a stricter covenant will be missed at a measurement date in the next 12 months (ASC 470-10-45-1). A 60-day or "this quarter only" waiver often leaves the debt current. See [Deloitte's roadmap](https://dart.deloitte.com/USDART/home/codification/liabilities/asc470-10/roadmap-debt/chapter-13-balance-sheet-classification/13-5-credit-related-covenant-violations) and [RSM's guide](https://www.rsmus.com/insights/financial-reporting/fundamentals-of-debt-classification). Reclassified debt can also trigger a working capital covenant and raises a [going concern](16-Going-Concern.md) question.
+
 **Debt Covenant Violation**
 
 As of [DATE], the Company was not in compliance with the [COVENANT NAME] covenant under its credit agreement. The covenant requires [COVENANT REQUIREMENT], and the Company's actual ratio was [ACTUAL RATIO].
@@ -266,10 +272,10 @@ As of [DATE], the Company was not in compliance with the [COVENANT NAME] covenan
 {CHOOSE ONE:}
 
 *Option A - Waiver Obtained:*
-The Company obtained a waiver of the covenant violation from the lender on [DATE]. The waiver is effective through [DATE], at which time the covenant will be reinstated.
+The Company obtained a waiver of the covenant violation from the lender on [DATE]. The lender has waived its right to demand repayment as a result of this violation through [DATE]. {STATE THE CLASSIFICATION:} The related debt of $[AMOUNT] is classified as [noncurrent, because the waiver extends more than one year from the balance sheet date and management believes it is not probable that the Company will violate the covenant within the next twelve months | current].
 
 *Option B - Amendment Obtained:*
-On [DATE], the Company entered into an amendment to the credit agreement that [modified the covenant requirements | replaced the violated covenant with new requirements]. The Company is in compliance with the amended covenants.
+On [DATE], the Company entered into an amendment to the credit agreement that [modified the covenant requirements | replaced the violated covenant with new requirements]. The Company is in compliance with the amended covenants and [does | does not] expect to remain in compliance for the next twelve months. The related debt of $[AMOUNT] is classified as [current | noncurrent].
 
 *Option C - Acceleration Risk:*
 The lender has the right to accelerate the debt upon the occurrence of a covenant violation. As of [DATE], the lender has not exercised this right. Due to the potential for acceleration, the entire outstanding balance of $[AMOUNT] has been classified as current. The Company is actively negotiating with the lender regarding waiver or amendment of the covenant.
@@ -347,13 +353,13 @@ The Company has outstanding letters of credit as follows:
 
 | Purpose | Amount | Expiration |
 |---------|--------|------------|
-| Performance bonds | $[AMOUNT] | Various |
+| Contract performance / surety collateral | $[AMOUNT] | Various |
 | Insurance collateral | [AMOUNT] | [DATE] |
 | Utility deposits | [AMOUNT] | Various |
 | Other | [AMOUNT] | Various |
 | **Total letters of credit** | **$[AMOUNT]** |  |
 
-Letters of credit reduce availability under the Company's revolving credit facility.
+Letters of credit reduce availability under the Company's revolving credit facility. {Do not list surety bonds here. A letter of credit posted *to* a surety as collateral does belong in the table.}
 
 ---
 
@@ -363,7 +369,7 @@ Letters of credit reduce availability under the Company's revolving credit facil
 
 **Debt Issuance Costs**
 
-The Company capitalizes costs directly associated with obtaining debt financing, including bank fees, legal fees, and other direct costs. These costs are amortized to interest expense over the term of the related debt using the effective interest method.
+The Company capitalizes costs directly associated with obtaining debt financing, including bank fees, legal fees, and other direct costs. These costs are amortized to interest expense over the term of the related debt using the effective interest method. Costs related to term debt are presented as a direct reduction of the debt; costs related to the revolving line of credit are presented [as an asset | IDENTIFY].
 
 |  | [DATE] | [PRIOR YEAR DATE] |
 |--|--------|-------------------|
@@ -379,13 +385,14 @@ Amortization of debt issuance costs was $[AMOUNT] and $[AMOUNT] for the years en
 
 ### Template: Fair Value Disclosure
 
+*Entities that are not public business entities are generally not required to disclose the fair value of debt carried at amortized cost (ASC 825-10-50, as amended by ASU 2016-01). Include this only if required or chosen.*
+
 **Fair Value of Debt**
 
 The estimated fair value of the Company's long-term debt is as follows:
 
-|  | [DATE] | [PRIOR YEAR DATE] |
-|--|--------|-------------------|
-| | Carrying Value | Fair Value | Carrying Value | Fair Value |
+|  | [DATE] Carrying Value | [DATE] Fair Value | [PRIOR YEAR DATE] Carrying Value | [PRIOR YEAR DATE] Fair Value |
+|--|--------|--------|--------|--------|
 | Variable rate debt | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] | $[AMOUNT] |
 | Fixed rate debt | [AMOUNT] | [AMOUNT] | [AMOUNT] | [AMOUNT] |
 | **Total** | **$[AMOUNT]** | **$[AMOUNT]** | **$[AMOUNT]** | **$[AMOUNT]** |
@@ -427,7 +434,9 @@ On [DATE], the Company amended its credit agreement with [BANK NAME]. Key change
 - [CHANGE 3 - e.g., Reduced interest rate margin by X basis points]
 - [CHANGE 4 - e.g., Modified financial covenant requirements]
 
-The amendment was accounted for as a [modification | extinguishment] of debt. {IF EXTINGUISHMENT: The Company recognized a loss on extinguishment of $[AMOUNT] related to unamortized debt issuance costs.}
+The amendment was accounted for as a [modification | extinguishment] of debt. {IF EXTINGUISHMENT: The Company recognized a [gain | loss] on extinguishment of $[AMOUNT], including the write-off of unamortized debt issuance costs of $[AMOUNT].}
+
+> **Drafting note:** Before concluding, a borrower in financial difficulty that received a concession must first apply the troubled debt restructuring model (ASC 470-60). ASU 2022-02 eliminated that model for creditors only, not borrowers. Revolver amendments follow their own test (ASC 470-50-40-21).
 
 ---
 
@@ -443,6 +452,8 @@ On [DATE], subsequent to the balance sheet date, the Company refinanced its exis
 - A $[AMOUNT] term loan maturing [DATE]
 
 The refinancing [resulted in | did not result in] significant changes to the Company's borrowing costs and covenant requirements.
+
+{IF SHORT-TERM DEBT IS CLASSIFIED AS NONCURRENT BECAUSE OF THE REFINANCING:} Because the Company completed the long-term refinancing before the financial statements were [issued | available to be issued], $[AMOUNT] of debt otherwise due within one year has been classified as noncurrent at [DATE] (ASC 470-10-45-14).
 
 ---
 

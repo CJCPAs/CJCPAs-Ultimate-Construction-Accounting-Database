@@ -1,6 +1,8 @@
-# Section 07: WIP Audit - THE BIG SECTION
+# Section 07: WIP Audit
 
-## The Complete Guide to Auditing the Work-in-Progress Schedule
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer-1).*
+
+## Guide to Auditing the Work-in-Progress Schedule
 
 ---
 
@@ -16,7 +18,7 @@
 4. [Sample Selection](#4-sample-selection)
 5. [Testing Contract Amounts](#5-testing-contract-amounts)
 6. [Testing Costs to Date](#6-testing-costs-to-date)
-7. [Testing Estimates to Complete (THE CRITICAL TEST)](#7-testing-estimates-to-complete)
+7. [Testing Estimates to Complete (THE CRITICAL TEST)](#7-testing-estimates-to-complete-the-critical-test)
 8. [Recalculating Revenue and Gross Profit](#8-recalculating-revenue-and-gross-profit)
 9. [Testing Billings](#9-testing-billings)
 10. [Analyzing Over/Under Billings](#10-analyzing-overunder-billings)
@@ -61,7 +63,7 @@
 
 ### Audit Standards Requirements
 
-**AU-C Section 540 - Auditing Accounting Estimates**
+**AU-C Section 540 - Auditing Accounting Estimates** (as revised by SAS 143, periods ending on or after December 15, 2023)
 
 The WIP schedule contains significant estimates:
 - Estimated costs to complete
@@ -70,7 +72,7 @@ The WIP schedule contains significant estimates:
 
 **Auditor must:**
 - Evaluate reasonableness of estimates
-- Test data underlying estimates
+- Test the methods, significant assumptions, and data behind the estimates
 - Consider management bias
 - Evaluate outcomes of prior estimates
 
@@ -124,6 +126,11 @@ Per AU-C 315, WIP estimates are typically a **significant risk** requiring:
 - More persuasive audit evidence
 - Testing of management's process
 - Evaluation of assumptions
+- Evaluation of how the related controls are designed and whether they are in place, even if you will not rely on them
+
+**Risk assessment (SAS 145):** inherent risk is placed on a spectrum, and significant risks sit at the upper end. If you do not test whether controls work, the assessed risk of material misstatement equals inherent risk. You cannot lower it because the system looks good.
+
+**Joint venture jobs audited by another firm:** SAS 149 (group audits) applies to periods ending on or after December 15, 2026.
 
 ---
 
@@ -155,7 +162,8 @@ PHASE 3: TEST COMPONENTS
 PHASE 4: EVALUATE
 ├── Analyze results
 ├── Identify exceptions
-├── Project to population
+├── Project to population (statistical or representative samples
+│   only; jobs picked by judgment cannot be projected)
 ├── Conclude on WIP
 └── Propose adjustments
 ```
@@ -178,6 +186,8 @@ PHASE 4: EVALUATE
 ---
 
 ### Dual-Purpose Testing
+
+(In the auditing standards, a "dual-purpose test" means one that tests a control and a balance at the same time. Here it only means that WIP work supports several areas.)
 
 WIP testing serves multiple purposes:
 1. Revenue recognition (income statement)
@@ -253,7 +263,7 @@ Contract    Revenue     Cumulative    Selected?
 ```
 ABC CONSTRUCTION, INC.
 WIP Sample Selection
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
 POPULATION:
@@ -313,18 +323,18 @@ Job 2401 - Main Street Office Building
 
 ORIGINAL CONTRACT:
   Owner: Jones Development LLC
-  Contract Date: March 15, 2024
+  Contract Date: March 16, 2026
   Original Contract Amount: $1,350,000 [traced to signed contract]
 
 APPROVED CHANGE ORDERS:
-  CO #1 - Additional foundation work (4/20/24)    $ 85,000 [approved ✓]
-  CO #2 - Electrical upgrade (6/15/24)              45,000 [approved ✓]
-  CO #3 - Parking modifications (9/10/24)           20,000 [approved ✓]
+  CO #1 - Additional foundation work (4/20/26)    $ 85,000 [approved ✓]
+  CO #2 - Electrical upgrade (6/15/26)              45,000 [approved ✓]
+  CO #3 - Parking modifications (9/10/26)           20,000 [approved ✓]
                                                   ─────────
   Total Approved COs                              $ 150,000
 
 PENDING/UNAPPROVED CHANGE ORDERS:
-  CO #4 - Foundation overrun (pending)            $ 35,000 [not included - OK]
+  CO #4 - Foundation overrun (pending)            $ 35,000 [not included - see Section 12]
 
 CONTRACT AMOUNT PER WIP:                          $1,500,000
 CONTRACT AMOUNT PER TESTING:                      $1,500,000
@@ -346,7 +356,8 @@ Verify costs recorded to the job are accurate, complete, and properly classified
 | **Test labor charges** | Verify payroll allocation |
 | **Test material charges** | Vouch to invoices |
 | **Test subcontractor costs** | Vouch to invoices, contracts |
-| **Test equipment charges** | Verify rate and hours |
+| **Test equipment charges** | Verify rate and hours; internal rates should not include profit |
+| **Uninstalled materials** | Ask for significant materials bought but not installed. In the contractor's control = inventory. In the customer's control = test the four conditions of ASC 606-10-55-21(b) |
 | **Cutoff testing** | Proper period |
 
 ---
@@ -357,7 +368,7 @@ Verify costs recorded to the job are accurate, complete, and properly classified
 ABC CONSTRUCTION, INC.
 Job Cost Testing
 Job 2401 - Main Street Office Building
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
 COSTS TO DATE PER WIP: $720,000
@@ -380,9 +391,9 @@ Coverage: 35% of costs tested to supporting documentation
 DETAIL OF ITEMS TESTED:
 
 Labor - 3 payroll periods selected:
-  PP ending 10/15/24: $15,200 [traced to payroll register, timesheets ✓]
-  PP ending 11/15/24: $14,800 [traced to payroll register, timesheets ✓]
-  PP ending 12/15/24: $15,000 [traced to payroll register, timesheets ✓]
+  PP ending 10/15/26: $15,200 [traced to payroll register, timesheets ✓]
+  PP ending 11/15/26: $14,800 [traced to payroll register, timesheets ✓]
+  PP ending 12/15/26: $15,000 [traced to payroll register, timesheets ✓]
 
 Materials - 5 invoices selected:
   ABC Supply - Invoice #45123: $18,500 [vouched to invoice, PO, receiving ✓]
@@ -453,7 +464,7 @@ CONCLUSION: Costs to date are fairly stated.
 
 ```
 Job 2401 - Estimate to Complete Detail
-As of December 31, 2024
+As of December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
 Category          Original    Costs      Remaining    ETC per      Variance
@@ -495,14 +506,19 @@ Analysis:
 - Total estimated costs increased 2% vs. original budget
 - Contract price increased 11% due to change orders
 - Net impact: GP% increased from 26% to 32%
-- Change seems reasonable given approved change orders
+
+STOP AND CHECK: the COs added $150,000 of price but total cost rose
+only $20,000. Change order work normally has its own cost. Before
+accepting 32%, get the cost estimates behind CO #1-#3 and trace that
+cost to costs to date or the ETC. If it is missing, ETC is understated
+and revenue is overstated.
 
 Prior Period Comparison:
-  6/30/24 GP%: 28%
-  9/30/24 GP%: 30%
-  12/31/24 GP%: 32%
-
-GP% trending favorably as COs exceed cost growth
+  Date       Contract      Total Est.    GP%
+  3/31/26    $1,350,000    $1,000,000    25.9%
+  6/30/26     1,480,000     1,010,000    31.8%  (CO #1, #2)
+  9/30/26     1,500,000     1,015,000    32.3%  (CO #3)
+  12/31/26    1,500,000     1,020,000    32.0%
 ```
 
 ---
@@ -517,24 +533,25 @@ Job 2401 - Cost Trend Analysis
 
                     Month        Costs       Cumulative    Trend
 ────────────────────────────────────────────────────────────────────────
-April 2024         $ 85,000    $  85,000
+April 2026         $ 85,000    $  85,000
 May                  95,000       180,000
 June                110,000       290,000
 July                 90,000       380,000
 August               85,000       465,000
 September            80,000       545,000
-October              75,000       620,000    Declining - expected as
-November             55,000       675,000    job nears completion
-December             45,000       720,000
+October              75,000       620,000    Slowing - ask why, with
+November             55,000       675,000    about 29% of cost still
+December             45,000       720,000    to go
                   ─────────
 Average Monthly    $ 80,000
 
 Remaining per ETC: $300,000
-At current rate:   3.75 months to complete
-Expected completion: March 2024
+At average rate ($80,000):         3.75 months (late April 2027)
+At Nov-Dec rate ($50,000):         6 months (end of June 2027)
 
-PM estimate for completion: April 2024
-Difference appears reasonable given expected ramp-down
+PM estimate for completion: June 2027
+Consistent with the recent spending rate. Compare with the contract
+completion date and consider liquidated damages if it is earlier.
 ```
 
 ---
@@ -547,22 +564,25 @@ Review costs incurred after year-end (through fieldwork date):
 
 ```
 Job 2401 - Subsequent Cost Analysis
-Period: January 1 - February 15, 2025
+Period: January 1 - February 15, 2027
 ────────────────────────────────────────────────────────────────────────
 
-ETC at 12/31/24: $300,000
+ETC at 12/31/26: $300,000
 
 Costs incurred 1/1 - 2/15:
   January costs: $52,000
   February costs (partial): $28,000
   Total subsequent: $80,000
 
-Remaining ETC at 2/15/25: $220,000
+PM's fresh ETC at 2/15/27: $220,000
+  (re-estimated by the PM; subtracting $80,000 from the old ETC
+   proves nothing)
 
 Analysis:
-- Costs are tracking as expected
+- $80,000 spent + $220,000 still to spend = $300,000, agrees to 12/31 ETC
+- $220,000 over 4.5 months = about $49,000/month, in line with
+  recent spending and a June finish
 - No indication ETC was understated
-- Project manager confirms on track
 ```
 
 ---
@@ -593,12 +613,13 @@ ETC PER WIP: $300,000
 
 EVALUATION PROCEDURES:
 
-1. PM Interview (conducted 2/10/25):
+1. PM Interview (conducted 2/10/27):
    - Met with John Smith, Project Manager
    - Job approximately 70-75% complete physically
-   - Remaining work: MEP rough-in, drywall, finishes
+   - Remaining work: MEP trim, finishes, parking
    - No known problems or disputes
-   - Expected completion: April 2025
+   - Expected completion: June 2027
+   - Physical status agreed to site visit / architect's reports
 
 2. ETC Detail Review:
    - Obtained detailed ETC by cost category
@@ -608,15 +629,15 @@ EVALUATION PROCEDURES:
 3. Budget Comparison:
    - Total est. cost 2% over original budget
    - Explained by material price increases
-   - Change orders cover cost growth plus margin
+   - Costs of CO #1-#3 traced to costs to date and ETC; savings in
+     other categories agreed to subcontracts and purchase orders
 
 4. Trend Analysis:
-   - Monthly costs declining as expected
-   - Run rate supports ETC
+   - Recent run rate supports ETC and a June finish
 
 5. Subsequent Costs:
-   - Reviewed costs through 2/15/25
-   - $80,000 incurred, tracking as expected
+   - Reviewed costs through 2/15/27
+   - $80,000 incurred; PM's fresh ETC of $220,000 agrees in total
    - No indication of issues
 
 6. Historical Accuracy:
@@ -714,15 +735,15 @@ BILLINGS PER WIP: $850,000
 
 BILLING DETAIL:
   Pay App   Date        Amount      Retention    Net Billed
-  #1       4/30/24    $ 125,000    $ 12,500     $ 112,500
-  #2       5/31/24      150,000      15,000       135,000
-  #3       6/30/24      175,000      17,500       157,500
-  #4       7/31/24      125,000      12,500       112,500
-  #5       8/31/24      100,000      10,000        90,000
-  #6       9/30/24       75,000       7,500        67,500
-  #7       10/31/24      50,000       5,000        45,000
-  #8       11/30/24      35,000       3,500        31,500
-  #9       12/31/24      15,000       1,500        13,500
+  #1       4/30/26    $ 125,000    $ 12,500     $ 112,500
+  #2       5/31/26      150,000      15,000       135,000
+  #3       6/30/26      175,000      17,500       157,500
+  #4       7/31/26      125,000      12,500       112,500
+  #5       8/31/26      100,000      10,000        90,000
+  #6       9/30/26       75,000       7,500        67,500
+  #7       10/31/26      50,000       5,000        45,000
+  #8       11/30/26      35,000       3,500        31,500
+  #9       12/31/26      15,000       1,500        13,500
                      ──────────    ─────────    ──────────
   Total              $ 850,000    $ 85,000     $ 765,000
 
@@ -788,9 +809,9 @@ Billings to Date (tested)                 (850,000)
 Underbilling                           $   208,824
 
 Analysis:
-- Underbilling = 24.5% of revenue earned
+- Underbilling = 19.7% of revenue earned
 - Represents approximately 2 months of billing
-- Last billing 12/31/24 = $15,000 (low billing in December)
+- Last billing 12/31/26 = $15,000 (low billing in December)
 
 Explanation per Management:
 - December billing submitted late due to holidays
@@ -798,7 +819,7 @@ Explanation per Management:
 - No disputes or collection concerns
 
 Subsequent Billing Review:
-- January 2025 billing: $175,000 [verified to pay application]
+- January 2027 billing: $175,000 [verified to pay application]
 - Underbilling position reduced as expected
 
 Conclusion:
@@ -813,7 +834,9 @@ Conclusion:
 
 ### Critical Requirement
 
-**If Total Estimated Cost > Contract Amount, entire loss must be recognized immediately.**
+**If Total Estimated Cost > Contract Amount, entire loss must be recognized immediately (ASC 605-35-25-45).** For this test, estimate the contract amount without the variable-consideration constraint.
+
+**Provision to test = total expected loss × (1 - % complete).** The rest has already gone through revenue and cost. A provision for the *full* loss on a job already under way double counts and is itself an audit adjustment.
 
 ### Loss Contract Testing
 
@@ -835,7 +858,7 @@ If NEGATIVE → LOSS CONTRACT
 ```
 ABC CONSTRUCTION, INC.
 Loss Contract Evaluation
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
                                                     Projected
@@ -855,10 +878,17 @@ Original Contract: $950,000
 Total Estimated Cost: $1,050,000
 Projected Loss: ($100,000)
 
-Per WIP, loss provision of $100,000 has been recorded:
-  Dr. Loss on Construction Contracts    100,000
-      Cr. Provision for Loss                    100,000
+Costs to Date (tested):          $630,000
+% Complete:  $630,000 / $1,050,000 = 60%
+Revenue Earned:  60% × $950,000 = $570,000
+Loss already in revenue and cost:  $570,000 - $630,000 = ($60,000)
+Provision required:  $100,000 × (1 - 60%) = $40,000
 
+Per GL, loss provision of $40,000 has been recorded:
+  Dr. Cost of Revenue - Loss Provision   40,000
+      Cr. Provision for Loss                     40,000
+
+Total loss recognized: $60,000 + $40,000 = $100,000 ✓
 Verified calculation is correct ✓
 Loss provision properly recorded ✓
 ```
@@ -875,10 +905,10 @@ Loss provision properly recorded ✓
 
 | Question | Consideration |
 |----------|--------------|
-| Basis for claim | Legal/contractual support |
+| Basis for claim | Is there an enforceable right to payment? |
 | Historical experience | Similar COs approved? |
 | Amount estimable | Can amount be determined? |
-| Collection probable | Highly probable constraint |
+| Constraint (ASC 606-10-32-11) | Is it **probable** that including it will not cause a significant reversal of revenue? |
 | Included in WIP? | Should it be? |
 
 ### Unapproved CO Workpaper
@@ -892,7 +922,7 @@ Job 2401
 PENDING CHANGE ORDER: CO #4 - Foundation Overrun
 
 Amount Claimed: $35,000
-Status: Submitted 11/15/24, awaiting owner response
+Status: Submitted 11/15/26, awaiting owner response
 
 Evaluation:
 - Differing site conditions discovered
@@ -902,17 +932,20 @@ Evaluation:
 - Owner has not disputed, just not formally approved
 
 ASC 606 Variable Consideration Analysis:
-- Is it highly probable reversal won't occur?
+- Is it probable that no significant revenue reversal will occur?
 - Historical experience suggests yes
 - No indication owner will dispute
 
 Management's Treatment:
-- NOT included in contract amount (conservative)
-- Appropriate given uncertainty
+- NOT included in contract amount ("conservative")
 
 Conclusion:
-- Treatment is acceptable
-- Disclose in commitments/contingencies note
+- ASC 606 is not optional here. If the amount passes the constraint, it
+  belongs in the transaction price. Leaving it out is a possible
+  misstatement, not a safe choice
+- Maximum effect: 70.59% × $35,000 = $24,706 revenue understated
+- Post to summary of uncorrected misstatements; not material alone
+- Confirm that the CO #4 costs are in costs to date and ETC either way
 ```
 
 ---
@@ -922,9 +955,9 @@ Conclusion:
 | Criterion | Required for Recognition |
 |-----------|-------------------------|
 | Legal/contractual basis | Yes |
-| Amount determinable | Yes |
+| Amount can be estimated (expected value or most likely amount) | Yes |
 | Evidence supports | Yes |
-| Collection highly probable | Yes (constraint) |
+| Probable that no significant revenue reversal will occur | Yes (constraint). This is about the revenue estimate, not the customer's ability to pay |
 
 ---
 
@@ -939,13 +972,14 @@ Job 2401 - GP% Trend
 ────────────────────────────────────────────────────────────────────────
 
 Period          GP%        Change      Notes
-3/31/24        28.0%         -         Project start
-6/30/24        29.5%       +1.5%       CO #1 approved
-9/30/24        31.0%       +1.5%       CO #2 approved
-12/31/24       32.0%       +1.0%       CO #3 approved
+3/31/26        25.9%         -         Project start
+6/30/26        31.8%       +5.9%       CO #1 and #2 approved
+9/30/26        32.3%       +0.5%       CO #3 approved
+12/31/26       32.0%       -0.3%       Cost growth
 
-Trend: GP% increasing due to change orders
-Conclusion: Trend is explained and reasonable
+Trend: GP% rose with change orders
+Conclusion: A 6-point jump is unusual. Accepted only because the CO costs
+were traced to costs to date and ETC (Section 7)
 ```
 
 ---
@@ -957,14 +991,14 @@ Conclusion: Trend is explained and reasonable
 ```
 ABC CONSTRUCTION, INC.
 WIP Analytical Review
-December 31, 2024
+December 31, 2026
 ────────────────────────────────────────────────────────────────────────
 
-Metric                    2024        2023        Change      Expectation
+Metric                    2026        2025        Change      Expectation
 ────────────────────────────────────────────────────────────────────────
 Total Contract Value    $18.5M      $15.2M       +21.7%      Growth
 Total Revenue           $12.7M      $10.5M       +21.0%      Consistent
-Avg GP%                   18.5%       17.8%       +0.7%      Reasonable
+Avg GP%                   18.2%       17.8%       +0.4%      Reasonable
 Underbillings            $380K       $310K       +22.6%      With growth
 Overbillings             $275K       $220K       +25.0%      With growth
 Net Under/(Over)         $105K        $90K       +16.7%      Reasonable
@@ -981,13 +1015,14 @@ Conclusion: Analytics are consistent with expectations.
 ```
 Beginning WIP (costs + GP)              $ 8,500,000
 Add: Costs incurred current year          9,200,000
-Add: New contracts started                6,500,000
-Less: Completed contracts                (7,450,000)
+Add: Expected GP on those costs           2,046,944
+     ($9,200,000 × 18.2% / 81.8%)
+Less: Completed contracts (costs + GP)   (7,050,000)
                                         ───────────
-Expected Ending WIP                     $16,750,000
+Expected Ending WIP (costs + GP)        $12,696,944
 
-Actual Ending WIP                       $16,800,000
-Difference                              $    50,000 (0.3%)
+Actual Ending WIP (revenue to date)     $12,750,000
+Difference                              $    53,056 (0.4%)
 
 Conclusion: Within expected range
 ```
@@ -1030,7 +1065,9 @@ Conclusion: Within expected range
 - Total estimated cost > contract amount
 - No loss provision recorded
 
-**Impact:** Overstated assets, understated liability
+**Impact:** Overstated profit, understated liability
+
+**Also look for the reverse:** a provision for the full loss on a job already under way, which double counts the part already recognized
 
 ---
 
@@ -1039,8 +1076,8 @@ Conclusion: Within expected range
 **Issue:** Unapproved change orders in contract amount
 
 **Indicators:**
-- CO included without approval
-- Uncertain collection
+- CO included without an enforceable right to payment
+- No analysis of whether it is probable that a significant revenue reversal will not occur (the constraint)
 
 **Impact:** Overstated revenue
 
@@ -1105,9 +1142,9 @@ WIP-100+  Individual Job Workpapers
 ═══════════════════════════════════════════════════════════════════════════════
 ABC CONSTRUCTION, INC.
 WORK IN PROGRESS - LEAD SCHEDULE
-December 31, 2024
-Prepared by: [Auditor]  Date: 2/10/25
-Reviewed by: [Manager]  Date: 2/15/25
+December 31, 2026
+Prepared by: [Auditor]  Date: 2/10/27
+Reviewed by: [Manager]  Date: 2/15/27
 ═══════════════════════════════════════════════════════════════════════════════
 
 OBJECTIVES:
@@ -1117,11 +1154,11 @@ OBJECTIVES:
 
 RISK ASSESSMENT:
 - Inherent Risk: HIGH (estimates, management judgment)
-- Control Risk: MODERATE (reasonable job cost system)
-- Overall RMM: SIGNIFICANT RISK
+- Control Risk: AT MAXIMUM (controls evaluated but not tested)
+- Overall RMM: equal to inherent risk; SIGNIFICANT RISK
 
 APPROACH:
-- Selected 8 contracts for detailed testing (77% coverage)
+- Selected contracts for detailed testing per WIP-2 (77% coverage)
 - Interviewed PMs for selected jobs
 - Tested costs, ETCs, billings, and calculations
 - Analyzed trends and subsequent events
@@ -1137,7 +1174,8 @@ Overbillings              (275,000)     (275,000)           -
 Net Position              105,000       105,000            -
 
 EXCEPTIONS NOTED:
-- None
+- Job 2401 CO #4 excluded: revenue possibly understated by up to $24,706.
+  Posted to summary of uncorrected misstatements. Not material.
 
 CONCLUSION:
 Based on testing performed, the WIP schedule is fairly stated in all
@@ -1172,4 +1210,4 @@ R  Recalculated
 
 ---
 
-## Next Section: [08 - Financial Statement Reviews](../08-Financial-Statement-Reviews/)
+## Next Section: [Financial Statement Reviews](../docs/04-financial-statement-reviews/01-review-overview.md)

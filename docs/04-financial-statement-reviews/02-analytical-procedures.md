@@ -1,5 +1,7 @@
 # Analytical Procedures for Construction Reviews
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Analytical procedures are essential to review engagements. For construction companies, these procedures focus on industry-specific metrics and relationships that may indicate misstatements.
@@ -165,16 +167,20 @@ Total Available:                $26,900,000
 Expected Completion Rate:       65%
 Expected Revenue:               $17,485,000
 
-Actual Revenue:                 $18,266,875
-Variance:                       $781,875 (4.5% favorable)
+Actual Revenue:                 $18,267,554
+Variance:                       $782,554 (4.5% favorable)
 
 Assessment: Within acceptable range
             Inquire about additional contracts won
 ```
 
+*The examples in this chapter are separate illustrations. Their revenue and backlog figures are not meant to tie to each other.*
+
 ## Investigating Variances
 
 ### Threshold for Inquiry
+
+Illustrative firm-policy thresholds. SSARS does not prescribe percentages; set them from the engagement's materiality.
 
 | Metric | Inquiry Threshold |
 |--------|-------------------|
@@ -209,7 +215,7 @@ Potential Causes:
 3. Material cost increases
 4. Labor inefficiencies
 
-Inquiry Made: Discussed with CFO on 2/15/25
+Inquiry Made: Discussed with CFO on 2/15/27
 
 Management Response:
 "Material costs increased approximately 8% due to supply 
@@ -230,7 +236,7 @@ with economic conditions. No further procedures required.
 ANALYTICAL PROCEDURES SUMMARY
 
 Company: XYZ Construction
-Period: Year Ended December 31, 2024
+Period: Year Ended December 31, 2026
 
 BALANCE SHEET ANALYTICS
                         Prior    Current   Change    Inquiry
