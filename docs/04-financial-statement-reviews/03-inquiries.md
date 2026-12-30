@@ -1,5 +1,7 @@
 # Key Inquiries for Construction Reviews
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Inquiries are a primary procedure in review engagements. For construction companies, inquiries must address industry-specific risks and complexities.

@@ -1,5 +1,7 @@
 # Section 01: Construction GAAP Fundamentals
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Guide to Construction Accounting Under US GAAP
 
 ---

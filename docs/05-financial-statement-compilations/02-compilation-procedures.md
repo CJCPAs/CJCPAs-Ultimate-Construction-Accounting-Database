@@ -1,5 +1,7 @@
 # Compilation Procedures for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 While compilations do not require assurance procedures, the accountant must apply accounting and financial reporting expertise to assist management in presenting financial statements properly.

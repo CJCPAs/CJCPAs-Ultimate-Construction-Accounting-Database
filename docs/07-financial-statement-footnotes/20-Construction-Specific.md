@@ -1,5 +1,7 @@
 # Construction Industry-Specific Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 This section provides disclosure templates specific to the construction industry that may not fit neatly into other categories. These disclosures address backlog, significant projects, union matters, and other industry-specific topics.

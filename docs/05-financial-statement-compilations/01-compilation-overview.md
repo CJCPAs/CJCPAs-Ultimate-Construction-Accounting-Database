@@ -1,5 +1,7 @@
 # Financial Statement Compilation Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Introduction
 
 A compilation is the most basic level of service an accountant can provide with respect to financial statements. The accountant assists management in presenting financial information without providing any assurance on the statements.

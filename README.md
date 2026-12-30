@@ -2,7 +2,7 @@
 
 > ⚠️ **IMPORTANT: Please Read Before Using This Resource**
 >
-> This database is for **informational and educational purposes only** and does not constitute professional accounting, auditing, legal, or tax advice. The information may not be complete or current, and accounting standards, auditing standards, and regulations change frequently. **Always consult with qualified CPAs, attorneys, and other professionals** before making decisions about your specific engagement or situation. See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
+> This database is for **informational and educational purposes only** and does not constitute professional accounting, auditing, legal, or tax advice. The information may not be complete or current, and accounting standards, auditing standards, and regulations change frequently. **Always consult with qualified CPAs, attorneys, and other professionals** before making decisions about your specific engagement or situation. It was written or edited with AI assistance and is provided "as is." See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
 
 ---
 
@@ -234,6 +234,28 @@ The information contained in this database is designed to provide helpful inform
 ### Limitation of Liability
 
 The authors, contributors, and maintainers of this database shall not be liable for any damages, claims, or losses arising from the use of or reliance on information contained in this database. Users assume all risk associated with the use of this information.
+
+### Additional Terms
+
+These terms add to the ones above.
+
+**AI-Assisted Content:** Parts of this database were written or edited with the help of artificial intelligence (AI). AI can produce statements that sound right and are wrong. Do not assume a licensed professional has checked every statement.
+
+**No Professional Relationship:** Reading, downloading, or using this database, opening an issue, or suggesting a change does not create a CPA-client, attorney-client, or any other professional relationship with the authors, contributors, or any firm associated with them. Replies to issues are general information too. Professional services are provided only under a signed engagement letter. That letter governs those services, and nothing here changes it.
+
+**No Warranty:** This database, including its templates, examples, formulas, and files, is provided **"AS IS" and "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND**, express or implied, including any implied warranty of merchantability, fitness for a particular purpose, accuracy, or non-infringement.
+
+**Limitation of Liability:** **TO THE FULLEST EXTENT PERMITTED BY LAW, THE AUTHORS, CONTRIBUTORS, PUBLISHERS, AND ANY FIRM OR ORGANIZATION ASSOCIATED WITH THEM ARE NOT LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOST PROFITS, LOST DATA, TAXES, PENALTIES, OR INTEREST, ARISING FROM THIS DATABASE OR ITS USE. THIS APPLIES WHATEVER THE LEGAL THEORY, INCLUDING NEGLIGENCE**, and even if they were told such damages were possible. Some places do not allow some of these limits, so part of this may not apply to you. If one part cannot be enforced, the rest still applies.
+
+**Examples:** Unless a source is cited, the companies, people, and amounts in examples are invented for teaching.
+
+**Not Affiliated:** This is an independent resource. It is not affiliated with, endorsed by, or sponsored by the FASB, the AICPA, or any other organization or vendor mentioned in it. Product and organization names belong to their owners and are used only to identify them.
+
+**Do Not Post Confidential Information:** Issues and pull requests can be read by others. Do not include client data, personal information, or login details. Nothing you post here is confidential or privileged.
+
+**Outside Links:** Links are for convenience. We do not control or endorse those sites, and their content can change.
+
+**If you do not agree with this disclaimer, please do not use this database.**
 
 ### Professional Assistance
 

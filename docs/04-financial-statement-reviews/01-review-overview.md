@@ -1,5 +1,7 @@
 # Financial Statement Review Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Introduction
 
 A financial statement review provides limited assurance that there are no material modifications needed for financial statements to conform with GAAP. Reviews are less extensive than audits but more involved than compilations.

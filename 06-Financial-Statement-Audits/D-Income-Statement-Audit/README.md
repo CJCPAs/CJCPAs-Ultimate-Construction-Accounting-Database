@@ -1,5 +1,7 @@
 # D. Income Statement Audit Procedures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 Most of a contractor's income statement is audited through the WIP schedule. This page covers what the WIP does not: tying the schedule to the income statement, and testing payroll, overhead, and interest.
 
 | Line | Main work | Where |

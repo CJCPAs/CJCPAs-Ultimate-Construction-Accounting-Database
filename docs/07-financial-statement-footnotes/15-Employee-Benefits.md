@@ -1,5 +1,7 @@
 # Employee Benefits Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Construction companies provide various employee benefits, including retirement plans, health insurance, and other benefits. These disclosures cover defined contribution plans, defined benefit pension plans, multiemployer plans, and other post-employment benefits.

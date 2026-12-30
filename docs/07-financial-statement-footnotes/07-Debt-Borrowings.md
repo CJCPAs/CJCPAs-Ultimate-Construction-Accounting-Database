@@ -1,5 +1,7 @@
 # Debt and Borrowings Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Construction companies typically utilize various forms of debt financing, including lines of credit, term loans, and equipment financing. (Surety bonds are not debt; see [Insurance and Bonding](19-Insurance-Bonding.md).) These disclosures provide information about the nature, terms, and maturities of debt obligations.

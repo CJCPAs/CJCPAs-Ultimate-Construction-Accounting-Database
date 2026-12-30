@@ -1,5 +1,7 @@
 # Section 05: Assurance Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Understanding Audit, Review, and Compilation Engagements for Construction Companies
 
 ---

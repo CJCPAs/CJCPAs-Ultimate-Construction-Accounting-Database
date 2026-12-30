@@ -1,5 +1,7 @@
 # Going Concern Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 205-40, Going Concern, requires management to evaluate whether there are conditions or events that raise substantial doubt about an entity's ability to continue as a going concern within one year after the financial statements are issued (or, for entities that are not SEC filers, available to be issued). These disclosures are particularly important for construction companies facing financial difficulties.

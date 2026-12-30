@@ -1,5 +1,7 @@
 # Summary of Significant Accounting Policies Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 235 requires disclosure of all significant accounting policies. This note is typically the first (or combined with Nature of Operations as Note 1) and establishes the foundation for understanding the financial statements.

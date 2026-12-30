@@ -1,5 +1,7 @@
 # A. Current Assets
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Guide to Construction Company Current Assets
 
 ---

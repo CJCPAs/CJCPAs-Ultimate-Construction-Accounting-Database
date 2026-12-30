@@ -1,5 +1,7 @@
 # Contract Types in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Understanding contract types is essential for proper revenue recognition, risk assessment, and financial reporting. Each contract type allocates risk differently between owner and contractor.

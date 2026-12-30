@@ -1,5 +1,7 @@
 # Subsequent Events Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 855, Subsequent Events, requires entities to evaluate events occurring after the balance sheet date through the date the financial statements are issued (or available to be issued) and, except for SEC filers, to disclose the date through which subsequent events were evaluated.

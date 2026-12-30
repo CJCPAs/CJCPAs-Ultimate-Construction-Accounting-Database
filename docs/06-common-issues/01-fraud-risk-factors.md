@@ -1,5 +1,7 @@
 # Fraud Risk Factors in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The construction industry has inherent characteristics that create fraud opportunities. Understanding these risks is essential for auditors, accountants, and management.

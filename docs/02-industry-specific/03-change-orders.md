@@ -1,5 +1,7 @@
 # Change Orders and Claims Accounting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Change orders and claims are integral to construction contracts. Proper accounting requires understanding when to recognize revenue and how to present these items in financial statements.

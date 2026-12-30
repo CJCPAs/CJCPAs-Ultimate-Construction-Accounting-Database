@@ -1,5 +1,7 @@
 # Management Representations for Construction Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Management representations are written statements from management confirming certain matters or supporting audit evidence. For construction companies, specific representations address unique industry issues.

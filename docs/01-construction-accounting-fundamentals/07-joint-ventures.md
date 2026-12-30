@@ -1,5 +1,7 @@
 # Joint Ventures in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Joint ventures (JVs) are common in construction when projects are too large, risky, or specialized for a single contractor. Understanding JV accounting is essential for proper financial statement presentation and tax compliance.

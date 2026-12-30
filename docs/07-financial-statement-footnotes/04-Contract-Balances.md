@@ -1,5 +1,7 @@
 # Contract Balances Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Contract balance disclosures are critical for construction companies because significant judgment is involved in recognizing revenue over time. These disclosures help users understand the relationship between billings, costs, and revenue recognition.

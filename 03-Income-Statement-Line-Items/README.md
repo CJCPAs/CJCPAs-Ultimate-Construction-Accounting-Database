@@ -1,5 +1,7 @@
 # Section 03: Income Statement Line Items
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Every Line Item of a Construction Company Income Statement - Explained in Detail
 
 ---

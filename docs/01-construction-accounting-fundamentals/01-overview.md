@@ -1,5 +1,7 @@
 # Construction Accounting Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Introduction
 
 Construction accounting is a specialized form of project accounting that tracks, records, and reports on all financial aspects of construction projects. It differs significantly from standard accounting due to the long-term nature of construction contracts, the complexity of cost estimation, and unique revenue recognition requirements.

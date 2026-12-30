@@ -1,5 +1,7 @@
 # Concentrations and Risk Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 275, Risks and Uncertainties, and ASC 825, Financial Instruments, require disclosure of significant concentrations of credit risk, customer concentrations, and other risk factors. Under ASC 275-10-50-16, a concentration is disclosed when it exists at the balance sheet date, makes the entity vulnerable to a near-term severe impact, and it is at least reasonably possible that the events that could cause that impact will occur in the near term (within one year). Construction companies often have significant concentrations due to the project-based nature of the business.

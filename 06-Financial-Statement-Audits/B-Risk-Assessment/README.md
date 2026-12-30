@@ -1,5 +1,7 @@
 # B. Risk Assessment
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 This page turns general construction risks into risks by assertion, then shows how to measure which jobs could cause a material misstatement. For planning steps, materiality, and the request list, see [Audit Planning](../../docs/03-financial-statement-audits/01-audit-planning.md).
 
 The examples use the five-job WIP schedule in [WIP Schedules](../../docs/01-construction-accounting-fundamentals/04-wip-schedules.md). Ratings are illustrative; assess each engagement on its own facts.

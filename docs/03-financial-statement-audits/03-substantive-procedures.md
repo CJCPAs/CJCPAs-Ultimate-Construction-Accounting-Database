@@ -1,5 +1,7 @@
 # Substantive Audit Procedures for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Substantive procedures provide direct audit evidence about financial statement assertions. For construction companies, these procedures focus on significant estimates, contract accounting, and unique balance sheet presentations.

@@ -1,5 +1,7 @@
 # Year-End Close for a Contractor
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 A working order for closing December 31, 2026, followed by a worked example that carries four jobs from the WIP schedule to the balance sheet. It assumes a private company using US GAAP and cost-to-cost. If you report on the tax or another basis, the retainage and loss rules below may not apply.
 
 **Spreadsheet:** the [WIP schedule template](../../templates/wip-schedule-template.xlsx) contains this example with live formulas. Replace the four jobs with yours, and check the formulas against your own policies before relying on it.

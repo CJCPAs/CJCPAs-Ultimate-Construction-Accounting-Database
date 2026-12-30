@@ -1,5 +1,7 @@
 # Commitments and Contingencies Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Construction companies face numerous commitments and contingencies, including litigation, claims, warranties, purchase commitments, and various contractual obligations. ASC 450 (Contingencies) and ASC 440 (Commitments) provide guidance on recognition and disclosure.

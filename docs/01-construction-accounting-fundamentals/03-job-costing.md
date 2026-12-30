@@ -1,5 +1,7 @@
 # Job Costing in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Job costing is the foundation of construction accounting. It involves tracking all costs associated with each specific construction project to determine profitability, manage budgets, and support accurate revenue recognition.

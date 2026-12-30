@@ -1,5 +1,7 @@
 # Work-in-Progress (WIP) Schedules
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The Work-in-Progress (WIP) schedule is the most critical financial report for construction companies. It summarizes the status of all active contracts, calculates revenue recognition, and determines contract assets and liabilities.

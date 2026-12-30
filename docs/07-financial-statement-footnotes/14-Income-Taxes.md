@@ -1,5 +1,7 @@
 # Income Tax Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Income tax disclosures vary significantly based on the tax status of the entity. This section provides templates for C Corporations (subject to entity-level tax), S Corporations, LLCs, and partnerships (pass-through entities).

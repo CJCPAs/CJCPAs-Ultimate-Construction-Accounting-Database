@@ -1,5 +1,7 @@
 # Bonding and Insurance in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Surety bonds and insurance are critical requirements for construction companies. Understanding these requirements is essential for contractors, and auditors must verify proper accounting and disclosure.

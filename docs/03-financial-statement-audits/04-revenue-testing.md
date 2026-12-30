@@ -1,5 +1,7 @@
 # Revenue Testing in Construction Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Revenue testing is the most critical area in construction audits. This chapter provides detailed guidance on testing revenue recognition under ASC 606 for construction contracts.

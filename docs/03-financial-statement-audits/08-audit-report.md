@@ -1,5 +1,7 @@
 # Audit Report Considerations for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The audit report communicates the auditor's opinion on whether the financial statements are fairly presented. Construction company audits may involve unique reporting considerations related to estimates, going concern, and emphasis matters.

@@ -1,5 +1,7 @@
 # Financial Statement Footnote Disclosures Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Introduction
 
 This section provides a **library of financial statement footnote disclosure templates** tailored for construction companies. These templates are starting points, not finished GAAP disclosures; they require customization to fit specific client circumstances. Professional judgment is always required when applying these templates.

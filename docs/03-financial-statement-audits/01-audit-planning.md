@@ -1,5 +1,7 @@
 # Financial Statement Audit Planning for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Audit planning for construction companies requires understanding the unique risks and complexities of the industry. This guide covers planning procedures specific to construction company audits.

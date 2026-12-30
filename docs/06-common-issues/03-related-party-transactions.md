@@ -1,5 +1,7 @@
 # Related Party Transactions in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Related party transactions are prevalent in construction due to common ownership structures, family businesses, and the use of multiple entities for different functions.

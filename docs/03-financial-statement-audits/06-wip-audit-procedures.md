@@ -1,5 +1,7 @@
 # WIP Audit Procedures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The Work-in-Progress (WIP) schedule is the cornerstone document for construction company audits. This chapter details comprehensive procedures for auditing the WIP schedule.

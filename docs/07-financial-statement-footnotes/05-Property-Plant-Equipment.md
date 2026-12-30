@@ -1,5 +1,7 @@
 # Property, Plant, and Equipment Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Property, plant, and equipment (PP&E) is often a significant asset for construction companies, particularly for heavy equipment contractors. These disclosures provide information about the nature, useful lives, and changes in PP&E.

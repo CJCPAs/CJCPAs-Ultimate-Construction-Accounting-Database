@@ -1,5 +1,7 @@
 # Internal Controls for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Internal controls are essential in construction companies due to decentralized operations, multiple job sites, and significant estimates. Understanding and testing controls is crucial for both financial reporting and operational efficiency.

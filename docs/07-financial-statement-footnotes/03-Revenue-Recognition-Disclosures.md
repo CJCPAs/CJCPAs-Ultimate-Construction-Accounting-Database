@@ -1,5 +1,7 @@
 # Revenue Recognition Disclosures (ASC 606)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 606, Revenue from Contracts with Customers, requires extensive disclosures about revenue recognized from contracts with customers. These disclosures are particularly significant for construction companies due to the use of estimates in the over-time revenue recognition model.

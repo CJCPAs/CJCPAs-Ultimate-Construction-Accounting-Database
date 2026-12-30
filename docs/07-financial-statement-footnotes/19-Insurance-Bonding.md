@@ -1,5 +1,7 @@
 # Insurance and Bonding Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Insurance and bonding are critical aspects of construction company operations. These disclosures cover the Company's insurance programs, surety bonding arrangements, and related liabilities and commitments.

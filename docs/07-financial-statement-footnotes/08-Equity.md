@@ -1,5 +1,7 @@
 # Equity Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Equity disclosures vary significantly based on the entity type (C Corporation, S Corporation, LLC, Partnership). This section provides templates for common entity structures in the construction industry.

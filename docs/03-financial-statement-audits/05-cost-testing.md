@@ -1,5 +1,7 @@
 # Cost Testing in Construction Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Cost testing validates job costs and estimates, which directly impact revenue recognition and profitability reporting. This chapter covers procedures for testing various cost categories in construction.

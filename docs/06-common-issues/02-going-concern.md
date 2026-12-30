@@ -1,5 +1,7 @@
 # Going Concern Assessment for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Going concern assessment is particularly important for construction companies due to the industry's cyclical nature, dependence on bonding, and project-based revenue recognition.

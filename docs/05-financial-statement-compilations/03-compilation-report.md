@@ -1,5 +1,7 @@
 # Compilation Report Requirements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 The compilation report communicates to users that no assurance is provided on the financial statements. Construction company compilations may have unique considerations affecting the report.

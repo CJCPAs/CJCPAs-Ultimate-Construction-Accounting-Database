@@ -1,5 +1,7 @@
 # Lease Disclosures (ASC 842)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 842, Leases, requires lessees to recognize most leases on the balance sheet and to provide extensive disclosures about leasing activities. Construction companies often have significant leases for equipment, vehicles, office space, and job site facilities. ASC 842 has applied to private companies since fiscal years beginning after December 15, 2021.

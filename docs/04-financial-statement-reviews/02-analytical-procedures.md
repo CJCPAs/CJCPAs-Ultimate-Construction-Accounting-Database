@@ -1,5 +1,7 @@
 # Analytical Procedures for Construction Reviews
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Analytical procedures are essential to review engagements. For construction companies, these procedures focus on industry-specific metrics and relationships that may indicate misstatements.

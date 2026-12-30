@@ -1,5 +1,7 @@
 # Revenue Recognition in Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## ASC 606 Overview for Construction
 
 Accounting Standards Codification (ASC) 606, Revenue from Contracts with Customers, provides the framework for recognizing revenue from construction contracts. It took effect for annual periods beginning after December 15, 2017 (public companies) and December 15, 2018 (private companies), with an optional one-year delay for private companies that had not yet issued statements by June 3, 2020 (ASU 2020-05). All contractors using US GAAP now apply it.

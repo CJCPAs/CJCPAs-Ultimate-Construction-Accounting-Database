@@ -1,5 +1,7 @@
 # Related Party Transactions Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Related party disclosures are particularly important for construction companies, which often involve ownership by multiple family members, transactions with affiliated entities, and various arrangements between owners and the company. ASC 850 requires disclosure of material related party transactions.

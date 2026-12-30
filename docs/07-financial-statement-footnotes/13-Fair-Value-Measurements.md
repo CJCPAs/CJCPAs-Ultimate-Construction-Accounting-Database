@@ -1,5 +1,7 @@
 # Fair Value Measurements Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 820, Fair Value Measurement, establishes a framework for measuring fair value and requires disclosures about fair value measurements. While construction companies may have fewer complex fair value measurements than financial institutions, there are still important disclosures related to certain assets, liabilities, and financial instruments.

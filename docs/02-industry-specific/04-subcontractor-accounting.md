@@ -1,5 +1,7 @@
 # Subcontractor Accounting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Subcontractor management is critical for construction companies. Subcontracted work often represents 50-70% of contract costs, making proper accounting and controls essential.

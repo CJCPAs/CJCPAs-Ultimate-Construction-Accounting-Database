@@ -1,5 +1,7 @@
 # E. Sampling and Testing
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 How to choose what to test, how many items to test, and what a finding means. AU-C 530 covers audit sampling; AU-C 500 covers the other ways to select items. Follow your firm's sampling guidance where it differs.
 
 ---

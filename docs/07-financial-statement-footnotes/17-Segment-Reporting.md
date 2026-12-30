@@ -1,5 +1,7 @@
 # Segment Reporting Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 ASC 280, Segment Reporting, requires disclosure of information about operating segments for public entities. Most construction companies are privately held and are not subject to these requirements, though some provide segment information voluntarily.

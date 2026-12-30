@@ -1,5 +1,7 @@
 # Joint Ventures and Investments Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer-1).*
+
 ## Overview
 
 Construction companies frequently participate in joint ventures and other investment arrangements to pursue large projects, share risk, or expand capabilities. These disclosures cover equity method investments, joint venture arrangements, and variable interest entities (VIEs).
